@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "46287f35-5ba8-49ec-a51c-53bb9ce64c5d",
+    "propertyOverrides" : {
+      "isVisible" : true
+    },
+    "targetId" : "dbea2b9c-4e62-4706-9e28-3f363a0553d1",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Group_Detail_Related_List_Single_Component",
+  "id" : "de700104-28ff-4c58-98ac-dd05e5845729",
+  "type" : "experienceVariation"
+}

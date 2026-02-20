@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Data</fullName>
+    <columns>MasterLabel</columns>
+    <columns>DeveloperName</columns>
+    <columns>NamespacePrefix</columns>
+    <columns>FS_Checkbox_Value__c</columns>
+    <columns>FS_Date_Value__c</columns>
+    <columns>FS_Datetime_Value__c</columns>
+    <columns>FS_Decimal_Value__c</columns>
+    <columns>FS_Integer_Value__c</columns>
+    <columns>FS_Text_Value__c</columns>
+    <columns>IsProtected</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Data</label>
+    <language>en_US</language>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

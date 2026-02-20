@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Global_Update_Newsletter__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Opt-In to Global Update Newsletter</description>
+    <inlineHelpText>Opt-In to Global Update Newsletter</inlineHelpText>
+    <label>Global Update Newsletter</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

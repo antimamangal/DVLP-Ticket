@@ -1,0 +1,46 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "fef7e2c0-b129-4fa3-b234-7b4a39d81491",
+  "label" : "Join Process Confirmation",
+  "regions" : [ {
+    "id" : "445b585e-cd22-4463-b89b-5eaaf6386f24",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:fs_GroupJoinProcessConfirmation",
+      "id" : "1b617f62-f1f6-46b5-9cf1-a57ded9b7317",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "467e11ad-8930-4bda-a5ef-afcf3250ff40",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "1c51c1a3-0ab5-418c-96d2-56cb615b82f1",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Join Process Confirmation"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "b1f03138-0527-4e89-a0c0-a7b36a699e46",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "786a9a56-bc7c-43c2-9ec8-97f7ff3e83cc",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-join-process-confirmation"
+}

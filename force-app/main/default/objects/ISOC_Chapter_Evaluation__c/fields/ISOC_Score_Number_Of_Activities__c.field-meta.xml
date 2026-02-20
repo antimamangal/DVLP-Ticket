@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Score_Number_Of_Activities__c</fullName>
+    <formula>IF(
+AND( ISOC_Number_of_Activities__c &gt;= 0,ISOC_Number_of_Activities__c &lt;= 1 ), 0,
+IF(ISOC_Number_of_Activities__c = 2, 0.1,
+IF(ISOC_Number_of_Activities__c = 3, 0.2,
+0.4)))
+
+/* 
+Original calculation:
+IF(
+AND( ISOC_Number_of_Activities__c  &gt;= 0,ISOC_Number_of_Activities__c &lt;=2 ), 0.1,
+IF(ISOC_Number_of_Activities__c =3, 0.2,
+0.4)) */</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>This score is calculated based on the number of confirmed/reviewed mission-related activities only:
+
+4 or more = 40%;
+Exactly 3 = 20%;
+Exactly 2 = 10%;
+Between 0 and 1 = 0%</inlineHelpText>
+    <label>Score Number Of Activities</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

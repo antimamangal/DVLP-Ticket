@@ -1,0 +1,183 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "e8f3c67f-d6b1-4edb-a9a9-8de11b346801",
+  "label" : "Resources",
+  "regions" : [ {
+    "id" : "29f6c620-7a43-4a3d-b488-0b0b7fe34d1e",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "bannerText" : "",
+        "bannerTextWithKnowledge" : "Explore other <a href=\"javascript:void(0)\" class=\"headlineArticles\">articles</a> and <a href=\"javascript:void(0)\" class=\"headlineDiscussions\">discussions</a> on this topic.",
+        "bannerTextWithoutKnowledge" : "Explore other <a href=\"javascript:void(0)\" class=\"headlineDiscussions\">discussions</a> on this topic.",
+        "pageType" : "",
+        "showSubTopics" : true,
+        "title" : "Chapter Leader Resources",
+        "uniqueNameOrId" : ""
+      },
+      "componentName" : "forceCommunity:headline",
+      "id" : "2ef41b17-f019-4bf1-9d7b-c3cd067e420b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "3c108a75-85ce-446e-892f-34150e952d4c",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "aa2c51d9-a272-4023-a444-7ce2036b9ed1",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Tools and Services for Chapters"
+          }, {
+            "UUID" : "be607c96-1a71-4d82-8d3d-eadd47ef7efa",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Training for Chapters"
+          }, {
+            "UUID" : "80fc3157-bf9a-4cc2-80ee-6fed32d1fd76",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "3",
+            "tabName" : "Chapter Funding"
+          }, {
+            "UUID" : "c14f0eb7-c444-4285-9da9-3a5900de3bb0",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "eae49",
+            "tabName" : "Chapter Branding"
+          }, {
+            "UUID" : "e0a57cf9-2dfa-4ef8-af3a-31a48c676474",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "db290",
+            "tabName" : "ChAC Documents"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "3c108a75-85ce-446e-892f-34150e952d4c",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<p><strong>Tools and Services for Chapters</strong></p><p><br></p><p><strong>Opportunities Dashboard</strong></p><p><span style=\"color: rgb(0, 0, 0);\">Want to find out how you can help further our shared mission of an open, globally connected, secure, and trustworthy Internet? Check the&nbsp;</span><a href=\"https://opportunities.internetsociety.org/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(44, 92, 197);\">opportunities dashboard</a><span style=\"color: rgb(0, 0, 0);\">&nbsp;regularly for new ways to get involved in the Internet Society's work. You can also subscribe to the&nbsp;</span><a href=\"https://opportunities.internetsociety.org/data/opportunities.rss\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(44, 92, 197);\">RSS</a><span style=\"color: rgb(0, 0, 0);\">&nbsp;feed so you don't miss anything.</span></p><p><br></p><p><strong>Video conferencing tools</strong></p><p>Chapters are encouraged to purchase their own video conferencing tool and can use their Chapter Admin Funding for this. Where this is not an option, please contact&nbsp;<a href=\"mailto:chapter-support@isoc.org\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\">chapter-support@isoc.org</a>.</p><p><br></p><p><strong>Chapter Portal guide</strong></p><p>The Leader Portal (AMS) user guides to manage your chapter membership, as well as to update your chapter leadership c<span style=\"color: rgb(0, 0, 0);\">an be found&nbsp;</span><span style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\">here</span><span style=\"color: rgb(0, 0, 0);\">&nbsp;</span><a href=\"https://communitytraining.internetsociety.org/\" rel=\"noopener noreferrer\" target=\"null\">Chapter AMS Guide</a><span style=\"color: rgb(0, 0, 0);\">.</span></p><p><br></p><p>For any questions, suggestions for new features or functionality, or to report bugs, please contact us at <a href=\"mailto:amshelp@isoc.org\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(53, 88, 214); background-color: rgb(255, 255, 255);\">amshelp@isoc.org</a>.</p><p><br></p><p><strong>Chapter Peer Mentorship</strong></p><p>A pool of experienced chapter leaders offering peer support and knowledge-sharing across key topics, including governance, membership growth, communications, elections, and fundraising.</p><ul><li><a href=\"https://isoc.box.com/s/01vdin1jqc79y3bvfo0a5kg10b950lu0\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(44, 92, 197);\">Browse Chapter Peer Mentors</a>&nbsp;(lists focus areas and contact details)</li><li><a href=\"https://isoc.box.com/s/0lzjvalrr1qhm3blspsiwjte70joqp8e\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(44, 92, 197);\">View Peer Mentor Resources</a></li></ul><p><br></p><p><strong>Chapter Elections Toolkit</strong></p><p>A resource for chapters when preparing for chapter leadership elections.&nbsp;<a href=\"https://isoc.box.com/s/twm341f4n75cynhak8biwn5pl8oklpig\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\">The toolkit</a>&nbsp;includes considerations, guidelines, and templates.</p><p><br></p><p><strong>Internet Society and Chapter News</strong></p><p>Keep an eye on Internet Society and Chapter News: <a href=\"https://news.internetsociety.org/\" rel=\"noopener noreferrer\" target=\"_blank\">https://news.internetsociety.org/</a></p><p><br></p><p><strong>Internet Society Chapter-Delegates e-list Archives</strong></p><p>Chapter-Delegates posts can be accessed via the <a href=\"https://elists.isoc.org/pipermail/chapter-delegates/\" rel=\"noopener noreferrer\" target=\"_blank\">public list archives</a>.</p><p><br></p><p><strong>NEW: ISOC Chapter Website WordPress Theme</strong> – A customizable, ISOC-branded theme is now available for chapters. Explore the <a href=\"https://chapter-template.isoc.org/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255);\">main page for details</a>, <a href=\"https://chapter-template.isoc.org/theme-installation/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255);\">installation instructions</a>, and <a href=\"https://chapter-template.isoc.org/wordpress-basics-and-other-website-tips/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255);\">WordPress/website best practices</a> and tips.</p>"
+          },
+          "componentName" : "forceCommunity:richTextInline",
+          "id" : "ec25a298-81ed-4543-96cd-cbd7ca06e31c",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "aa2c51d9-a272-4023-a444-7ce2036b9ed1",
+        "regionLabel" : "Tools and Services for Chapters",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<p><strong>Training for Chapters</strong></p><p><span style=\"color: rgb(24, 50, 71);\">Find specific training and videos on how to use the Internet Society’s Chapter Community Portal </span></p><p><a href=\"https://communitytraining.internetsociety.org/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255);\"><strong>Chapter AMS Guide</strong></a></p><p><br></p><p><strong>Chapter Handbook</strong></p><p>The Chapter Handbook covers everything leaders need to get started and sustain a successful Internet Society chapter. Download the handbook in&nbsp;<a href=\"https://s3.us-east-1.amazonaws.com/fonteva-customer-media/00DDn0000071ceiMAA/cFbEslQY_Chapter_Handbook_2024_EN_pdf\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"><strong>English</strong></a>&nbsp;,&nbsp;<a href=\"https://s3.us-east-1.amazonaws.com/fonteva-customer-media/00DDn0000071ceiMAA/RWAPoLsv_Chapter_Handbook_2024_FR_pdf\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"><strong>French</strong></a><strong style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"> </strong>or&nbsp;<a href=\"https://s3.us-east-1.amazonaws.com/fonteva-customer-media/00DDn0000071ceiMAA/syBSWzfI_Chapter_Handbook_2024_ES_pdf\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"><strong>Spanish</strong></a><strong>.</strong></p><p><br></p><p><strong>Chapter Officer Roles</strong></p><p>This document outlines the various officer roles a chapter can have in the AMS, and provides a description of each role: <a href=\"https://s3.us-east-1.amazonaws.com/fonteva-customer-media/00DDn0000071ceiMAA/VaOEnQQH_2024_Officer_Roles_for_AMS_pdf\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Chapter Officer Roles</strong></a></p><p><br></p><p><strong>Chapter Management Essentials Training</strong></p><p>Offered online all year, this&nbsp;self-paced, interactive&nbsp;course&nbsp;is&nbsp;for new leaders, those who are considering leadership roles, and for current chapter leaders who want to refresh their knowledge.</p><p>Our modules (in English, French and Spanish) explain&nbsp;what it takes to successfully lead an Internet Society chapter&nbsp;including:</p><ul><li>Getting started with managing an Internet Society chapter</li><li>Leading successfully</li><li>Finding funding</li><li>Growing membership</li><li>Developing activities</li><li>Communicating effectively</li><li>Rejuvenating or de-chartering a chapter</li><li>More on the Internet Society</li></ul><p>Read more and register for the course in<strong>&nbsp;</strong><a href=\"https://www.internetsociety.org/learning/chapter-management-essentials/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"><strong>English</strong></a><strong>,&nbsp;</strong><a href=\"https://www.internetsociety.org/fr/learning/chapter-management-essentials/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"><strong>French&nbsp;</strong></a>or<strong>&nbsp;</strong><a href=\"https://www.internetsociety.org/es/learning/chapter-management-essentials/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"><strong>Spanish</strong></a></p><p><br></p><p><strong>Learning @ Internet Society</strong></p><p>The Internet Society provides a number of self-paced and moderated online courses. Find out&nbsp;<a href=\"https://www.internetsociety.org/learning/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"><strong>which courses are available</strong></a>&nbsp;or contact us at&nbsp;<a href=\"mailto:learning@isoc.org\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\">learning@isoc.org</a>.</p><p><br></p><p><strong>Basic Project Management</strong></p><p>In&nbsp;<a href=\"https://www.internetsociety.org/resources/doc/2017/basic-project-management/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"><strong>English</strong></a><strong>&nbsp;</strong>or<a href=\"https://www.internetsociety.org/fr/resources/doc/2017/conseils-de-base-pour-la-gestion-de-projets/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(58, 130, 228);\"><strong>&nbsp;French</strong></a></p>"
+          },
+          "componentName" : "forceCommunity:richTextInline",
+          "id" : "8c23bd2d-ee60-412b-95b7-ae31dc839653",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "be607c96-1a71-4d82-8d3d-eadd47ef7efa",
+        "regionLabel" : "Training for Chapters",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<p><strong style=\"color: rgb(0, 0, 0); font-size: 14px;\">Chapter&nbsp;Funding</strong></p><p>As independent legal entities, Internet Society chapters are responsible to ensure their own financial sustainability. However, here a few possible sources of funding:&nbsp;</p><p><br></p><p><strong style=\"color: rgb(0, 0, 0); font-size: 14px;\">Beyond the Net Funding Programme</strong></p><p>Beyond the Net Funding Programme reserved for Internet Society chapters' activity and project funding is part of the Internet Society Foundation’s grant portfolio.</p><p>Visit the&nbsp;<a href=\"https://www.isocfoundation.org/funding-areas/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(102, 163, 224); font-size: 14px;\"><strong>Internet Society Foundation's website</strong></a></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0); font-size: 14px;\">Chapter Admin Funding&nbsp;</strong></p><p>The Chapter Admin Funding programme offers annual funding to support Internet Society Chapters to manage their day-to-day activities and to maximise their effectiveness.</p><p><a href=\"https://www.internetsociety.org/grants/chapter-admin-funding/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 14px; color: rgb(102, 163, 224); background-color: rgb(255, 255, 255);\"><strong>Read more about the programme</strong></a></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0); font-size: 14px;\">Additional Grant Resources:</strong>&nbsp;</p><p>- <span style=\"color: rgb(0, 0, 0);\">Internet Society Foundation's&nbsp;</span><a href=\"https://www.isocfoundation.org/resources/?_gl=1*1ts57ae*_up*MQ..*_ga*OTIwMDgzMTM1LjE3NTI3MDA5MzA.*_ga_BQY6ZNFJLB*czE3NTI3MDA5MjkkbzEkZzEkdDE3NTI3MDA5OTEkajYwJGwwJGgw\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(102, 163, 224);\"><strong>Resources</strong></a><strong style=\"color: rgb(0, 0, 0);\">&nbsp;</strong><span style=\"color: rgb(0, 0, 0);\">page</span><strong style=\"color: rgb(0, 0, 0);\">.&nbsp;</strong></p><p>This page provides helpful links and information about:</p><p>Grantee&nbsp;Eligibility&nbsp;Guidelines, Application Review Process, Alignment Requirements, Grant Management/Reporting, and Grant Application and Project Implementation Guidance<span style=\"color: rgb(0, 0, 0);\">.</span></p><p><span style=\"color: rgb(0, 0, 0);\">- Writing a Grant Proposal (2017 video) in&nbsp;</span><a href=\"https://www.internetsociety.org/resources/doc/2017/write-grant-application/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(102, 163, 224);\"><strong>English</strong></a><strong style=\"color: rgb(0, 0, 0);\">&nbsp;</strong><span style=\"color: rgb(0, 0, 0);\">or&nbsp;</span><a href=\"https://www.internetsociety.org/fr/resources/doc/2017/redaction-dune-demande-de-bourse/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(102, 163, 224);\"><strong>French</strong></a></p>"
+          },
+          "componentName" : "forceCommunity:richTextInline",
+          "id" : "fc85eed0-3201-4943-b3fc-bcd832e6fb3d",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "80fc3157-bf9a-4cc2-80ee-6fed32d1fd76",
+        "regionLabel" : "Chapter Funding",
+        "regionName" : "3",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<p><strong>Branding</strong></p><p><br></p><p>Learn about Internet Society’s branding style and find your chapter’s logo.&nbsp;</p><p><br></p><p><span style=\"font-size: 14px; color: rgb(23, 43, 77);\">Refer to the Internet Society Brand Guide (</span><a href=\"https://assets.internetsociety.org/guidelines/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 14px; background-color: rgb(255, 255, 255);\"><u>https://assets.internetsociety.org/guidelines/</u></a><u style=\"font-size: 14px; color: rgb(23, 43, 77);\">)</u><span style=\"font-size: 14px; color: rgb(23, 43, 77);\"> to find detailed information about our branding style and formatting in the following areas:</span></p><p><br></p><ul><li>Overview: Introduction, Brand Pillars, Quick Start</li><li>Visual Identity: Logo, Typography, Color, Graphics and Illustration, Numbers and Iconography, Photography and Video Style, Tips for Better Visuals and Audio, Key Document Design, Handover Requirements.</li><li>Writing Style: Principles, Fundamentals, Grammar, Punctuation, Numbers, Spelling, Maps, Inclusive Language, Acronyms</li><li>Core Assets: About the Internet Society, Internet Society Brand Video, Templates, Virtual Backgrounds</li><li>Internet Society Community: Chapters and Special Interest Groups</li></ul><p><br></p><p>To find your <strong>Chapter or SIG logo</strong>:</p><p><br></p><ul><li>Visit <a href=\"https://assets.internetsociety.org/guidelines/\" rel=\"noopener noreferrer\" target=\"_blank\">https://assets.internetsociety.org/guidelines/</a></li><li>Click on Internet Society Brand Guides</li><li>In the left side menu, click the dropdown arrow for Internet Society Community</li><li>Click on Chapters and Special Interest Groups</li><li>Scroll down and find your chapter, click on your chapter’s name to see all available logos.</li></ul><p>&nbsp;</p>"
+          },
+          "componentName" : "forceCommunity:richTextInline",
+          "id" : "2bf0834c-7456-4de3-8435-c05c69f52cf1",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "c14f0eb7-c444-4285-9da9-3a5900de3bb0",
+        "regionLabel" : "Chapter Branding",
+        "regionName" : "eae49",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<p><br></p><p>The <a href=\"https://isoc.box.com/s/if0hkloqsnbfcxw2jledzasgz5un5h22\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(53, 88, 214);\">2025 ChAC Index</a> is your one-stop reference for Chapters Advisory Council (ChAC) related information and documents, including meeting agendas and notes, working group documents, action items, topic suggestions, collaboration opportunities.</p><p><br></p><p>These files are owned and maintained by the Internet Society’s Chapters Advisory Council.</p>"
+          },
+          "componentName" : "forceCommunity:richTextInline",
+          "id" : "9b4ee6c7-52c5-423e-8999-ccba97dcbb90",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "e0a57cf9-2dfa-4ef8-af3a-31a48c676474",
+        "regionLabel" : "ChAC Documents",
+        "regionName" : "db290",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "08a1543d-6ebb-426c-9968-c24f9cb024bf",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "e39744b7-19a4-4375-a184-2619ad7e4d74",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "ecad4d02-a755-4d5b-ab17-c3d3a0bc4cfd",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Resources"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "66ead362-ad72-4ac8-a0bf-a1bc0b5068d4",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b23e7e36-19de-4394-a60b-09741c01380b",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "files"
+}

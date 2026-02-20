@@ -1,0 +1,64 @@
+{
+  "appPageId" : "625fc273-035e-4e8f-b78d-7752c7aa831c",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "7ac68adf-52e5-4072-bdbd-3fa3b4cf7aa8",
+  "label" : "Register",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "salesforceIdentity:communityLogo2",
+      "id" : "696cea39-b32a-4165-890e-b27f62d1dd24",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:CreateAccount",
+      "id" : "caae1f7b-e7a2-4eb7-b68d-bdcbac6020e9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "richTextValue" : "<p style=\"text-align: center;\"><a href=\"./\" target=\"null\" style=\"color: rgb(255, 255, 255);\">Already have an account?</a></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "30f235f4-98d6-4654-8b71-9b878175efc5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "showHeader" : false,
+        "useCommunityDomainSso" : false
+      },
+      "componentName" : "salesforceIdentity:socialLogin2",
+      "id" : "ea7f709d-e892-4c09-abce-48cfee0e15a5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "063cd457-ae3e-41bf-a0a1-1a4b4c1cdb0c",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Register"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "3b52e3f2-75b3-4df5-8220-913f0bd8e24c",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d5d07ea9-9d8b-456f-828f-1c94335ce308",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Login",
+  "type" : "view",
+  "viewType" : "self-register"
+}

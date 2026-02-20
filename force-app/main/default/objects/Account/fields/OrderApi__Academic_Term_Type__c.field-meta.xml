@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OrderApi__Academic_Term_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Academic Term Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Semesters</fullName>
+                <default>false</default>
+                <label>Semesters</label>
+            </value>
+            <value>
+                <fullName>Quarters</fullName>
+                <default>false</default>
+                <label>Quarters</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

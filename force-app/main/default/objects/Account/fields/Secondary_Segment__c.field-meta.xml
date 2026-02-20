@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Secondary_Segment__c</fullName>
+    <description>Secondary org member segment</description>
+    <inlineHelpText>You must select a Primary Segment first.</inlineHelpText>
+    <label>Secondary Segment</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Primary_Segment__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Submarine_Cable_Operators</fullName>
+                <default>false</default>
+                <label>(Submarine) Cable Operators</label>
+            </value>
+            <value>
+                <fullName>Anti-Ddos</fullName>
+                <default>false</default>
+                <label>Anti-Ddos</label>
+            </value>
+            <value>
+                <fullName>CDN</fullName>
+                <default>false</default>
+                <label>CDN</label>
+            </value>
+            <value>
+                <fullName>Cloud_Infrastructure</fullName>
+                <default>false</default>
+                <label>Cloud Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Consumer_Devices</fullName>
+                <default>false</default>
+                <label>Consumer Devices</label>
+            </value>
+            <value>
+                <fullName>Cybersecurity_Vendors</fullName>
+                <default>false</default>
+                <label>Cybersecurity Vendors</label>
+            </value>
+            <value>
+                <fullName>Data_Center</fullName>
+                <default>false</default>
+                <label>Data Center</label>
+            </value>
+            <value>
+                <fullName>DNS_Registries_&amp;_Operators</fullName>
+                <default>false</default>
+                <label>DNS Registries &amp; Operators</label>
+            </value>
+            <value>
+                <fullName>Domain_Registrars</fullName>
+                <default>false</default>
+                <label>Domain Registrars</label>
+            </value>
+            <value>
+                <fullName>E-commerce</fullName>
+                <default>false</default>
+                <label>E-commerce</label>
+            </value>
+            <value>
+                <fullName>ISP_&amp;_Telco</fullName>
+                <default>false</default>
+                <label>ISP &amp; Telco</label>
+            </value>
+            <value>
+                <fullName>IXP</fullName>
+                <default>false</default>
+                <label>IXP</label>
+            </value>
+            <value>
+                <fullName>National_Research_and_Education_Networks_NRENs</fullName>
+                <default>false</default>
+                <label>National Research and Education Networks (NRENs)</label>
+            </value>
+            <value>
+                <fullName>Network_Equipment</fullName>
+                <default>false</default>
+                <label>Network Equipment</label>
+            </value>
+            <value>
+                <fullName>Networks_and_Collaborations</fullName>
+                <default>false</default>
+                <label>Networks and Collaborations</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Policy_and_Advocacy_Orgs</fullName>
+                <default>false</default>
+                <label>Policy and Advocacy Orgs</label>
+            </value>
+            <value>
+                <fullName>Regulators</fullName>
+                <default>false</default>
+                <label>Regulators</label>
+            </value>
+            <value>
+                <fullName>RIR&apos;s</fullName>
+                <default>false</default>
+                <label>RIR&apos;s</label>
+            </value>
+            <value>
+                <fullName>SaaS_Web_Apps</fullName>
+                <default>false</default>
+                <label>SaaS / Web Apps</label>
+            </value>
+            <value>
+                <fullName>Satellite</fullName>
+                <default>false</default>
+                <label>Satellite</label>
+            </value>
+            <value>
+                <fullName>Search Engines</fullName>
+                <default>false</default>
+                <label>Search Engines</label>
+            </value>
+            <value>
+                <fullName>Social_Media</fullName>
+                <default>false</default>
+                <label>Social Media</label>
+            </value>
+            <value>
+                <fullName>Streaming_Platforms</fullName>
+                <default>false</default>
+                <label>Streaming Platforms</label>
+            </value>
+            <value>
+                <fullName>Technical_Standards</fullName>
+                <default>false</default>
+                <label>Technical Standards</label>
+            </value>
+            <value>
+                <fullName>Web_Hosting</fullName>
+                <default>false</default>
+                <label>Web Hosting</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Cloud &amp; Hosting Providers</controllingFieldValue>
+            <valueName>Cloud_Infrastructure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cloud &amp; Hosting Providers</controllingFieldValue>
+            <valueName>Domain_Registrars</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cloud &amp; Hosting Providers</controllingFieldValue>
+            <valueName>Web_Hosting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hardware &amp; Devices</controllingFieldValue>
+            <valueName>Consumer_Devices</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hardware &amp; Devices</controllingFieldValue>
+            <valueName>Network_Equipment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Connectivity Providers</controllingFieldValue>
+            <valueName>Submarine_Cable_Operators</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Connectivity Providers</controllingFieldValue>
+            <valueName>CDN</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Connectivity Providers</controllingFieldValue>
+            <valueName>Data_Center</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Connectivity Providers</controllingFieldValue>
+            <valueName>ISP_&amp;_Telco</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Connectivity Providers</controllingFieldValue>
+            <valueName>IXP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Connectivity Providers</controllingFieldValue>
+            <valueName>Satellite</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internet Governance and Infrastructure</controllingFieldValue>
+            <valueName>DNS_Registries_&amp;_Operators</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internet Governance and Infrastructure</controllingFieldValue>
+            <valueName>Policy_and_Advocacy_Orgs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internet Governance and Infrastructure</controllingFieldValue>
+            <valueName>Regulators</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internet Governance and Infrastructure</controllingFieldValue>
+            <valueName>RIR&apos;s</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internet Governance and Infrastructure</controllingFieldValue>
+            <valueName>Technical_Standards</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Research &amp; Education</controllingFieldValue>
+            <valueName>National_Research_and_Education_Networks_NRENs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Research &amp; Education</controllingFieldValue>
+            <valueName>Networks_and_Collaborations</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Research &amp; Education</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Security &amp; Trust Solutions Providers</controllingFieldValue>
+            <valueName>Anti-Ddos</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Security &amp; Trust Solutions Providers</controllingFieldValue>
+            <valueName>Cybersecurity_Vendors</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Web Services &amp; Platforms Providers</controllingFieldValue>
+            <valueName>E-commerce</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Web Services &amp; Platforms Providers</controllingFieldValue>
+            <valueName>SaaS_Web_Apps</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Web Services &amp; Platforms Providers</controllingFieldValue>
+            <valueName>Search Engines</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Web Services &amp; Platforms Providers</controllingFieldValue>
+            <valueName>Social_Media</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Web Services &amp; Platforms Providers</controllingFieldValue>
+            <valueName>Streaming_Platforms</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

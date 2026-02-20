@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Template_Footer_Transactional__c</fullName>
+    <description>Transactional footer is displayed the footer if the email type is transactional.</description>
+    <inlineHelpText>Transactional footer is displayed the footer if the email type is transactional.</inlineHelpText>
+    <label>Template Footer Transactional</label>
+    <length>32768</length>
+    <trackTrending>false</trackTrending>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

@@ -1,0 +1,82 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "f04371ce-cbab-46ae-87ec-8343ee6f3388",
+  "label" : "Join the Internet Society",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "dea8a01f-7a43-45d5-959e-4993cfde3389",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5f8a9032-c03e-48bf-ad37-b643936274ce",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "d24c88bf-99a2-4e2d-a93e-b8753e2dca74",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<h1>Join the Internet Society</h1>\n<p><br />Thank you for your interest in becoming a member of the Internet Society! We are thousands of members working to build an Internet for everyone, everywhere.</p>\n<p><br />Internet Society takes privacy laws seriously. Your data will only be used as described in the <a href=\"https://www.internetsociety.org/privacy-policy/\" target=\"_blank\">Internet Society Privacy Statement</a>.</p>\n<p><br />Our <a href=\"https://www.internetsociety.org/become-a-member/code-of-conduct\" target=\"_blank\">code of conduct</a> has been implemented to guide our community and foster an open and secure environment. Please be sure to read it before getting started!</p>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "f818ae0d-adba-466e-a759-e88a82d3f500",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "cityLabel" : "City",
+        "countryLabel" : "Country",
+        "emailLabel" : "Email",
+        "firstnameLabel" : "First Name",
+        "globalmemberField" : false,
+        "lastnameLabel" : "Last Name",
+        "promotionalemailoptoutField" : false,
+        "regConfirmUrl" : "http://www.internetsociety.org",
+        "startUrl" : "/s",
+        "submitButtonLabel" : "Join Now"
+      },
+      "componentName" : "c:ISOC_SelfRegister",
+      "id" : "35807e2e-40cb-4a29-8cdf-bed46b82b797",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "913f173d-4f91-486e-9dc0-da566d3b55b9",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "3a614087-85e2-457e-95f1-9a79fcd88a34",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "cd776040-a208-44d5-9067-7188891f273d",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Join the Internet Society"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "d005901d-a7c0-4830-bb8d-8152cd253b58",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "4da30f5c-f412-46cb-ba66-ba4ebc04b8de",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-join-the-internet-society"
+}

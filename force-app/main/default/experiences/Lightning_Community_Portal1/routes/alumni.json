@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "8cf4259f-b47f-43ca-93b4-2d95994dcb90",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Alumni__c",
+  "id" : "1fbd0cbd-1ba2-4cad-a0e5-b9e28bcba0c0",
+  "label" : "Alumni",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-alumni",
+  "type" : "route",
+  "urlPrefix" : "alumni"
+}

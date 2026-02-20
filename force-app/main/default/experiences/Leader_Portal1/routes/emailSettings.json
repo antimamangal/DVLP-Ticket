@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "3da4bc3f-63c1-4aa7-81ef-54f8e8cd463d",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Email_Settings__c",
+  "id" : "2b8823fb-8c4d-4cd6-b43c-d80e18dd95be",
+  "label" : "Email Settings",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-email-settings",
+  "type" : "route",
+  "urlPrefix" : "email-settings"
+}

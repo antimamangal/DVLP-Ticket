@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Sales_Order_Line__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <inlineHelpText>Related Sales Order Line that created the Community Group Member Term upon posting of Sales Order</inlineHelpText>
+    <label>Sales Order Line</label>
+    <referenceTo>OrderApi__Sales_Order_Line__c</referenceTo>
+    <relationshipLabel>Community Group Member Terms</relationshipLabel>
+    <relationshipName>Community_Group_Member_Terms</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

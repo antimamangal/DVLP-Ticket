@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Is_Active__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Determine if Position is Active based off of Position Start Date, Position End Date and CGM Status. Will be set to inactive once the Position End Date has passed or the CGM becomes inactive. Staff can manually mark as inactive if Position End Date = TODAY.</description>
+    <inlineHelpText>Determine if Position is Active based off of Position Start Date, Position End Date and CGM Status.Will be set to inactive once the Position End Date has passed or the CGM becomes inactive. Staff can manually mark as inactive if Position End Date = TODAY</inlineHelpText>
+    <label>Is Active</label>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

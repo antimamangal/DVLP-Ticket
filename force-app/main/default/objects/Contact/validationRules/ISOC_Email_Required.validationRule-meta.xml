@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Email_Required</fullName>
+    <active>true</active>
+    <description>Validate that the Email field is not blank</description>
+    <errorConditionFormula>ISBLANK(Email)</errorConditionFormula>
+    <errorDisplayField>Email</errorDisplayField>
+    <errorMessage>Email is Required</errorMessage>
+</ValidationRule>

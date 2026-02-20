@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Account_Information_Change</fullName>
+    <active>false</active>
+    <description>Restricts chapter leaders from changing the account information of other organizations.</description>
+    <errorConditionFormula>AND (
+$Profile.Name &lt;&gt; &apos;System Administrator&apos;,
+AND (
+$Profile.Name &lt;&gt; &apos;ISOC Staff Profile&apos;,
+OR (
+ISCHANGED(Name),
+ISCHANGED(BillingAddress),
+Id &lt;&gt; $User.ContactId
+)))</errorConditionFormula>
+    <errorMessage>You do not have permission to change the record, please contact your system administrator for assistance</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Mission_Related_Activities__c</fullName>
+    <formula>IF( ISOC_Count_Mission_Related_Activities__c  &gt; 0, True, False)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>If the number of Mission-related Activities is greater than 0 then this is checked automatically.
+Chapter conducts at least one (external) mission-related activity initiated/organized by the Chapter over the last 12 months.</inlineHelpText>
+    <label>Mission Related Activities</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

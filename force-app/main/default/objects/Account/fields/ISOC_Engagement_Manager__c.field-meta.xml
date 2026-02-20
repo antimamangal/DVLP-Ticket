@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Engagement_Manager__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Staff designated as Engagement Manager for Account</description>
+    <inlineHelpText>Staff designated as Engagement Manager for Account</inlineHelpText>
+    <label>Engagement Manager</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Accounts</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

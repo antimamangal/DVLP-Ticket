@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionNumber>2</activeVersionNumber>
+    <description>Flow to handle assignment of Regions based on an Account&apos;s Country.</description>
+    <masterLabel>ISOC Region definition for Account Record</masterLabel>
+</FlowDefinition>

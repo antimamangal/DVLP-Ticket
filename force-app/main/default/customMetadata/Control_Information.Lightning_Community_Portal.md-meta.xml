@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Lightning Community Portal</label>
+    <protected>false</protected>
+    <values>
+        <field>Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>CPBase__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>DRCTS_Control_Id__c</field>
+        <value xsi:type="xsd:string">a2FDn000000tPCl</value>
+    </values>
+    <values>
+        <field>DRCTS_Control_Name__c</field>
+        <value xsi:type="xsd:string">Organizational Member Directory</value>
+    </values>
+    <values>
+        <field>DRCTS__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Experience_Base_Url__c</field>
+        <value xsi:type="xsd:string">internet-society.my.site.com</value>
+    </values>
+    <values>
+        <field>Experience_Id__c</field>
+        <value xsi:type="xsd:string">0DBDn0000018wkIOAQ</value>
+    </values>
+    <values>
+        <field>Experience_Name__c</field>
+        <value xsi:type="xsd:string">Lightning Community Portal</value>
+    </values>
+    <values>
+        <field>JoinApi_Control_Id__c</field>
+        <value xsi:type="xsd:string">a2DDn000000Dqrw</value>
+    </values>
+    <values>
+        <field>JoinApi_Control_Name__c</field>
+        <value xsi:type="xsd:string">Company Membership Application</value>
+    </values>
+    <values>
+        <field>JoinApi__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>LTE__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+</CustomMetadata>

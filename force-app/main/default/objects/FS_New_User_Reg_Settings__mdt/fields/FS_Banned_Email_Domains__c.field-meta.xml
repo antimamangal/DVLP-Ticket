@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Banned_Email_Domains__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Please provide the banned email domains as comma separated values. Ex: abc.com,xyz.com</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Please provide the banned email domains as comma separated values. Ex: abc.com,xyz.com</inlineHelpText>
+    <label>Banned Email Domains</label>
+    <length>32768</length>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

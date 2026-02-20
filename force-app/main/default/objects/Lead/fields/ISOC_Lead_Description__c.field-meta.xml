@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Lead_Description__c</fullName>
+    <description>Include what ISOC program this lead would be interested in and any other important information</description>
+    <inlineHelpText>Include what ISOC program this lead would be interested in and any other important information</inlineHelpText>
+    <label>Lead Description</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>LongTextArea</type>
+    <visibleLines>5</visibleLines>
+</CustomField>

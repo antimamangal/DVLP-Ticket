@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Engagement_Manager_Blank</fullName>
+    <active>true</active>
+    <description>Prevent saving Chapter Accounts (Account Type = Chapter) if the Engagement Manager field is blank</description>
+    <errorConditionFormula>AND(
+ OR(
+ ISPICKVAL(ISOC_Account_Type__c, &apos;Chapter&apos;),
+ ISPICKVAL(ISOC_Account_Type__c, &apos;Special Interest Group&apos;)
+),
+ ISBLANK( ISOC_Engagement_Manager__c)
+)</errorConditionFormula>
+    <errorDisplayField>ISOC_Engagement_Manager__c</errorDisplayField>
+    <errorMessage>For Chapter and Special Interest Group Account types, the Engagement Manager field cannot be left empty.</errorMessage>
+</ValidationRule>

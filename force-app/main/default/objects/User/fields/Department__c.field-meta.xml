@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Department__c</fullName>
+    <defaultValue>&quot;Select Department&quot;</defaultValue>
+    <description>Department provided by the HR application</description>
+    <inlineHelpText>This is field is based on the department in ISOC HR application.</inlineHelpText>
+    <label>Users Department</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>ISOC_Department</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,156 @@
+<template>
+    <!-- OneDrive Upload Modal Component - Salesforce Native Style -->
+    <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-upload" class="slds-modal slds-fade-in-open">
+        <div class="slds-modal__container">
+            <header class="slds-modal__header">
+                <h2 id="modal-heading-upload" class="slds-text-heading_medium">Upload Files</h2>
+                <lightning-button-icon 
+                    icon-name="utility:close" 
+                    variant="bare" 
+                    alternative-text="Close" 
+                    title="Close" 
+                    onclick={handleCancel}
+                    class="slds-modal__close">
+                </lightning-button-icon>
+            </header>
+
+            <div class="slds-modal__content slds-p-around_medium">
+                
+                <!-- RENDER THIS SECTION WHEN NO FILES ARE SELECTED -->
+                <template if:false={hasSelectedFiles}>
+                    <div class="upload-dropzone slds-box slds-box_border slds-p-around_large slds-text-align_center" 
+                         ondrop={handleDrop} 
+                         ondragover={handleDragOver} 
+                         ondragleave={handleDragLeave}>
+                        
+                        <lightning-icon icon-name="utility:upload" size="large" class="slds-m-bottom_small"></lightning-icon>
+                        <h3 class="slds-text-heading_medium slds-m-bottom_small">Drag files here to upload</h3>
+                        <p class="slds-text-body_regular slds-m-bottom_large">Or</p>
+                        
+                        <lightning-button 
+                            label="Choose Files" 
+                            variant="brand" 
+                            onclick={handleChooseFiles}>
+                        </lightning-button>
+                        
+                        <!-- Hidden file input, triggered by the button -->
+                        <input type="file" 
+                               multiple 
+                               accept={acceptedFileTypes}
+                               onchange={handleFileSelect}
+                               class="slds-hide"
+                               lwc:ref="fileInput">
+                    </div>
+                    
+                    <!-- Display file size/type constraints -->
+                    <template if:true={showConstraints}>
+                        <div class="slds-text-align_center slds-m-top_medium slds-text-body_small slds-text-color_weak">
+                            <template if:true={maxFileSize}>
+                                <span>Maximum file size: {maxFileSizeDisplay}</span>
+                            </template>
+                            <template if:true={allowedMimeTypes}>
+                                <span class="slds-p-left_small">Allowed types: {allowedFileTypesDisplay}</span>
+                            </template>
+                        </div>
+                    </template>
+                </template>
+
+                <!-- RENDER THIS SECTION ONCE FILES ARE SELECTED -->
+                <template if:true={hasSelectedFiles}>
+                    <div class="upload-progress-container">
+                        <ul class="slds-has-dividers_around-space">
+                            <template for:each={selectedFiles} for:item="file">
+                                <li key={file.id} class="slds-item slds-p-vertical_small">
+                                    <div class="slds-media">
+                                        <!-- File Icon Badge -->
+                                        <div class="slds-media__figure">
+                                            <div class="file-icon-container" title={file.extensionDisplay}>
+                                                <span class="file-extension-badge">{file.extensionDisplay}</span>
+                                            </div>
+                                        </div>
+                                        <!-- File Details -->
+                                        <!-- <div class="slds-media__body">
+                                            <div class="slds-grid slds-grid_align-spread">
+                                                <div class="slds-col slds-has-flexi-truncate">
+                                                    <p class="slds-text-heading_small slds-truncate" title={file.name}>{file.name}</p>
+                                                    <p class="slds-text-body_small slds-text-color_weak">{file.sizeDisplay}</p>
+                                                </div>
+                                                <div class="slds-col slds-no-flex">
+                                                    <template if:true={file.isComplete}>
+                                                        <lightning-icon icon-name="utility:success" variant="success" size="small"></lightning-icon>
+                                                    </template>
+                                                </div>
+                                            </div>
+                                            
+                                            <template if:true={file.isUploading}>
+                                                <div class="slds-m-top_x-small">
+                                                    <lightning-progress-bar value={file.progress} size="medium"></lightning-progress-bar>
+                                                </div>
+                                            </template>
+                                            
+                                            <template if:true={file.hasError}>
+                                                <div class="slds-m-top_x-small">
+                                                    <p class="slds-text-color_error slds-text-body_small">{file.errorMessage}</p>
+                                                </div>
+                                            </template>
+                                        </div> -->
+
+                                        <div class="slds-media__body">
+                                            <div class="slds-grid slds-grid_vertical-align-center">
+                                                <div class="slds-col slds-has-flexi-truncate">
+                                                    <p class="slds-truncate" title={file.name}>
+                                                        <strong class="slds-text-heading_small">{file.name}</strong>
+                                                        <span class="slds-text-body_small slds-text-color_weak slds-m-left_x-small">{file.sizeDisplay}</span>
+                                                    </p>
+                                                </div>
+                                                <div class="slds-col slds-no-flex slds-p-left_small">
+                                                    <template if:true={file.isComplete}>
+                                                        <lightning-icon icon-name="utility:success" variant="success" size="small"></lightning-icon>
+                                                    </template>
+                                                </div>
+                                            </div>
+
+                                            <template if:true={file.isUploading}>
+                                                <div class="slds-m-top_x-small">
+                                                    <lightning-progress-bar value={file.progress} size="medium"></lightning-progress-bar>
+                                                </div>
+                                            </template>
+
+                                            <template if:true={file.hasError}>
+                                                <div class="slds-m-top_x-small">
+                                                    <p class="slds-text-color_error slds-text-body_small">{file.errorMessage}</p>
+                                                </div>
+                                            </template>
+                                        </div>
+                                    </div>
+                                </li>
+                            </template>
+                        </ul>
+
+                        <!-- Upload Summary -->
+                        <template if:true={showUploadSummary}>
+                            <div class="slds-text-align_center slds-p-top_small slds-border_top">
+                                <p class="slds-text-body_small">{uploadSummaryText}</p>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+
+                <!-- Validation Errors -->
+                <template if:true={hasValidationErrors}>
+                    <!-- Validation error template here -->
+                </template>
+            </div>
+
+            <footer class="slds-modal__footer">
+                <template if:true={allUploadsComplete}>
+                    <lightning-button label="Done" variant="brand" onclick={handleDone}></lightning-button>
+                </template>
+                <template if:false={allUploadsComplete}>
+                    <lightning-button label="Cancel" variant="neutral" onclick={handleCancel}></lightning-button>
+                </template>
+            </footer>
+        </div>
+    </section>
+    <div class="slds-backdrop slds-backdrop_open"></div>
+</template>

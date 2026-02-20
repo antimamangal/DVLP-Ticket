@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "7eab08f8-a0a9-4b74-8b71-4af621339e49",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Join_Process__c",
+  "id" : "6e663d84-b869-49cd-b72a-e3fde74dd2e0",
+  "label" : "Join Process",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-join-process",
+  "type" : "route",
+  "urlPrefix" : "join-process"
+}

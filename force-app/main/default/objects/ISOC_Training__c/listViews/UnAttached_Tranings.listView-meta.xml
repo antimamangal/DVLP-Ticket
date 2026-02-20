@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>UnAttached_Tranings</fullName>
+    <columns>NAME</columns>
+    <columns>ISOC_Work_Engagement__c</columns>
+    <columns>ISOC_Completion_Rate__c</columns>
+    <columns>ISOC_Geographic_Level__c</columns>
+    <columns>ISOC_Number_of_Learners_Started__c</columns>
+    <columns>ISOC_Number_of_learners_completed_train__c</columns>
+    <columns>ISOC_Number_of_learner_enrolled__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ISOC_Work_Engagement__c</field>
+        <operation>equals</operation>
+    </filters>
+    <label>UnAttached Tranings</label>
+</ListView>

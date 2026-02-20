@@ -1,0 +1,71 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "70155bc2-65d1-448a-94cb-33a4b1f97c64",
+  "label" : "Store",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "73da6424-fb91-4508-8ccb-4e32574a6bd5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "b410f029-4d7f-4cdb-a5d8-0361be837d4b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "11964a48-84b6-4341-951e-a7b5dd0fdf67",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "defaultRoute" : "/store"
+      },
+      "componentName" : "LTE:PageContainer",
+      "id" : "7c4bb795-dd03-411d-b12b-5267192fac1b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8890de64-34f4-4dcd-b7a0-d89057b78567",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "7551d720-11ff-43f3-943c-2796ef9d77b2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "df0a7f1a-3ead-4693-92ab-b9a77490d334",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Store"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "98759904-8854-40aa-87ba-e257a4b2cbe7",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "2d5a141c-b84a-4c6a-ac2b-b3cee6f9ed48",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Store"
+}

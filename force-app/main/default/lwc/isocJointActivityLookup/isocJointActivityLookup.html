@@ -1,0 +1,80 @@
+<template>
+    <div class="slds-form-element">
+        <label class="slds-form-element__label" for={uniqueId}>{label}</label>
+
+        <div if:false={hasSelection}>
+            <div class="slds-combobox_container">
+                <div class={comboboxClasses} aria-expanded="false" aria-haspopup="listbox" role="combobox">
+                    <div class="slds-combobox__form-element slds-input-has-icon slds-input-has-icon_right" role="none">
+                        <lightning-input
+                            type="search"
+                            id={uniqueId}
+                            value={searchTerm}
+                            onchange={handleSearchTermChange}
+                            onfocus={handleFocus}
+                            onblur={handleBlur}
+                            placeholder={placeholder}
+                            required={required}
+                            variant="label-hidden"
+                            disabled={disabled}
+                            autocomplete="off">
+                        </lightning-input>
+                    </div>
+
+                    <div if:true={hasResults} id="listbox-id-1" role="listbox" class="slds-dropdown slds-dropdown_length-5 slds-dropdown_fluid">
+                        <ul class="slds-listbox slds-listbox_vertical" role="presentation">
+                            <template for:each={searchResults} for:item="record">
+                                <li key={record.Id} role="presentation" class="slds-listbox__item" 
+                                    onclick={handleRecordSelect} 
+                                    data-id={record.Id} 
+                                    data-name={record.displayName}
+                                    data-api={record.Type}>
+                                    <div class="slds-media slds-listbox__option slds-listbox__option_entity slds-listbox__option_has-meta" role="option">
+                                        <span class="slds-media__figure slds-listbox__option-icon">
+                                            <lightning-icon icon-name={record.iconName} size="small"></lightning-icon>
+                                        </span>
+                                        <span class="slds-media__body">
+                                            <span class="slds-listbox__option-text slds-listbox__option-text_entity">{record.displayName}</span>
+                                        </span>
+                                    </div>
+                                </li>
+                            </template>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div if:true={hasSelection} class="slds-input slds-combobox__form-element slds-input-has-icon slds-input-has-icon_left-right" role="none">
+            <span class="slds-icon_container slds-combobox__input-entity-icon" title={objectApiName}>
+                <lightning-icon icon-name={iconName} size="x-small" alternative-text={objectApiName}></lightning-icon>
+            </span>
+            <input
+                type="text"
+                class="slds-input slds-combobox__input slds-combobox__input-value"
+                id={uniqueId}
+                value={selectedName}
+                readonly
+            />
+            <lightning-button-icon
+                icon-name="utility:clear"
+                variant="bare"
+                size="x-small"
+                alternative-text="Clear selection"
+                title="Clear selection"
+                class="slds-input__icon slds-input__icon_right"
+                onclick={handleClearSelection}>
+            </lightning-button-icon>
+        </div>
+    </div>
+    
+    <div class="slds-hide">
+        <lightning-input
+            class="validation-proxy"
+            label="proxy"
+            value={selectedRecordId}
+            required={required}
+            message-when-value-missing="Complete this field.">
+        </lightning-input>
+    </div>
+</template>

@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "617724e5-94d4-430a-bea3-df68a034e2a5",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Checkout",
+  "id" : "535c8a28-fbf8-46bc-9af6-3aa7ff9ea377",
+  "label" : "Checkout",
+  "routeType" : "checkout",
+  "type" : "route",
+  "urlPrefix" : "checkout1"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_ECF2022_Interested_Applicants__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Is an ECF 2022 Interested Applicant</description>
+    <inlineHelpText>Is an ECF 2022 Interested Applicant</inlineHelpText>
+    <label>ECF 2022 Interested Applicants</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

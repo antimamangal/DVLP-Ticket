@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Flow_To_Use__c</fullName>
+    <deprecated>false</deprecated>
+    <description>API Name of the Flow to use. The flow is used to determine which Roster Setting to use based on the logged in User.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>API Name of the Flow to use. The flow is used to determine which Roster Setting to use based on the logged in User.</inlineHelpText>
+    <label>Flow To Use</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

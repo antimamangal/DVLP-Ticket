@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>ISOC_From_Email__c</columns>
+    <columns>ISOC_From_Name__c</columns>
+    <columns>ISOC_Is_Preview__c</columns>
+    <columns>ISOC_Subject__c</columns>
+    <columns>ISOC_Community_Group__c</columns>
+    <columns>ISOC_Email_Type__c</columns>
+    <columns>ISOC_Status__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>ISOC_Submitted_On__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

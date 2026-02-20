@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Self_Reg_but_SR_Email_Domains_Filled</fullName>
+    <active>true</active>
+    <description>If there is no Self Registration Account filled in but Self Registration Email Domains are filled in</description>
+    <errorConditionFormula>ISBLANK(FS_Self_Registration_Bucket_Account__c) &amp;&amp; !ISBLANK( FS_Self_Registration_Email_Domains__c)</errorConditionFormula>
+    <errorMessage>Self Registration Bucket Account cannot be blank if Self Registration Email Domains are filled in. NOTE: Self Registration Email Domains only works with Domain Matching</errorMessage>
+</ValidationRule>

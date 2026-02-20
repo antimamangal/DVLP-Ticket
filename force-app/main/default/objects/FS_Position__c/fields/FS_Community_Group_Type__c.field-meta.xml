@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Community_Group_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The Type field on Community Group linked to the Position record is populated here. This controls the Positions available. This field will auto populate when Add Position button is clicked on Community Group or Community Group Member object. It is kept as a read only field on the page layout when editing a position.</description>
+    <inlineHelpText>The Type field on Community Group linked to the Position record is populated here. This controls the Positions available. This field will auto populate when Add Position button is clicked on Community Group or Community Group Member object. It is kept as a read only field on the page layout when editing a position.</inlineHelpText>
+    <label>Community Group Type</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Ad Hoc Committee/Task Force</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Ad Hoc Committee/Task Force</label>
+            </value>
+            <value>
+                <fullName>Advisory Council</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Advisory Council</label>
+            </value>
+            <value>
+                <fullName>Alumni Group Community</fullName>
+                <default>false</default>
+                <label>Alumni Group Community</label>
+            </value>
+            <value>
+                <fullName>Board of Trustees</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Board of Trustees</label>
+            </value>
+            <value>
+                <fullName>Board of Trustee Subcommittee</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Board of Trustee Subcommittee</label>
+            </value>
+            <value>
+                <fullName>ChAC</fullName>
+                <default>false</default>
+                <label>ChAC</label>
+            </value>
+            <value>
+                <fullName>Chapter</fullName>
+                <default>true</default>
+                <label>Chapter</label>
+            </value>
+            <value>
+                <fullName>Chapter (in Rejuvenation)</fullName>
+                <default>false</default>
+                <label>Chapter (in Rejuvenation)</label>
+            </value>
+            <value>
+                <fullName>Chapter Leader Community</fullName>
+                <default>false</default>
+                <label>Chapter Leader Community</label>
+            </value>
+            <value>
+                <fullName>Chapter Leaders</fullName>
+                <default>false</default>
+                <label>Chapter Leaders</label>
+            </value>
+            <value>
+                <fullName>Committee</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Committee</label>
+            </value>
+            <value>
+                <fullName>Logic Based Community</fullName>
+                <default>false</default>
+                <label>Logic Based Community</label>
+            </value>
+            <value>
+                <fullName>Manual Community</fullName>
+                <default>false</default>
+                <label>Manual Community</label>
+            </value>
+            <value>
+                <fullName>Member-Created Community</fullName>
+                <default>false</default>
+                <label>Member-Created Community</label>
+            </value>
+            <value>
+                <fullName>Member Created Topic Community</fullName>
+                <default>false</default>
+                <label>Member Created Topic Community</label>
+            </value>
+            <value>
+                <fullName>Member Group</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Member Group</label>
+            </value>
+            <value>
+                <fullName>Member Open Community</fullName>
+                <default>false</default>
+                <label>Member Open Community</label>
+            </value>
+            <value>
+                <fullName>Project Community</fullName>
+                <default>false</default>
+                <label>Project Community</label>
+            </value>
+            <value>
+                <fullName>Public Open Community</fullName>
+                <default>false</default>
+                <label>Public Open Community</label>
+            </value>
+            <value>
+                <fullName>Region</fullName>
+                <default>false</default>
+                <label>Region</label>
+            </value>
+            <value>
+                <fullName>Region Community</fullName>
+                <default>false</default>
+                <label>Region Community</label>
+            </value>
+            <value>
+                <fullName>SIG</fullName>
+                <default>false</default>
+                <label>SIG</label>
+            </value>
+            <value>
+                <fullName>Special Interest Group/Standing Group</fullName>
+                <default>false</default>
+                <label>Special Interest Group/Standing Group</label>
+            </value>
+            <value>
+                <fullName>Standing Group</fullName>
+                <default>false</default>
+                <label>Standing Group</label>
+            </value>
+            <value>
+                <fullName>Task-Force</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Task-Force</label>
+            </value>
+            <value>
+                <fullName>Test Community</fullName>
+                <default>false</default>
+                <label>Test Community</label>
+            </value>
+            <value>
+                <fullName>Topic Specific</fullName>
+                <default>false</default>
+                <label>Topic Specific</label>
+            </value>
+            <value>
+                <fullName>Topic Specific - IGF Ambassadors</fullName>
+                <default>false</default>
+                <label>Topic Specific - IGF Ambassadors</label>
+            </value>
+            <value>
+                <fullName>Topic Specific - ISOC Fundamentals</fullName>
+                <default>false</default>
+                <label>Topic Specific - ISOC Fundamentals</label>
+            </value>
+            <value>
+                <fullName>Volunteer Community</fullName>
+                <default>false</default>
+                <label>Volunteer Community</label>
+            </value>
+            <value>
+                <fullName>Working Group</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Working Group</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Evaluations_for_ISOC_Staff</fullName>
+    <columns>NAME</columns>
+    <columns>ISOC_Region__c</columns>
+    <columns>ISOC_Community_Group__c</columns>
+    <columns>ISOC_Chapter_Evaluation_Round__c</columns>
+    <columns>ISOC_Evaluation_Start_Date__c</columns>
+    <columns>ISOC_Evaluation_End_Date__c</columns>
+    <columns>ISOC_Standing_Status__c</columns>
+    <columns>ISOC_Award_and_Badges_By_Score__c</columns>
+    <columns>ISOC_Completed__c</columns>
+    <columns>ISOC_Published__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Evaluations (for ISOC Staff)</label>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

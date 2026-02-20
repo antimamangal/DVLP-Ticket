@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DefaultSettingOrFlowNeeded</fullName>
+    <active>true</active>
+    <description>Roster Management needs either Default Roster Setting or the Flow To Use filled in.</description>
+    <errorConditionFormula>ISBLANK(Default_Roster_Setting__c) &amp;&amp; ISBLANK(Flow_To_Use__c)</errorConditionFormula>
+    <errorMessage>Default Roster Setting and Flow To Use cannot both be blank</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "7eaf0716-6a34-4369-9df0-e507b19a59ed",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Campaign_Page_List__c",
+  "id" : "6f74bc0c-7cf4-4779-a954-43b80193f7c0",
+  "label" : "Campaign Page List",
+  "objectApiName" : "OrderApi__Campaign_Page__c",
+  "routeType" : "list-a0u",
+  "type" : "route",
+  "urlPrefix" : "campaign-page"
+}

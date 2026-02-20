@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Position__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The Positions available for a particular Community Group Type. When the position record is active or deacvitated, this field is reflected on the Community Group Member record for the following fields: by updating/removing from Role and CGM Position
+Note: Only the highest priority position is updated on the Role field.
+As new Positions values are added, update the Role picklist values on the Community Group Member object.</description>
+    <inlineHelpText>The Positions available for a particular Community Group Type. When the position record is active or deacvitated, this field is reflected on the Community Group Member record for the following fields: by updating/removing from Role and CGM Position
+Note: Only the highest priority position is updated on the Role field.
+As new Positions values are added, update the Role picklist values on the Community Group Member object.</inlineHelpText>
+    <label>Position</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>FS_Community_Group_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Chapter AMS Admin</fullName>
+                <default>false</default>
+                <label>Chapter AMS Administrator</label>
+            </value>
+            <value>
+                <fullName>Chapter President/Leader/Chair</fullName>
+                <default>false</default>
+                <label>Chapter President/Leader/Chair</label>
+            </value>
+            <value>
+                <fullName>Vice Chapter President/Leader/Chair</fullName>
+                <default>false</default>
+                <label>Vice Chapter President/Leader/Chair</label>
+            </value>
+            <value>
+                <fullName>Interim President/Leader/Chair</fullName>
+                <default>false</default>
+                <label>Interim President/Leader/Chair</label>
+            </value>
+            <value>
+                <fullName>Chapter Advisory Council Representative</fullName>
+                <default>false</default>
+                <label>Chapter Advisory Council Representative</label>
+            </value>
+            <value>
+                <fullName>Chapter Treasurer</fullName>
+                <default>false</default>
+                <label>Chapter Treasurer (Financial Officer)</label>
+            </value>
+            <value>
+                <fullName>Chapter Secretary</fullName>
+                <default>false</default>
+                <label>Chapter Secretary</label>
+            </value>
+            <value>
+                <fullName>Chapter Board Member</fullName>
+                <default>false</default>
+                <label>Chapter Board Member</label>
+            </value>
+            <value>
+                <fullName>Chapter Voting Delegate</fullName>
+                <default>false</default>
+                <label>Voting Delegate for ISOC Board of Trustees Elections</label>
+            </value>
+            <value>
+                <fullName>Officer</fullName>
+                <default>false</default>
+                <label>Officer</label>
+            </value>
+            <value>
+                <fullName>SIG SC Chair</fullName>
+                <default>false</default>
+                <label>SIG SC Chair</label>
+            </value>
+            <value>
+                <fullName>SIG SC Vice-Chair</fullName>
+                <default>false</default>
+                <label>SIG SC Vice-Chair</label>
+            </value>
+            <value>
+                <fullName>SIG SC Secretary</fullName>
+                <default>false</default>
+                <label>SIG SC Secretary</label>
+            </value>
+            <value>
+                <fullName>ChAC SC Chair</fullName>
+                <default>false</default>
+                <label>ChAC SC Chair</label>
+            </value>
+            <value>
+                <fullName>ChAC SC Vice Chair</fullName>
+                <default>false</default>
+                <label>ChAC SC Vice Chair</label>
+            </value>
+            <value>
+                <fullName>ChAC SC Secretary</fullName>
+                <default>false</default>
+                <label>ChAC SC Secretary</label>
+            </value>
+            <value>
+                <fullName>Communication Officer</fullName>
+                <default>false</default>
+                <label>Communication Officer</label>
+            </value>
+            <value>
+                <fullName>Coordinator</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Coordinator</label>
+            </value>
+            <value>
+                <fullName>Leader</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Leader</label>
+            </value>
+            <value>
+                <fullName>Manager</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Manager</label>
+            </value>
+            <value>
+                <fullName>Member</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Member</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>ChAC</controllingFieldValue>
+            <valueName>ChAC SC Chair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ChAC</controllingFieldValue>
+            <valueName>ChAC SC Vice Chair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ChAC</controllingFieldValue>
+            <valueName>ChAC SC Secretary</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Chapter AMS Admin</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Chapter President/Leader/Chair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Vice Chapter President/Leader/Chair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Interim President/Leader/Chair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Chapter Advisory Council Representative</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Chapter Treasurer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Chapter Secretary</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Chapter Board Member</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Chapter Voting Delegate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Officer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Chapter</controllingFieldValue>
+            <valueName>Communication Officer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SIG</controllingFieldValue>
+            <valueName>SIG SC Chair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SIG</controllingFieldValue>
+            <valueName>SIG SC Vice-Chair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SIG</controllingFieldValue>
+            <valueName>SIG SC Secretary</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

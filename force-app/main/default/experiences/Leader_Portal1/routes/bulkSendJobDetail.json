@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "4aa2fbd3-a401-4afc-89ec-d5308a74f7ef",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Bulk_Send_Job_Detail__c",
+  "id" : "1b8afccd-5490-4e26-a1df-91af177bafb3",
+  "label" : "Bulk Send Job Detail",
+  "objectApiName" : "mcdm_15__Bulk_Send_Job__c",
+  "routeType" : "detail-a3G",
+  "type" : "route",
+  "urlPrefix" : "bulk-send-job"
+}

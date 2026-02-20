@@ -1,0 +1,129 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "ddd8a2bc-ad3a-472d-b419-392dfcb20bc6",
+  "label" : "Account Management",
+  "regions" : [ {
+    "id" : "a96b94d9-5f88-4b76-8b14-0633289921eb",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<h1 style=\"text-align: center;\">                 <b style=\"font-size: 20px; color: #1e2443;\">Account Management</b>             </h1>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "3be1a787-c983-4c8b-bc4a-e2b1c6874e1c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "c6d3a229-4ad9-4f42-a2fd-3215bef954a4",
+          "activeTab" : "tab1",
+          "tabs" : [ {
+            "UUID" : "dc4f921e-b969-44cd-958f-81b10ac7d502",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ {
+              "attributes" : {
+                "customTitle" : "Members",
+                "parentRecordId" : "{!CurrentUser.accountId}",
+                "relatedListName" : "Users",
+                "showBreadCrumbs" : "false",
+                "showCustomTitle" : "true",
+                "showManualRefreshButton" : "false",
+                "showRowNumbers" : "false"
+              },
+              "fqn" : "forceCommunity:relatedList"
+            } ],
+            "tabKey" : "tab1",
+            "tabName" : "Members"
+          }, {
+            "UUID" : "5aa35d26-1a1e-413e-b06e-f0e7c338481c",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ {
+              "attributes" : {
+                "recordId" : "{!CurrentUser.accountId}"
+              },
+              "fqn" : "forceCommunity:accountBrandRecord"
+            } ],
+            "tabKey" : "tab2",
+            "tabName" : "Branding"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "c6d3a229-4ad9-4f42-a2fd-3215bef954a4",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "customTitle" : "Members",
+            "parentRecordId" : "{!CurrentUser.accountId}",
+            "relatedListName" : "Users",
+            "showBreadCrumbs" : false,
+            "showCustomTitle" : true,
+            "showManualRefreshButton" : false,
+            "showRowNumbers" : false
+          },
+          "componentName" : "forceCommunity:relatedList",
+          "id" : "989ac705-8fff-457a-b9eb-45f4f68cca07",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "dc4f921e-b969-44cd-958f-81b10ac7d502",
+        "regionLabel" : "Members",
+        "regionName" : "tab1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!CurrentUser.accountId}"
+          },
+          "componentName" : "forceCommunity:accountBrandRecord",
+          "id" : "666a241f-22cd-46c9-bdf6-afe0399e10dc",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "5aa35d26-1a1e-413e-b06e-f0e7c338481c",
+        "regionLabel" : "Branding",
+        "regionName" : "tab2",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3efa4229-8e79-4fbe-abe2-02c5c32f2ba8",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "aeb60d28-6897-4dfa-99e5-8e6e4adfff7a",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Account Management"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "7e99d441-69c5-4c6c-b391-03265873e0c1",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5a507aef-7a9d-4f25-b5dd-884d1e4a0fb6",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "account-management"
+}

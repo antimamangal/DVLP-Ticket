@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Is_Primary_Account_Validation_Rule</fullName>
+    <active>true</active>
+    <description>Validation rule on modifying the Is Primary Account</description>
+    <errorConditionFormula>AND(NOT(ISNEW()),  FS_Parent_Account__c != NULL,  FS_Child_Contact__c != NULL, ISCHANGED(FS_Status__c), ISCHANGED(FS_Is_Primary_Account__c), 
+	ISPICKVAL(PRIORVALUE(FS_Status__c),&quot;Active&quot;),
+	OR( AND( 	ISCHANGED( FS_Start_Date__c), 
+				FS_Start_Date__c &gt; TODAY () 
+				 
+			)
+		,AND( 	ISCHANGED( FS_End_Date__c), 
+				FS_End_Date__c &lt;= TODAY ()
+			)	
+	)
+)</errorConditionFormula>
+    <errorDisplayField>FS_Is_Primary_Account__c</errorDisplayField>
+    <errorMessage>Is Primary Account cannot be changed while changing the status from Active to either Past or Future</errorMessage>
+</ValidationRule>

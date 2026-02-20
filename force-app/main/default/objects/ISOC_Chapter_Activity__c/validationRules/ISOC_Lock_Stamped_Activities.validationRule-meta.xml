@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Lock_Stamped_Activities</fullName>
+    <active>true</active>
+    <description>When an activity has been stamped with a Chapter Evaluation, it should no longer be editable.</description>
+    <errorConditionFormula>AND(
+			 NOT(ISCHANGED( ISOC_Chapter_Evaluation__c )),
+			 NOT(ISBLANK( ISOC_Chapter_Evaluation__c ))
+)</errorConditionFormula>
+    <errorMessage>This chapter activity cannot be edited anymore. It has already been taken into account for a chapter evaluation.</errorMessage>
+</ValidationRule>

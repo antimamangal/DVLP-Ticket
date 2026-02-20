@@ -1,0 +1,10 @@
+.fs-button {
+    cursor: pointer;
+    color: white;
+    border-radius: 20px;
+    background-color: #009b00;
+}
+
+.fs-gap {
+    gap: 20px;
+}

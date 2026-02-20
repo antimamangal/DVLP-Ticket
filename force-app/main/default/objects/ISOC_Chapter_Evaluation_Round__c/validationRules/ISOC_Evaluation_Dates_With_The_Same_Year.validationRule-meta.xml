@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Evaluation_Dates_With_The_Same_Year</fullName>
+    <active>true</active>
+    <description>Validates whether the same year is specified in Evaluation Start Date and Evaluation End Date.</description>
+    <errorConditionFormula>YEAR(ISOC_Evaluation_Period_Start_Date__c) &lt;&gt; YEAR(ISOC_Evaluation_Period_End_Date__c)</errorConditionFormula>
+    <errorMessage>The same year should be specified in Evaluation Start Date and Evaluation End Date.</errorMessage>
+</ValidationRule>

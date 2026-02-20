@@ -1,0 +1,102 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:InvoiceLayout1",
+  "dataProviders" : [ ],
+  "id" : "94abb167-4b3e-4d36-a897-3dffc8cd1cc1",
+  "label" : "Refund",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementHeader",
+      "id" : "82974d14-cd48-42a8-95d8-30f66faab2ab",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b4a5c113-4068-4dce-b079-feafb973de5d",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCompanyInfo",
+      "id" : "c955f7bc-1d74-4d71-8ca8-305b3d439a7e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d7214693-fab2-40a3-97ad-25b3b329da71",
+    "regionName" : "companyInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCustomerInfo",
+      "id" : "508094d6-483a-424b-b43a-410562967e9a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "479403d9-2ab7-4e91-9603-b8965a26ae4d",
+    "regionName" : "customerInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementDataTable",
+      "id" : "eb34fd22-efad-4bff-ba52-756e6306d70e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d7c649a0-5449-4e85-a016-d332c809b290",
+    "regionName" : "detail",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementMemo",
+      "id" : "13c36e35-4b73-40b7-a73e-ee1225eea41f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ee73bf2e-d225-41da-bfcb-cd9b8c503515",
+    "regionName" : "additionalInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementSummary",
+      "id" : "0c935b5c-5ad5-4636-b341-174f0e1b1abe",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c0c752df-f8ba-42ea-ac95-ab201c0aa2a9",
+    "regionName" : "summaryInfo",
+    "type" : "region"
+  }, {
+    "id" : "ca789def-7836-4e1a-b441-4e9580bdd01d",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Refund"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "eb17c3ce-9c61-4913-93d9-c81cd0fe6909",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "711dc4cd-a022-43dc-92da-4b06718f4c85",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Refund"
+}

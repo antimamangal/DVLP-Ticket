@@ -1,0 +1,11 @@
+{
+  "cmsSettings" : { },
+  "currentThemeId" : "1fe47062-90d6-4e95-a781-79eaa0a57c30",
+  "headMarkup" : null,
+  "id" : "cb03c1f2-89ef-4071-91d3-4d80047dcb14",
+  "isLockerServiceEnabled" : true,
+  "isRelaxedCSPLevel" : false,
+  "label" : "main",
+  "templateName" : "Starter Template",
+  "type" : "appPage"
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>User_View_Restriction_Query__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The WHERE part of a query that determines whether a User can see this particular roster or not.
+            This query is based on the User object. Use :usrObj to reference fields on the logged in User and
+            :selectedId to reference the ID selected from Roster Management.</description>
+    <inlineHelpText>The WHERE part of a query that determines whether a User can see this particular roster or not.
+            This query is based on the User object.</inlineHelpText>
+    <label>User View Restriction Query</label>
+    <length>10000</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

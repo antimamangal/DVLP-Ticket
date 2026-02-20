@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "ea58fa29-e42d-4097-856c-81457f6383f5",
+    "propertyOverrides" : {
+      "activeViewId" : "33283298-7c0c-42bf-8e79-4df238aa398b"
+    },
+    "targetId" : "178979f6-f187-4c00-b895-fdaa58cffbf5",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Community_Group_Detail_CommunityGroupMCDM_Page",
+  "id" : "5a3344d6-a6b5-41f1-ae4d-78f7804f58bc",
+  "type" : "experienceVariation"
+}

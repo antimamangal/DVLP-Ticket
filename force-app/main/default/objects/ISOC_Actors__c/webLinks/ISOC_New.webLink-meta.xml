@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_New</fullName>
+    <availability>online</availability>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>true</requireRowSelection>
+    <url>/lightning/cmp/c__isocActorManager?c__sourceId={!ISOC_Advocacy_Action__c.Id}{!ISOC_Advocacy_Campaign__c.Id}{!ISOC_Awards__c.Id}{!ISOC_Community_Centered_Connectivity__c.Id}{!Event.Id}{!ISOC_Event_Report__c.Id}{!ISOC_Fellowship_Program__c.Id}{!ISOC_IXP__c.Id}{!ISOC_Paper_Submission__c.Id}{!ISOC_Partner_Engagement__c.Id}{!ISOC_Reference__c.Id}{!ISOC_Sustainable_Technical_Community__c.Id}{!ISOC_Training__c.Id}{!ISOC_Research__c.Id}{!ISOC_Outgoing_Grants__c.Id}</url>
+</WebLink>

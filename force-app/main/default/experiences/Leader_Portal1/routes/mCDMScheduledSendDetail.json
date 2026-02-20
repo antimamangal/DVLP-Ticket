@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "34bff072-2be1-4121-bc6d-e7b27ca5626a",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "MCDM_Scheduled_Send_Detail__c",
+  "id" : "956afbb0-27f8-401a-8952-035a68b9eb6b",
+  "label" : "MCDM Scheduled Send Detail",
+  "objectApiName" : "mcdm_15__ScheduledSend__c",
+  "routeType" : "detail-a3o",
+  "type" : "route",
+  "urlPrefix" : "scheduledsend"
+}

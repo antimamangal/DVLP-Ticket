@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Active_Membership_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Active Membership Type of Company</description>
+    <externalId>false</externalId>
+    <formula>FS_Active_Membership__r.OrderApi__Item__r.Name</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Active Membership Type of Company</inlineHelpText>
+    <label>Active Membership Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

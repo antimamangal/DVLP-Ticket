@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Allow_Upload__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Whether users can upload files to CloudStorage from this object</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Check to enable file upload functionality for this object</inlineHelpText>
+    <label>Allow Upload</label>
+    <type>Checkbox</type>
+</CustomField>

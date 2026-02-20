@@ -1,0 +1,66 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "7cb605d0-f478-4b87-a7fa-66f336e7900a",
+  "label" : "Campaign Member Detail",
+  "regions" : [ {
+    "id" : "87729981-dc9b-4fc0-9027-96a6a02b58d6",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "106ac2c4-e2b6-4224-a7a6-0331bf37777a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "detailsTabLabel" : "Details",
+        "discussionsTabLabel" : "Feed",
+        "recordId" : "{!recordId}",
+        "relatedTabLabel" : "Related",
+        "showLegacyActivityComposer" : false,
+        "tab1Type" : "details",
+        "tab2Type" : "related",
+        "tab3Type" : "chatter",
+        "tab4Type" : "none",
+        "timelineTabLabel" : "Activity"
+      },
+      "componentName" : "forceCommunity:recordHomeTabs",
+      "id" : "8f2806e5-1a57-46ba-8e90-f6c1ef049d90",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8badad3e-2f15-4b4d-a8fc-97efe7998058",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "f961bfc2-d439-44bb-9d41-f110dc68b792",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "2f637f66-eacf-4837-a259-031f6b033c05",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "e8e6bd2c-3b0c-4d57-80d1-01fcc5614b67",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-00v"
+}

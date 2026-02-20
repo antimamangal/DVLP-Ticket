@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "7a8f693d-481e-4b85-85f2-db76bf43f4c3",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Chapter_Email_Related_List__c",
+  "id" : "60d72a48-413b-4f61-809e-4e155f94dfde",
+  "label" : "Chapter Email Related List",
+  "objectApiName" : "ISOC_Chapter_Email__c",
+  "routeType" : "relatedlist-a4Y",
+  "type" : "route",
+  "urlPrefix" : "isoc-chapter-email"
+}

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>CMC</fullName>
+        <default>false</default>
+        <label>CMC</label>
+    </customValue>
+    <customValue>
+        <fullName>Collaborative Systems</fullName>
+        <default>false</default>
+        <label>Collaborative Systems</label>
+    </customValue>
+    <customValue>
+        <fullName>Community Engagement</fullName>
+        <default>false</default>
+        <label>Community Engagement</label>
+    </customValue>
+    <customValue>
+        <fullName>Empowerment</fullName>
+        <default>false</default>
+        <label>Empowerment</label>
+    </customValue>
+    <customValue>
+        <fullName>Executive Org</fullName>
+        <default>false</default>
+        <label>Executive Org</label>
+    </customValue>
+    <customValue>
+        <fullName>External Engagement</fullName>
+        <default>false</default>
+        <label>External Engagement</label>
+    </customValue>
+    <customValue>
+        <fullName>Finance</fullName>
+        <default>false</default>
+        <label>Finance</label>
+    </customValue>
+    <customValue>
+        <fullName>Foundation</fullName>
+        <default>false</default>
+        <label>Foundation</label>
+    </customValue>
+    <customValue>
+        <fullName>Funding Program Office</fullName>
+        <default>false</default>
+        <label>Funding Program Office</label>
+    </customValue>
+    <customValue>
+        <fullName>Fundraising</fullName>
+        <default>false</default>
+        <label>Fundraising</label>
+    </customValue>
+    <customValue>
+        <fullName>Global HR</fullName>
+        <default>false</default>
+        <label>Global HR</label>
+    </customValue>
+    <customValue>
+        <fullName>Global IT</fullName>
+        <default>false</default>
+        <label>Global IT</label>
+    </customValue>
+    <customValue>
+        <fullName>IT</fullName>
+        <default>false</default>
+        <label>IT</label>
+    </customValue>
+    <customValue>
+        <fullName>Legal</fullName>
+        <default>false</default>
+        <label>Legal</label>
+    </customValue>
+    <customValue>
+        <fullName>Philanthropy</fullName>
+        <default>false</default>
+        <label>Philanthropy</label>
+    </customValue>
+    <customValue>
+        <fullName>Program Operations/IT</fullName>
+        <default>false</default>
+        <label>Program Operations/IT</label>
+    </customValue>
+    <customValue>
+        <fullName>Project Management</fullName>
+        <default>false</default>
+        <label>Project Management</label>
+    </customValue>
+    <customValue>
+        <fullName>Projects &amp; Project Experts</fullName>
+        <default>false</default>
+        <label>Projects &amp; Project Experts</label>
+    </customValue>
+    <customValue>
+        <fullName>SAI</fullName>
+        <default>false</default>
+        <label>SAI</label>
+    </customValue>
+    <customValue>
+        <fullName>Training and e-Learning</fullName>
+        <default>false</default>
+        <label>Training and e-Learning</label>
+    </customValue>
+    <description>List of departments</description>
+    <masterLabel>Department</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

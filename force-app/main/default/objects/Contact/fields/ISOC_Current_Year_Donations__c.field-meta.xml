@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Current_Year_Donations__c</fullName>
+    <description>Total amount of donations made in current FY</description>
+    <inlineHelpText>Total amount of donations made in current FY</inlineHelpText>
+    <label>Current Year Donations</label>
+    <summarizedField>ISOC_Donation__c.ISOC_Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>ISOC_Donation__c.ISOC_Date__c</field>
+        <operation>greaterOrEqual</operation>
+        <value>1/1/2026</value>
+    </summaryFilterItems>
+    <summaryForeignKey>ISOC_Donation__c.ISOC_Contact__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

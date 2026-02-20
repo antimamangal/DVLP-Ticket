@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Score_Participation_Chapter_AC_Election__c</fullName>
+    <formula>IF( ISOC_Participation_to_Chaptr_AC_Election__c = TRUE, 0.1,0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Gets calculated based on participation in the Chapter ChAC election.
+If Participated in the Chapter ChAC Election: yes = 10%, else 0</inlineHelpText>
+    <label>Score Participation ChAC Election</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

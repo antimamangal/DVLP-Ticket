@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "6918bb44-33eb-4120-bb0f-17e364757c36",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Distributed_Marketing__c",
+  "id" : "313cec78-5c9a-4999-a72f-4f9303f3663b",
+  "label" : "Distributed Marketing",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-distributed-marketing",
+  "type" : "route",
+  "urlPrefix" : "distributed-marketing"
+}

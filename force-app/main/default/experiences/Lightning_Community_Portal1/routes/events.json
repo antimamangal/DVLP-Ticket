@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "ee4534c2-f24a-4dee-abe0-9154fd47b7a6",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Events",
+  "id" : "b498101e-69e1-4f20-982b-c04b5f6f984b",
+  "label" : "Events",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-Events",
+  "type" : "route",
+  "urlPrefix" : "events"
+}

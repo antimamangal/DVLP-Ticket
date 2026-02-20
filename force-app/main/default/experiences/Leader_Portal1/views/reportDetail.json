@@ -1,0 +1,48 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "04c5fa3f-f133-4e17-a589-b42573c6d7d8",
+  "label" : "Report Detail",
+  "regions" : [ {
+    "id" : "e4cd1c1d-5da0-4897-8227-e4009ce77332",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:reportPage",
+      "id" : "59dca919-9617-46d7-b6ea-023ecf1f9ca5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d7a06313-015e-4b25-819b-6804601d6342",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "9f1e8059-f3bf-4e4f-aa69-865cbc8a239a",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "57e8f6c9-e871-46a3-8dc0-0f91cd4da1ec",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "112a9266-3a81-43ab-a45f-e03ed6516804",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-00O"
+}

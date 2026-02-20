@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pending_Applications</fullName>
+    <columns>NAME</columns>
+    <columns>ISOC_Contact__c</columns>
+    <columns>ISOC_Email_Address__c</columns>
+    <columns>ISOC_Global_Member_ID__c</columns>
+    <columns>ISOC_Community_Group__c</columns>
+    <columns>ISOC_Status__c</columns>
+    <columns>Mass_Approve__c</columns>
+    <columns>ISOC_Term_Start_Date__c</columns>
+    <columns>ISOC_Term_End_Date__c</columns>
+    <columns>ISOC_Term_Grace_Period_End_Date__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ISOC_Status__c</field>
+        <operation>equals</operation>
+        <value>Pending</value>
+    </filters>
+    <filters>
+        <field>Mass_Approve__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <label>Pending Applications</label>
+    <sharedTo>
+        <allPartnerUsers></allPartnerUsers>
+    </sharedTo>
+</ListView>

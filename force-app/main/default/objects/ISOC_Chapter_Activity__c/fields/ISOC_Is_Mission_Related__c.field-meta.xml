@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Is_Mission_Related__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Check this box if the activity is mission related</description>
+    <inlineHelpText>Check this box if the activity is mission related [Completed by an ISOC CEM]</inlineHelpText>
+    <label>Is Mission Related</label>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

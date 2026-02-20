@@ -1,0 +1,11 @@
+<template>
+    <c-fs_-member-datatable record-id={recordId}
+                            object-api-name={objectApiName}
+                            title="Renew"
+                            continue-button-name="Renew"
+                            column-variant="WithGraceEndDate"
+                            message="The selected members subscriptions will be extended."
+                            onclose={doClose}
+                            oncontinue={doRenew}>
+    </c-fs_-member-datatable>
+</template>

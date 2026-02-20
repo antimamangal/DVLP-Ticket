@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Use_Sales_Order_Id__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Only uses the sales order id field in the sales order checkout URL. When unchecked, it will use the Encrypted Id field on the sales order. Check this if you are on 2019 R1.</inlineHelpText>
+    <label>Use Sales Order Id</label>
+    <type>Checkbox</type>
+</CustomField>

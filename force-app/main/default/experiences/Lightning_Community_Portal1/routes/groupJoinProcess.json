@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "40e49016-7be5-4a26-8163-7993e4542e2e",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "groupjoinprocess__c",
+  "id" : "65f0d349-42f2-4996-8a86-f2f0376af02c",
+  "label" : "Group Join Process",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-group-join-process",
+  "type" : "route",
+  "urlPrefix" : "group-join-process"
+}

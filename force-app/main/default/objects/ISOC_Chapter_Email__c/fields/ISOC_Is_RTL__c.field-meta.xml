@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Is_RTL__c</fullName>
+    <defaultValue>true</defaultValue>
+    <description>Indicates if the email content should be displayed in Right-to-Left (RTL) format for Arabic and other RTL languages.</description>
+    <inlineHelpText>Enable this for Arabic or other RTL languages to align text correctly.</inlineHelpText>
+    <label>Right-to-Left Mode</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

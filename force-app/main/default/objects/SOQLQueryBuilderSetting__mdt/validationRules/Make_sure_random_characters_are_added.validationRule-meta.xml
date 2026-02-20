@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Make_sure_random_characters_are_added</fullName>
+    <active>true</active>
+    <errorConditionFormula>NOT(CONTAINS(MasterLabel, &apos;-&apos;))</errorConditionFormula>
+    <errorDisplayField>MasterLabel</errorDisplayField>
+    <errorMessage>Please ensure there is a dash, followed by some random characters at the end of the name example My Name - 24uiRhjn@$</errorMessage>
+</ValidationRule>

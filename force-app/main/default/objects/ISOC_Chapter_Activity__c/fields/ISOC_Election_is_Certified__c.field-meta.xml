@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Election_is_Certified__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates if the Election is Certified</description>
+    <inlineHelpText>Indicates if the Election is Certified</inlineHelpText>
+    <label>Election is Certified</label>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

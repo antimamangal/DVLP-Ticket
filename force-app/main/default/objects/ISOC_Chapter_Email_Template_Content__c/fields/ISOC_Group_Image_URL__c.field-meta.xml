@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Group_Image_URL__c</fullName>
+    <description>URL to the Community Group&apos;s Logo.</description>
+    <inlineHelpText>URL to the Community Group&apos;s Logo.</inlineHelpText>
+    <label>Group Image URL</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Url</type>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This permission set allows the user to Export Reports. This is to be assigned to chapter officers where the Chapter has signed a DSA.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Export Reports</label>
+    <license>Partner Community</license>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ExportReport</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>RunReports</name>
+    </userPermissions>
+</PermissionSet>

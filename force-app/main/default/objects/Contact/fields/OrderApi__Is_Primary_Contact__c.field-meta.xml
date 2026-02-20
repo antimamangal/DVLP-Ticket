@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OrderApi__Is_Primary_Contact__c</fullName>
+    <deprecated>false</deprecated>
+    <formula>Id == Account.OrderApi__Primary_Contact__r.Id</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>The primary contact of an Account [All Types included. Individual, Company, Chapter, etc..]</inlineHelpText>
+    <label>Is Primary Contact</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

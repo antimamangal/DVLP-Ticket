@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "d459318e-c6de-483c-b7ad-7530ff93de24",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Group_Application_Related_List__c",
+  "id" : "475391c3-976e-4e25-bb2c-9ce017507b55",
+  "label" : "Group Application Related List",
+  "objectApiName" : "ISOC_Group_Application__c",
+  "routeType" : "relatedlist-a2e",
+  "type" : "route",
+  "urlPrefix" : "isoc-group-application"
+}

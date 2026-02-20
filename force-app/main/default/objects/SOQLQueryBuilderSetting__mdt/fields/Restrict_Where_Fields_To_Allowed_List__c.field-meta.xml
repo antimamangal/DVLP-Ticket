@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Where_Fields_To_Allowed_List__c</fullName>
+    <defaultValue>true</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Check if you want to restrict the where fields to the where fields allowed list.</description>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Check if you want to restrict the where fields to the where fields allowed list.</inlineHelpText>
+    <label>Restrict Where Fields To Allowed List</label>
+    <type>Checkbox</type>
+</CustomField>

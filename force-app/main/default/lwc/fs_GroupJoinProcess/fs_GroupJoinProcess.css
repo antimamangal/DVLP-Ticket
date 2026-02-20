@@ -1,0 +1,28 @@
+.fs-button--cursor {
+    cursor: pointer;
+}
+
+.fs-button {
+    color: white;
+    border-radius: 20px;
+}
+
+.fs-button--confirm[data-disabled="false"] {
+    background-color: #009b00;
+}
+
+.fs-button--confirm[data-disabled="true"] {
+    background-color: #595959;
+}
+
+.fs-button--grayed-out {
+    background-color: #595959;
+}
+
+a.fs-href {
+    color: #5fb9fd;
+}
+
+.fs-bold {
+    font-weight: bold;
+}

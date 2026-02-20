@@ -1,0 +1,44 @@
+<!--
+/**
+ * /*************************************************************************
+ *
+ * fusionSpan CONFIDENTIAL
+ * __________________
+ *
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of fusionSpan LLC,
+ * The intellectual and technical concepts contained
+ * herein are proprietary to fusionSpan
+ * and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from fusionSpan.
+ */
+ -->
+
+<!-- Fs Fields Setup Main -->
+<template>
+    <div if:true={isLoaded}>
+        <c-fs-fields-setup-table
+                lwc:if={isPage1}
+                record-id={recordId}
+                is-loaded={isLoaded}
+                fields-list={fieldsList}
+                field-name-with-a-p-i-names={fieldNameWithAPINames}
+                field-types={fieldTypes}
+                next-page-label={nextPageLabel}
+                sort-field-selected={sortField}
+                sort-direction-selected={sortDirection}
+        ></c-fs-fields-setup-table>
+        <c-fs-fields-setup-tile
+                lwc:elseif={isPage2}
+                field-types={fieldTypes}
+                field-list={orderedList}
+                tile-view-settings={tileViewSettings}
+                onpage_change={handleNextPage}
+        ></c-fs-fields-setup-tile>
+    </div>
+</template>

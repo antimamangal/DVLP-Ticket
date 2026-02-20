@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Is_Donor__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Account is flagged as a Donor</description>
+    <inlineHelpText>Account is flagged as a Donor</inlineHelpText>
+    <label>Is Donor</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

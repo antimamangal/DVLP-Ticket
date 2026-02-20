@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NON_NULL</fullName>
+    <active>true</active>
+    <description>Checking if the field is a Null Value. This validation has been created to avoid a bug in the Leader Portal (UI).</description>
+    <errorConditionFormula>ISNULL( ISOC_Number_of_Participants__c )</errorConditionFormula>
+    <errorDisplayField>ISOC_Number_of_Participants__c</errorDisplayField>
+    <errorMessage>Please specify the Number of Participants. If there are no participants, enter 0 in the Number of Participants field.</errorMessage>
+</ValidationRule>

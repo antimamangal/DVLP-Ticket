@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Field_Set__c</fullName>
+    <deprecated>false</deprecated>
+    <description>API Name of the Object Field Set to use. The field set will determine which fields to display when selecting between multiple parent objects.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>API Name of the Object Field Set to use. The field set will determine which fields to display when selecting between multiple parent objects.</inlineHelpText>
+    <label>Object Field Set</label>
+    <length>255</length>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

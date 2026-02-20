@@ -1,0 +1,35 @@
+<template>
+    <lightning-quick-action-panel header={title}>
+        <div class="slds-is-relative">
+            <template lwc:if={communityGroupMembers}>
+                <p class="slds-m-top_small slds-m-bottom_small">
+                    {message}
+                </p>
+
+                <lightning-datatable key-field="Id"
+                                     columns={columns}
+                                     onrowselection={handleMemberSelection}
+                                     data={communityGroupMembers}
+                                     sorted-by={sortBy}
+                                     sorted-direction={sortDirection}
+                                     onsort={handleSorting}>
+                </lightning-datatable>
+            </template>
+
+            <template lwc:if={showSpinner}>
+                <lightning-spinner size="medium"></lightning-spinner>
+            </template>
+        </div>
+
+        <div slot="footer">
+            <template lwc:if={showButtons}>
+                <lightning-button
+                        variant="brand"
+                        label={continueButtonName}
+                        onclick={doContinue}
+                        class="slds-m-left_x-small"
+                ></lightning-button>
+            </template>
+        </div>
+    </lightning-quick-action-panel>
+</template>

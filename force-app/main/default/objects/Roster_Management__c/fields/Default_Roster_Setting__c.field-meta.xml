@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Default_Roster_Setting__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>Default Roster Setting. If no flow is specified, this Roster Setting is used.</description>
+    <inlineHelpText>Default Roster Setting. If no flow is specified, this Roster Setting is used.</inlineHelpText>
+    <label>Default Roster Setting</label>
+    <referenceTo>Roster_Setting__c</referenceTo>
+    <relationshipLabel>Roster Managements</relationshipLabel>
+    <relationshipName>Roster_Managements</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

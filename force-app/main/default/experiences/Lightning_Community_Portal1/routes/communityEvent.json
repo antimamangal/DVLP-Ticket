@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "bad40773-aa29-4bfa-bd5c-8f32a7e9793e",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Community_Event",
+  "id" : "ff445c81-80ef-45c3-9f3a-b6ffbfef2e7b",
+  "label" : "Community Event",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-Community Event",
+  "type" : "route",
+  "urlPrefix" : "community-event"
+}

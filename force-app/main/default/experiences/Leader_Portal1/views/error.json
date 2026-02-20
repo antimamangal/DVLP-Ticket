@@ -1,0 +1,48 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "d2ca7fa7-d2da-4b92-a0da-6c76e8005fdb",
+  "label" : "Error",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p>This page does not exist or you may not have access to it! </p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "e242fcf9-b62f-41fb-9d8c-a752f832b2fb",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "726af660-5e2b-44fb-85f3-67e09bce72ac",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "780a3b12-bc13-4467-8131-130f4fd48a2a",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "5035ea0a-1002-4576-8a1d-0ff541afd2fa",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Error"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "811b33a7-c5d8-46f5-9b25-252c92ae38b8",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f5a749b8-af6f-4ec6-83e3-0263ead079e8",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "error"
+}

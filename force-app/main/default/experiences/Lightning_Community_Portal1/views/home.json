@@ -1,0 +1,90 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "ac186266-581c-4333-89d5-5e18d5b665d3",
+  "label" : "Home",
+  "regions" : [ {
+    "id" : "e180b834-8bf2-477a-949b-363f5c5c3584",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "defaultRoute" : "/profile"
+      },
+      "componentName" : "LTE:PageContainer",
+      "id" : "4e59c096-3bcc-4866-b395-2ad55a85176d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : {
+        "small" : "977492d4-63b7-4835-bb01-385e312be3bc"
+      },
+      "type" : "component"
+    } ],
+    "id" : "79eb3663-caa7-4355-8032-f573d8f84c62",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "08ca4e50-cec2-47e0-9b33-9aed083b3174",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Home"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "d4ddea8d-70a6-48d5-841b-b22129f92a9c",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0afc7e58-1c0f-49d8-a6a6-82da66667f42",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:ISOC_TopNav",
+      "id" : "2840b367-515e-4cc5-bf72-8166748c9466",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "f9bcea93-13fc-47e4-a2dc-b02726eccc5f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : {
+        "small" : "25629299-f4e6-43a9-a8f0-80bd5e5b31a8"
+      },
+      "renditions" : [ {
+        "id" : "25629299-f4e6-43a9-a8f0-80bd5e5b31a8",
+        "renditionValue" : {
+          "isVisible" : true
+        },
+        "type" : "renditionComponent"
+      } ],
+      "type" : "component"
+    } ],
+    "id" : "1bd870dd-aa42-44b9-8043-86ad725e62d0",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "0b17e966-1047-4fb9-b719-b794ffe17605",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "e030bc2b-60d6-4bb2-b7b7-09c88314a07f",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "home"
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Linked_Sales_Order__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>This is the sales order that was created from this opportunity. This can be defined by your system admin to automatically happen when the opportunity reaches a particular stage.</description>
+    <inlineHelpText>This is the sales order that was created from this opportunity. This can be defined by your system admin to automatically happen when the opportunity reaches a particular stage.</inlineHelpText>
+    <label>Linked Sales Order</label>
+    <referenceTo>OrderApi__Sales_Order__c</referenceTo>
+    <relationshipLabel>Opportunities</relationshipLabel>
+    <relationshipName>Opportunities</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

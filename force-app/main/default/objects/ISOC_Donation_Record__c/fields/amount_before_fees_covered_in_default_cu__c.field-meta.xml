@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>amount_before_fees_covered_in_default_cu__c</fullName>
+    <description>Amount before fees covered by supporter in organizationʼs default currency at the time of the donation</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Amount before fees covered by supporter in organizationʼs default currency at the time of the donation</inlineHelpText>
+    <label>Amount Before Fees Covered In Default Cu</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

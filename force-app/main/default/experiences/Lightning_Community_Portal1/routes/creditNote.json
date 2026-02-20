@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "17e4ec41-3b11-4f5c-a7bb-6b5f64c61c08",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Credit_Note",
+  "id" : "641a0c31-b4c3-4715-8d83-e7bfea807998",
+  "label" : "Credit Note",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-Credit Note",
+  "type" : "route",
+  "urlPrefix" : "credit-note"
+}

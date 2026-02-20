@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Completed_Programs__c</fullName>
+    <description>Programs completed by Alumni</description>
+    <inlineHelpText>Programs completed by Alumni</inlineHelpText>
+    <label>Completed Programs</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>AfPIF Fellowship</fullName>
+                <default>false</default>
+                <label>AfPIF Fellowship</label>
+            </value>
+            <value>
+                <fullName>Early Career Fellowship</fullName>
+                <default>false</default>
+                <label>Early Career Fellowship</label>
+            </value>
+            <value>
+                <fullName>IGF Ambassador Program</fullName>
+                <default>false</default>
+                <label>IGF Ambassador Program</label>
+            </value>
+            <value>
+                <fullName>IGF Youth Ambassador Program</fullName>
+                <default>false</default>
+                <label>IGF Youth Ambassador Program</label>
+            </value>
+            <value>
+                <fullName>Learning @ Internet Society Track - Internet Defense Champion</fullName>
+                <default>false</default>
+                <label>Learning @ Internet Society Track - Internet Defense Champion</label>
+            </value>
+            <value>
+                <fullName>Learning @ Internet Society Track - Internet Policy &amp; Advocacy Champion</fullName>
+                <default>false</default>
+                <label>Learning @ Internet Society Track - Internet Policy &amp; Advocacy Champion</label>
+            </value>
+            <value>
+                <fullName>Learning @ Internet Society Track - Network Operations Specialist</fullName>
+                <default>false</default>
+                <label>Learning @ Internet Society Track - Network Operations Specialist</label>
+            </value>
+            <value>
+                <fullName>Learning @ Internet Society Track - Online Safety Specialist</fullName>
+                <default>false</default>
+                <label>Learning @ Internet Society Track - Online Safety Specialist</label>
+            </value>
+            <value>
+                <fullName>Learning @ Internet Society Tutor Training</fullName>
+                <default>false</default>
+                <label>Learning @ Internet Society Tutor Training</label>
+            </value>
+            <value>
+                <fullName>MANRS Fellowship</fullName>
+                <default>false</default>
+                <label>MANRS Fellowship</label>
+            </value>
+            <value>
+                <fullName>Mid Career Fellowship</fullName>
+                <default>false</default>
+                <label>Mid Career Fellowship</label>
+            </value>
+            <value>
+                <fullName>Policymakers Program</fullName>
+                <default>false</default>
+                <label>Policymakers Program</label>
+            </value>
+            <value>
+                <fullName>Pulse Research Fellowship</fullName>
+                <default>false</default>
+                <label>Pulse Research Fellowship</label>
+            </value>
+            <value>
+                <fullName>Youth@IGF Fellowship</fullName>
+                <default>false</default>
+                <label>Youth@IGF Fellowship</label>
+            </value>
+            <value>
+                <fullName>Youth Ambassador Program</fullName>
+                <default>false</default>
+                <label>Youth Ambassador Program</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>6</visibleLines>
+</CustomField>

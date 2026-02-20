@@ -1,0 +1,60 @@
+<template>
+    <lightning-card title="Add Multiple Actors" icon-name="standard:people">
+        <div class="slds-p-around_medium">
+            <h3 class="slds-section-title--divider">Select Actor Details</h3>
+            <div class="slds-grid slds-gutters slds-m-bottom_medium">
+                <div class="slds-col slds-size_1-of-5">
+                    <c-isoc-custom-lookup label="Account" object-api-name="Account"
+                        onrecordselected={handleAccountSelected} unique-key="actorAccountLookup"
+                        disabled={isAccountLookupDisabled}
+                        filter-clause="ISOC_Account_Type__c IN ('Corporation', 'Chapter')">
+                    </c-isoc-custom-lookup>
+                </div>
+                <div class="slds-col slds-size_1-of-5">
+                    <c-isoc-custom-lookup label="Contact" object-api-name="Contact"
+                        onrecordselected={handleContactSelected} unique-key="actorContactLookup"
+                        disabled={isContactLookupDisabled}>
+                    </c-isoc-custom-lookup>
+                </div>
+                <!-- <div class="slds-col slds-size_1-of-5">
+                <lightning-combobox
+                    name="Type"
+                    label="Type"
+                    options={typeOptions}
+                    value={selectedType}
+                    onchange={handleTypeChange}
+                    placeholder="Select Type">
+                </lightning-combobox>
+            </div> -->
+                <div class="slds-col slds-size_1-of-5">
+                    <lightning-combobox name="Role" label="What action did they take?" options={roleOptions} value={selectedRole}
+                        onchange={handleRoleChange} placeholder="Select Role">
+                    </lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-3 slds-align-bottom">
+                    <lightning-button label="Add Actor" icon-name="utility:add" onclick={handleAddRow}
+                        disabled={isAddDisabled}>
+                    </lightning-button>
+                </div>
+
+            </div>
+
+            
+            <template if:true={hasData}>
+                <h3 class="slds-section-title--divider">Actors to Create</h3>
+                <lightning-datatable key-field="tempId" data={data} columns={columns} hide-checkbox-column>
+                </lightning-datatable>
+            </template>
+            <template if:false={hasData}>
+               
+            </template>
+        </div>
+
+        <div slot="footer" class="slds-text-align_right">
+            <lightning-button label="Cancel" onclick={handleCancel}></lightning-button>
+            <lightning-button variant="brand" label={saveButtonLabel} onclick={handleSave} disabled={isSaveDisabled}
+                class="slds-m-left_x-small">
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>

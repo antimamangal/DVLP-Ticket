@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Role__c</fullName>
+    <label>ISOC Role</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Hosted</fullName>
+                <default>false</default>
+                <label>Hosted</label>
+            </value>
+            <value>
+                <fullName>Co-Hosted</fullName>
+                <default>false</default>
+                <label>Co-Hosted</label>
+            </value>
+            <value>
+                <fullName>Sponsored</fullName>
+                <default>false</default>
+                <label>Sponsored</label>
+            </value>
+            <value>
+                <fullName>Attended</fullName>
+                <default>false</default>
+                <label>Attended</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,107 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "5cbb7607-f105-47bd-b754-88cf222840bd",
+  "label" : "Groups",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "1e169fda-312d-4798-b9c3-6adfa315b221",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8859d196-808a-4c69-9a65-30df0871cf8e",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "c7a039b4-2765-420c-8c9a-81c746e323b0",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "canChangeSorting" : true,
+        "defaultFilter" : "",
+        "defaultSortOrderHomeFeed" : "Relevance",
+        "defaultSortOrderTopicsFeed" : "Relevance",
+        "feedDesign" : "DEFAULT",
+        "hasFeedSearch" : true,
+        "subjectId" : "{!recordId}",
+        "type" : "Record"
+      },
+      "componentName" : "forceCommunity:forceCommunityFeed",
+      "id" : "539380b5-7e25-483d-aa00-611f78e5e6e2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "detailsTabLabel" : "Details",
+        "engagementManagersOnly" : false,
+        "engagementTabLabel" : "Engagement",
+        "feedTabLabel" : "Feed",
+        "recordId" : "{!recordId}",
+        "relatedTabLabel" : "Related"
+      },
+      "componentName" : "forceCommunity:groupRecordHomeTabs",
+      "id" : "04da88db-80f4-4806-9297-604457a29e9e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "accessDeniedMessage" : "You don't have access to this",
+        "communitySite" : "Member Portal",
+        "formPage" : "Form",
+        "notLoggedInMessage" : "You are not logged in",
+        "uploadFieldId" : "a0QDn000000k7BAMAY",
+        "uploadFormId" : "a0UDn000000akxsMAA"
+      },
+      "componentName" : "c:FS_FoldersWithFiles",
+      "id" : "6fd97c29-0e3b-49ae-b3f1-b2bb78dc07f5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "4ecc9afe-a19e-4785-86fe-0bf5badb69f3",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "d5882c98-8b0e-4f11-9640-2629468d5ea3",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "a0fd8a5a-cabd-4168-85c3-57fad4df910d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c35811b7-0d91-4e69-95ca-01ff5a954fc0",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Groups"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "48b731ed-e931-445d-bffb-fe330969d3c2",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5c9d725c-61ba-43bb-b1b4-b081bf6a23ca",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-groups"
+}

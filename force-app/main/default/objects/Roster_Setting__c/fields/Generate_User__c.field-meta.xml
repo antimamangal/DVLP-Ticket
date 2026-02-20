@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Generate_User__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>NOT IMPLEMENTED YET - If checked, a User will be created when a Contact is added through the Roster
+            Add button.</description>
+    <inlineHelpText>NOT IMPLEMENTED YET - If checked, a User will be created when a Contact is added through the
+            Roster Add button.</inlineHelpText>
+    <label>Generate User</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

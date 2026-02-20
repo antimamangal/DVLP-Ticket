@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Legacy_Id__c</fullName>
+    <description>&quot;System and Id prior migration
+Format: XX_YYYY
+XX is the original source system
+YYYY is the record id in the original source system&quot;</description>
+    <externalId>true</externalId>
+    <inlineHelpText>&quot;System and Id prior migration
+Format: XX_YYYY
+XX is the original source system
+YYYY is the record id in the original source system&quot;</inlineHelpText>
+    <label>Legacy_Id</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Afpif2023_Interested_Contact__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Has expressed interest in Afpif 2023</description>
+    <inlineHelpText>Has expressed interest in Afpif 2023</inlineHelpText>
+    <label>Afpif 2023 Interested Contact</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

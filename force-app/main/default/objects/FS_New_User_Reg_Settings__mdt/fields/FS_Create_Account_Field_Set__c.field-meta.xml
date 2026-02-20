@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Create_Account_Field_Set__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The API name of the field set used to create a new account. This fieldset is on the Account object.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>The API name of the field set used to create a new account. This fieldset is on the Account object.</inlineHelpText>
+    <label>Create Account Field Set</label>
+    <length>80</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

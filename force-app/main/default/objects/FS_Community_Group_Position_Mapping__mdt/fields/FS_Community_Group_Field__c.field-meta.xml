@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Community_Group_Field__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Lookup Field to an Active Community Group Member on the Community Group, that holds the position</description>
+    <externalId>false</externalId>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Lookup Field to an Active Community Group Member on the Community Group, that holds the position</inlineHelpText>
+    <label>Community Group Field</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

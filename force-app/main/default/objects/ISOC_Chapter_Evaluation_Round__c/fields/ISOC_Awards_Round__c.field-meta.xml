@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Awards_Round__c</fullName>
+    <defaultValue>true</defaultValue>
+    <description>Indicates whether the evaluation round ties to a grant (Admin Funding) award</description>
+    <inlineHelpText>Indicates whether the evaluation round ties to a grant (Admin Funding) award</inlineHelpText>
+    <label>Awards Round?</label>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

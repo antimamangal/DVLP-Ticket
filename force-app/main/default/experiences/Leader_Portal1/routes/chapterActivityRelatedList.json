@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "1178c32d-d74e-4eca-929b-43aaacff2583",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Chapter_Activity_Related_List__c",
+  "id" : "3f4f3a01-97d8-4680-87be-9667bc25a2d9",
+  "label" : "Chapter Activity Related List",
+  "objectApiName" : "ISOC_Chapter_Activity__c",
+  "routeType" : "relatedlist-a2a",
+  "type" : "route",
+  "urlPrefix" : "isoc-chapter-activity"
+}

@@ -1,0 +1,64 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalGroupListingLayout",
+  "dataProviders" : [ ],
+  "id" : "c365a1a7-f030-4ebd-8459-a190bcc730b3",
+  "label" : "Record List",
+  "regions" : [ {
+    "id" : "1353a47c-66f6-43da-a20b-5c88d33b0fa0",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style=\"color: rgb(23, 43, 77); font-size: 16px;\">“You do not have access to this page”.</span></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "e30d388c-0331-4c65-b55e-0336c91d0685",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6dba20b2-f807-406f-9a44-395904b9f93f",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "1dbb83ae-de99-44bb-9f48-0501e5588883",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "063e5385-c55f-4077-9911-052314384643",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "d7b54aec-64b7-4180-adfb-6af3220f49c0",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8551a18c-31e2-4f0f-bcda-23c90c8cc5fd",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "519ea8b5-b997-4a51-9e22-c8f766fe9b25",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "407995c3-8543-41d5-86c0-afc086296fbc",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list"
+}

@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "1424c168-ad2e-4d50-8359-60ca118b4acd",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Community_Group_Member_Term_Related_List__c",
+  "id" : "7029a9ea-f674-4a77-a01c-fe49a3f3bffe",
+  "label" : "Community Group Member Term Related List",
+  "objectApiName" : "FS_Community_Group_Member_Term__c",
+  "routeType" : "relatedlist-a2c",
+  "type" : "route",
+  "urlPrefix" : "fs-community-group-member-term"
+}

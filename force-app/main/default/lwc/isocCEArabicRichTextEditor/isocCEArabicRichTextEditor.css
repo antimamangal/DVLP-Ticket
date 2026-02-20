@@ -1,0 +1,5 @@
+.rtl-text  {
+    direction: rtl !important;
+    text-align: right !important;
+    font-family: 'Arial', 'Tahoma', sans-serif;
+}

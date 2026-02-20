@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "2182f276-248b-4df4-8f9e-470becc39529",
+  "label" : "Bulk Send Batch Related List",
+  "regions" : [ {
+    "id" : "7fb84abb-cc88-4e28-9cbf-3f29d5ac69ac",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "88b24d96-bdd5-44c7-9c06-79603463adf6",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "cbff662e-8f51-456c-913e-6e374f3a7f1f",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "77e74037-87bb-4049-8a92-efbda8f34bfd",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a3F"
+}

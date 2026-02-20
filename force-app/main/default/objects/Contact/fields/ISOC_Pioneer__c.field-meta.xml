@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Pioneer__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Checked if contact is a Pioneer of ISOC</description>
+    <inlineHelpText>Checked if contact is a Pioneer of ISOC</inlineHelpText>
+    <label>Pioneer</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

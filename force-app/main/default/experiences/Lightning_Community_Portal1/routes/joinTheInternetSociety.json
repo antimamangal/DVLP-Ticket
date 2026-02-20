@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "f04371ce-cbab-46ae-87ec-8343ee6f3388",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "join_isoc__c",
+  "id" : "a9aa9033-58d5-40c4-aacf-073fdb4c2f1f",
+  "label" : "Join the Internet Society",
+  "pageAccess" : "RequiresLogin",
+  "routeType" : "custom-join-the-internet-society",
+  "type" : "route",
+  "urlPrefix" : "join"
+}

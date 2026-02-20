@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Fellowship_Program__c</fullName>
+    <label>Fellowship Program</label>
+    <referenceTo>ISOC_Fellowship_Program__c</referenceTo>
+    <relationshipLabel>Fellows</relationshipLabel>
+    <relationshipName>Fellows</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

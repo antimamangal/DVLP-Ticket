@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Individual_Donations_Lifetime__c</fullName>
+    <inlineHelpText>Sum of donations made in any year.</inlineHelpText>
+    <label>Individual Donations Lifetime</label>
+    <summarizedField>ISOC_Donation__c.ISOC_Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>ISOC_Donation__c.ISOC_Entity__c</field>
+        <operation>equals</operation>
+        <value>Contact</value>
+    </summaryFilterItems>
+    <summaryForeignKey>ISOC_Donation__c.ISOC_Contact__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Draft_Evaluations_for_Chapter_Leaders</fullName>
+    <columns>NAME</columns>
+    <columns>ISOC_Community_Group__c</columns>
+    <columns>ISOC_Chapter_Evaluation_Round_Name__c</columns>
+    <columns>ISOC_Evaluation_Run_Date__c</columns>
+    <columns>ISOC_Standing_Status__c</columns>
+    <columns>ISOC_Badge_Score__c</columns>
+    <columns>ISOC_Award_and_Badges_By_Score__c</columns>
+    <columns>ISOC_Completed__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ISOC_Completed__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>ISOC_Published__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Draft Evaluations (for Chapter Leaders)</label>
+    <sharedTo>
+        <allPartnerUsers></allPartnerUsers>
+    </sharedTo>
+</ListView>

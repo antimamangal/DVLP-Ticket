@@ -1,0 +1,62 @@
+.custom-container{
+	color : black;
+}
+
+.custom-heading {
+    font-size: 1.5rem; /* Adjust based on Salesforce’s default h1 size */
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* Unsaved modal styling - higher z-index to appear above main modal */
+.unsaved-modal {
+    z-index: 10001 !important;
+}
+
+.unsaved-backdrop {
+    z-index: 10000 !important;
+}
+
+.unsaved-modal-container {
+    outline-offset: 2px;
+}
+
+
+/* UAT: Style modal close button with brand (teal/green) color */
+.slds-modal__header .slds-modal__close {
+    background-color: #006d5b;  /* ISOC teal/green */
+    border-radius: 4px;
+    padding: 4px;
+}
+.slds-modal__header .slds-modal__close:hover {
+    background-color: #005a4a;
+}
+
+/* Mobile Horizontal Scrolling for Draft/History Tables */
+@media screen and (max-width: 768px) {
+    .slds-m-around_medium {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    /* Ensure custom actions table has minimum width for scrolling */
+    c-isoc-c-e-custom-actions {
+        display: block;
+        min-width: 900px; /* Increased to ensure all columns fit without cropping */
+    }
+    
+    /* Prevent header text from being cropped */
+    lightning-datatable th,
+    lightning-datatable thead th {
+        white-space: nowrap !important;
+        overflow: visible !important;
+        text-overflow: clip !important;
+        min-width: fit-content !important;
+    }
+    
+    /* Ensure lightning-card titles are visible */
+    lightning-card .slds-card__header {
+        white-space: nowrap;
+    }
+}

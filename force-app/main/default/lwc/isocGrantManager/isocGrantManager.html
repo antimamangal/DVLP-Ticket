@@ -1,0 +1,148 @@
+<template>
+    <lightning-card title="Outgoing Grants Manager" icon-name="standard:work_order">
+        <div class="slds-p-around_medium">
+
+            <!-- Mode toggle buttons -->
+            <div class="slds-m-bottom_medium slds-text-align_center">
+                <lightning-button-group>
+                    <lightning-button label="Attach Existing Grant" name="attach" onclick={handleModeChange}
+                        variant={attachButtonVariant}>
+                    </lightning-button>
+
+                    <lightning-button label="Create New Grant" name="create" onclick={handleModeChange}
+                        variant={createButtonVariant}>
+                    </lightning-button>
+                </lightning-button-group>
+            </div>
+
+            <!-- CREATE NEW GRANT -->
+            <template if:true={isCreateMode}>
+                <template if:true={renderCreateForm}>
+                    <lightning-record-edit-form object-api-name="ISOC_Outgoing_Grants__c" onsuccess={handleSuccess}
+                        onsubmit={handleSubmit} onerror={handleError}>
+
+                        <lightning-messages></lightning-messages>
+
+
+
+                        <!-- INFORMATION -->
+                        <div class="slds-section slds-m-bottom_medium">
+                            <h3 class="slds-section-title--divider slds-m-bottom_small">Information</h3>
+
+                            <div class="slds-grid slds-wrap slds-gutters">
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="Name" required></lightning-input-field>
+                                </div>
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Work_Engagement__c" value={recordId}>
+                                    </lightning-input-field>
+                                </div>
+                                <!-- Work Engagement field removed from visible layout -->
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field
+                                        field-name="ISOC_Source_Record_Id__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Amount_Awarded__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Grant_Program__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Source__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Description__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Status__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Organization__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Date_Awarded__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Start_Date__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field
+                                        field-name="ISOC_Date_Distributed__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field
+                                        field-name="ISOC_Internet_Exchange_Point__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field
+                                        field-name="ISOC_Expected_End_Date__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field
+                                        field-name="ISOC_Community_Centered_Connectivity__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_End_Date__c"></lightning-input-field>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input-field field-name="ISOC_Country__c"></lightning-input-field>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ACTIONS -->
+                        <div class="slds-m-top_medium slds-text-align_right">
+                            <lightning-button label="Cancel" variant="neutral" onclick={handleCancel}>
+                            </lightning-button>
+
+                            <lightning-button label="Save & New" variant="neutral" class="slds-m-left_x-small"
+                                onclick={handleSaveAndNew}>
+                            </lightning-button>
+
+                            <lightning-button label="Save" variant="brand" class="slds-m-left_x-small"
+                                onclick={handleSave}>
+                            </lightning-button>
+                        </div>
+
+                    </lightning-record-edit-form>
+                </template>
+            </template>
+
+            <!-- ATTACH EXISTING GRANT -->
+            <template if:true={isAttachMode}>
+                <div class="slds-p-around_medium">
+                    <lightning-record-picker label="Search Grants" placeholder="Search Outgoing Grants..."
+                        object-api-name="ISOC_Outgoing_Grants__c" onchange={handleGrantSelection} required
+                        >
+                    </lightning-record-picker>
+
+                    <div class="slds-m-top_medium slds-text-align_right">
+                        <lightning-button label="Cancel" variant="neutral" onclick={handleReset}>
+                        </lightning-button>
+
+                        <lightning-button label="Attach Grant" variant="brand" onclick={handleAttachSave}
+                            disabled={attachButtonDisabled} class="slds-m-left_x-small">
+                        </lightning-button>
+                    </div>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

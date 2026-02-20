@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Research_Type__c</fullName>
+    <label>Research Type</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>White paper</fullName>
+                <default>false</default>
+                <label>White paper</label>
+            </value>
+            <value>
+                <fullName>Report</fullName>
+                <default>false</default>
+                <label>Report</label>
+            </value>
+            <value>
+                <fullName>Landscape analysis / Environmental scans</fullName>
+                <default>false</default>
+                <label>Landscape analysis / Environmental scans</label>
+            </value>
+            <value>
+                <fullName>Data sets / Survey results</fullName>
+                <default>false</default>
+                <label>Data sets / Survey results</label>
+            </value>
+            <value>
+                <fullName>Policy briefs</fullName>
+                <default>false</default>
+                <label>Policy briefs</label>
+            </value>
+            <value>
+                <fullName>Best practice guides</fullName>
+                <default>false</default>
+                <label>Best practice guides</label>
+            </value>
+            <value>
+                <fullName>Code / Reference implementations</fullName>
+                <default>false</default>
+                <label>Code / Reference implementations</label>
+            </value>
+            <value>
+                <fullName>Software tools</fullName>
+                <default>false</default>
+                <label>Software tools</label>
+            </value>
+            <value>
+                <fullName>Technical standards</fullName>
+                <default>false</default>
+                <label>Technical standards</label>
+            </value>
+            <value>
+                <fullName>Training Materials</fullName>
+                <default>false</default>
+                <label>Training Materials</label>
+            </value>
+            <value>
+                <fullName>Blog post</fullName>
+                <default>false</default>
+                <label>Blog post</label>
+            </value>
+            <value>
+                <fullName>Internet Impact Brief</fullName>
+                <default>false</default>
+                <label>Internet Impact Brief</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

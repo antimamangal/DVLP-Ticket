@@ -1,0 +1,49 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "40e49016-7be5-4a26-8163-7993e4542e2e",
+  "label" : "Group Join Process",
+  "regions" : [ {
+    "id" : "94a7448e-52fe-4106-8cd6-b4ed0fe787f9",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "fieldSetOrRichTextField" : "ISOC_Group_Information__c",
+        "fieldsMode" : "Rich Text Field"
+      },
+      "componentName" : "c:fs_GroupJoinProcess",
+      "id" : "912fbc71-0c85-46b9-907e-70f8c8fab323",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "15d2d964-adc8-43a4-bff7-4f2df0a2a7cb",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "45de51ec-6eec-4948-b369-c7c671c43a3c",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Group Join Process"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "12970c7a-1e59-4de1-bd79-af6d9cc3ffb5",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9d330956-b1d8-491f-855b-dd9f9cdbe1d2",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-group-join-process"
+}

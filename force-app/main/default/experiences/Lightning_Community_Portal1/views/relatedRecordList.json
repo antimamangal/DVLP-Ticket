@@ -1,0 +1,69 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalGroupListingLayout",
+  "dataProviders" : [ ],
+  "id" : "d63aeeb9-1436-4a33-80fe-519f9b3bd85b",
+  "label" : "Related Record List",
+  "regions" : [ {
+    "id" : "67d5b5e3-cb89-4055-8139-ad444ba74822",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "70bc111e-66ff-480d-b40f-eb8598498c06",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "e627e7f2-8e1b-405c-bcad-e882f8e4ebc8",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "e2fd3f00-66c9-457a-aeff-19638cc14052",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "708a4c41-8a48-4673-b0a4-bc456d965ebb",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "9067727a-2327-4ce4-a03e-4db649aa2c29",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "7ec7669b-fea6-4e17-bc1e-adf805cfcb3c",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "ebfc1d9c-22b2-4f3d-8a9a-517ed3288179",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "13ba92ea-7014-48a0-a50b-db8100b07e53",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist"
+}

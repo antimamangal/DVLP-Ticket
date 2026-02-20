@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Total_Grant_Amount__c</fullName>
+    <label>Total Grant Amount</label>
+    <summarizedField>ISOC_Outgoing_Grants__c.ISOC_Amount_Awarded__c</summarizedField>
+    <summaryForeignKey>ISOC_Outgoing_Grants__c.ISOC_Work_Engagement__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

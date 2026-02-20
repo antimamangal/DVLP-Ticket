@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Stakeholder_Type__c</fullName>
+    <label>Stakeholder Type</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Media</fullName>
+                <default>false</default>
+                <label>Media</label>
+            </value>
+            <value>
+                <fullName>Civil Society</fullName>
+                <default>false</default>
+                <label>Civil Society</label>
+            </value>
+            <value>
+                <fullName>ISOC Stakeholder</fullName>
+                <default>false</default>
+                <label>ISOC Stakeholder</label>
+            </value>
+            <value>
+                <fullName>Private Sector</fullName>
+                <default>false</default>
+                <label>Private Sector</label>
+            </value>
+            <value>
+                <fullName>Government</fullName>
+                <default>false</default>
+                <label>Government</label>
+            </value>
+            <value>
+                <fullName>Individual</fullName>
+                <default>false</default>
+                <label>Individual</label>
+            </value>
+            <value>
+                <fullName>Academia</fullName>
+                <default>false</default>
+                <label>Academia</label>
+            </value>
+            <value>
+                <fullName>Newsletter</fullName>
+                <default>false</default>
+                <label>Newsletter</label>
+            </value>
+            <value>
+                <fullName>Not for Profit</fullName>
+                <default>false</default>
+                <label>Not for Profit</label>
+            </value>
+            <value>
+                <fullName>Researcher</fullName>
+                <default>false</default>
+                <label>Researcher</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

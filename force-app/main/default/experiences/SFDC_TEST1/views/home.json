@@ -1,0 +1,72 @@
+{
+  "appPageId" : "cb03c1f2-89ef-4071-91d3-4d80047dcb14",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "3a7b2da9-1bce-4751-bcc8-4733e49f8214",
+  "label" : "Home",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p><span style=\"font-size: 72px; color: rgb(230, 0, 0);\">Salesforce Support Test Site. Please Ignore.</span></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "b7152521-1c73-430d-a99d-de272c937263",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c92d1a55-2374-4ef2-a4e0-deffd672513c",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "bannerBackgroundColor" : "",
+        "bannerPosition" : "top",
+        "bannerSizePercent" : 35,
+        "borderRadius" : 20,
+        "boxShadow" : true,
+        "haveBanner" : false,
+        "iconBackgroundColor" : "rgb(255,255,255)",
+        "iconSize" : "medium",
+        "noImageColor" : "rgb(116,116,116)",
+        "overlay" : "rgba(0,0,0,0.01)",
+        "templateType" : "default",
+        "tileMenuEditor" : "Default_Navigation2",
+        "titleColor" : "",
+        "titleFontSize" : "medium",
+        "titleHorizontalAlign" : "center"
+      },
+      "componentName" : "community_navigation:tileMenu",
+      "id" : "e4dc2316-7eb4-4fe1-8db0-d0a130203102",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6eeb5650-516b-4861-8232-884087f75a46",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "c3ea49d1-5f84-4b50-aab9-7ea70b65ccf5",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Home"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "c5874d77-3ed9-4029-9555-b6b7f134791d",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "aa885c4d-b393-4c72-99e1-39425f6aba8c",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "home"
+}

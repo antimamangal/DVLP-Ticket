@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "7fb82db7-853a-472a-8f49-ec7e498d42f3",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "paymentstatus__c",
+  "id" : "ec784053-a372-496c-9cb1-05addd2d422a",
+  "label" : "paymentstatus",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-paymentstatus",
+  "type" : "route",
+  "urlPrefix" : "paymentstatus"
+}

@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "8fa1e5bd-f1fe-4ba1-9bfc-0f78b00739cb",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Quick_Send_Message_Detail__c",
+  "id" : "552b977c-a23e-4eb6-b43f-5db18e137b6e",
+  "label" : "Quick Send Message Detail",
+  "objectApiName" : "mcdm_15__QuickSendJourney__c",
+  "routeType" : "detail-a3k",
+  "type" : "route",
+  "urlPrefix" : "quicksendjourney"
+}

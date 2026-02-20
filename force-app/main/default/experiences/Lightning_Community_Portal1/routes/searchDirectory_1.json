@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "b9569d9c-af17-4898-95ee-015c643e8c7b",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Search_Directory__c",
+  "id" : "1953141b-a0ca-403a-8a39-83e03a09bfd4",
+  "label" : "Search Directory",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-search-directory",
+  "type" : "route",
+  "urlPrefix" : "search-directory"
+}

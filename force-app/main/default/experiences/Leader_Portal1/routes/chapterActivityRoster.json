@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "f78ffb33-1276-4ebe-839d-5d69e22b98b4",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Chapter_Activity_Roster__c",
+  "id" : "359dfe81-2c38-41e7-a4c9-928acd879ae4",
+  "label" : "Chapter Activity Roster",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-chapter-activity-roster",
+  "type" : "route",
+  "urlPrefix" : "chapter-activity-roster"
+}

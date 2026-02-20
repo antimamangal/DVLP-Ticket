@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "63dec448-ba6a-4d1a-bdfd-1c1603a719d5",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Invoice",
+  "id" : "ebcb27c9-cb31-43d0-9caa-2c80d3abfd3c",
+  "label" : "Invoice",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-Invoice",
+  "type" : "route",
+  "urlPrefix" : "invoice"
+}

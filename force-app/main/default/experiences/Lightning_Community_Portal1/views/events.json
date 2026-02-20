@@ -1,0 +1,71 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "ee4534c2-f24a-4dee-abe0-9154fd47b7a6",
+  "label" : "Events",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "4a5fa239-5f08-4aa2-a4f9-386c0f8dacbc",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "a833e78a-2a13-477a-81b6-7f661b95c94a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6949cb5b-f3ff-476c-ab4b-03e957743cde",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "defaultRoute" : "/events"
+      },
+      "componentName" : "LTE:PageContainer",
+      "id" : "8a8aa7ef-63a8-443b-ad9c-688312a9e690",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "7d486985-5de2-41a6-a811-155412d8a85b",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "13e4d580-c26e-4040-a257-c64f2bf56f7c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "60aa49c1-3202-43e7-b03d-322c6c4096f3",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Events"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "46041334-8257-44a2-95ee-8e7e8fd02e0b",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8c4c43ae-b1c0-40e6-a4fe-bd303cc8f9a5",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Events"
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Chapter_Activities_This_Year</fullName>
+    <columns>NAME</columns>
+    <columns>ISOC_Community_Group__c</columns>
+    <columns>ISOC_Projects__c</columns>
+    <columns>ISOC_Purpose__c</columns>
+    <columns>ISOC_Location__c</columns>
+    <columns>ISOC_Number_of_Participants__c</columns>
+    <columns>ISOC_Chapter_Evaluation__c</columns>
+    <columns>ISOC_Followup__c</columns>
+    <columns>ISOC_Reviewed__c</columns>
+    <columns>ISOC_Is_Mission_Related__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ISOC_Date__c</field>
+        <operation>equals</operation>
+        <value>THIS_YEAR</value>
+    </filters>
+    <label>Chapter Activities This Year</label>
+</ListView>

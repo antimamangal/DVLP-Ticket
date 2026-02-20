@@ -1,0 +1,111 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:InvoiceLayout1",
+  "dataProviders" : [ ],
+  "id" : "17e4ec41-3b11-4f5c-a7bb-6b5f64c61c08",
+  "label" : "Credit Note",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<h2 style=\"text-align: center;\"><strong>Thank you for your support</strong></h2><p> </p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "93221a02-80de-4b7e-b28c-92a942cdd6ba",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementHeader",
+      "id" : "1d02e8ad-c712-4898-a130-19aef7fa2c43",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "1c31bc8a-02c9-48ce-a635-48907d955403",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCompanyInfo",
+      "id" : "03993d5e-3e7d-422f-bc6b-66f8aaa27f2a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "1b35c4b8-714b-4b77-8150-98be623bcca6",
+    "regionName" : "companyInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCustomerInfo",
+      "id" : "6c671110-e53d-44c3-8327-5703af0ffd77",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f6b39824-e6bb-40d8-8f63-a5779b20fa19",
+    "regionName" : "customerInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementDataTable",
+      "id" : "4fa3311f-3ac9-4952-b7c5-6670652cf799",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "fc624fbd-f27a-4ff0-946e-6585cff3b57b",
+    "regionName" : "detail",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementMemo",
+      "id" : "924a6de0-6d61-4254-9dcb-28c0627b3c11",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f4784262-866a-4399-ac53-cf63f0fec7b7",
+    "regionName" : "additionalInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementSummary",
+      "id" : "cbed50f3-5385-4bb0-867f-cba7b81fa7f4",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "379b9d31-14e0-4c38-9ca5-fec3cc0cd44b",
+    "regionName" : "summaryInfo",
+    "type" : "region"
+  }, {
+    "id" : "a0c43428-b2cc-40fe-90f2-bd6a407f4a7d",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Credit Note"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "5af8ae66-6b89-4951-8351-c67639c45dff",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f83d3197-a895-4ff6-ba52-c1bd7f0a280b",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Credit Note"
+}

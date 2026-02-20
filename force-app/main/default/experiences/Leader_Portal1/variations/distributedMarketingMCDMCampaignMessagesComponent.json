@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "d0c53d68-fb65-4066-8cd6-5cb0ec4fcbf6",
+    "propertyOverrides" : {
+      "isVisible" : true
+    },
+    "targetId" : "c632147d-bc90-4091-a9f3-b620245122f3",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Distributed_Marketing_MCDM_Campaign_Messages_Component",
+  "id" : "a8373fe0-b7ad-4252-8db3-e6579d9015ca",
+  "type" : "experienceVariation"
+}

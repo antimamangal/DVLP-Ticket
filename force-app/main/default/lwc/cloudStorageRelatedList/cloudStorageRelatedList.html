@@ -1,0 +1,124 @@
+<template>
+    <!-- Cloud Storage Related List Component - Salesforce Native Style -->
+    <article class="slds-card slds-card_boundary">
+        <div class="slds-card__header slds-grid slds-theme_default slds-p-horizontal_medium slds-p-vertical_small slds-box" style="BACKGROUND: rgb(243 243 243); PADDING-BOTTOM: 15PX;">
+            <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                <div class="slds-media__figure">
+                    <span class="slds-icon_container slds-icon-standard-file" title="Cloud Storage Files">
+                        <lightning-icon icon-name="standard:file" alternative-text="Cloud Storage Files" size="small"></lightning-icon>
+                    </span>
+                </div>
+                <div class="slds-media__body">
+                    <h2 class="slds-card__header-title">
+                        <a href="javascript:void(0);" class="slds-card__header-link slds-truncate"
+                            title="Cloud Storage Files" onclick={handleViewAllClick}>
+                            <span>Cloud Storage Files ({filesCount})</span>
+                        </a>
+                    </h2>
+                </div>
+            </header>
+            <div class="slds-no-flex">
+                <lightning-button if:true={canUpload} label="Upload Files" variant="neutral"
+                    onclick={handleUploadClick}>
+                </lightning-button>
+            </div>
+        </div>
+
+        
+        <div class="slds-card__body">
+            <template if:true={isLoading}>
+                <div class="slds-text-align_center slds-p-around_medium">
+                    <lightning-spinner alternative-text="Loading files..." size="small"></lightning-spinner>
+                </div>
+            </template>
+
+            <template if:true={hasError}>
+            </template>
+
+            <template if:true={showNoFilesState}>
+                <div class="slds-text-align_center slds-p-around_medium">
+        <p class="slds-text-color_weak">No files to show</p>
+    </div>
+            </template>
+
+            <template if:true={showFilesList}>
+                <ul class="slds-grid slds-grid_pull-padded slds-wrap" style="padding-left: 10px; padding-right: 10px;">
+                    <template for:each={displayFiles} for:item="file">
+                        <li key={file.id} class="slds-col slds-p-around_small slds-size_1-of-1 slds-medium-size_1-of-3">
+                            <div class="slds-media slds-tile">
+                                <div class="slds-media__figure">
+                                    <lightning-icon icon-name={file.iconName} size="large"></lightning-icon>
+                                </div>
+                                <div class="slds-media__body slds-has-flexi-truncate">
+                                    <div class="slds-truncate">
+                                        <a href="javascript:void(0);" onclick={handleFileClick} data-file-id={file.id}
+                                            title={file.name}>
+                                            {file.name}
+                                        </a>
+                                    </div>
+                                    <p class="slds-text-body_small slds-text-color_weak slds-truncate"
+                                        title={file.metadata}>
+                                        {file.metadata}
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+                    </template>
+                </ul>
+            </template>
+        </div>
+
+        <footer class="slds-card__footer">
+            <!-- <template if:true={hasMoreFiles}> -->
+                <a href="javascript:void(0);" onclick={handleViewAllClick}>View All</a>
+            <!-- </template> -->
+        </footer>
+    </article>
+
+    <!-- Upload Modal -->
+    <template if:true={showUploadModal}>
+        <c-isoc-c-e-cloud-storage-upload-modal record-id={recordId} object-api-name={objectApiName} mapping-config={mappingConfig}
+            oncancel={handleUploadCancel} onuploadcomplete={handleUploadComplete}>
+        </c-isoc-c-e-cloud-storage-upload-modal>
+    </template>
+
+    <!-- File List Modal -->
+    <template if:true={showFileListModal}>
+        <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-files"
+            class="slds-modal slds-fade-in-open slds-modal_large">
+            <div class="slds-modal__container">
+                <header class="slds-modal__header">
+                    <h2 id="modal-heading-files" class="slds-text-heading_medium">Cloud Storage Files</h2>
+                    <lightning-button-icon icon-name="utility:close" variant="bare" alternative-text="Close"
+                        title="Close" onclick={handleFileListClose} class="slds-modal__close" style="padding-top: 4px;">
+                    </lightning-button-icon>
+                </header>
+                <div class="slds-modal__content slds-p-around_medium">
+                    <c-isoc-c-e-cloud-storage-file-list record-id={recordId} object-api-name={objectApiName}
+                        mapping-config={mappingConfig} files={allFiles} onfileaction={handleFileAction} is-loading={isLoadingAll}>
+                    </c-isoc-c-e-cloud-storage-file-list>
+                </div>
+                <footer class="slds-modal__footer">
+                    <lightning-button label="Close" variant="neutral" onclick={handleFileListClose}>
+                    </lightning-button>
+                </footer>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+
+    <!-- Preview Modal -->
+    <template if:true={showPreviewModal}>
+        <c-isoc-c-e-cloud-storage-preview-modal file={selectedFile} onclose={handlePreviewClose} onfiledelete={handleDeleteFromPreview}>
+        </c-isoc-c-e-cloud-storage-preview-modal>
+    </template>
+    <template if:true={showMetadataModal}>
+    <!-- <c-attachment-metadata-modal
+        record-id={recordId}
+        uploaded-files={filesForMetadata}
+        attachment-type-options={attachmentTypeOptions}
+        onsave={handleMetadataSave}
+        onclose={handleMetadataClose}>
+    </c-attachment-metadata-modal> -->
+</template>
+</template>

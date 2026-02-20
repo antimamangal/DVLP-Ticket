@@ -1,0 +1,7 @@
+.homepage--width {
+    width: var(--homepageWidth, auto);
+}
+
+.homepage--background {
+    background-color: var(--homepageBackground, 'white');
+}

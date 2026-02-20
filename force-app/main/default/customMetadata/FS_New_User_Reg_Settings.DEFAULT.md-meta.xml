@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>DEFAULT</label>
+    <protected>false</protected>
+    <values>
+        <field>FS_Accounts_To_Display__c</field>
+        <value xsi:type="xsd:string">(NOT NAME LIKE &apos;%Household%&apos;)</value>
+    </values>
+    <values>
+        <field>FS_Admin_Id__c</field>
+        <value xsi:type="xsd:string">005Dn000004fvLAIAY</value>
+    </values>
+    <values>
+        <field>FS_Allow_Account_Creation__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>FS_Banned_Email_Domains__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>FS_Company_Search_Columns_Field_Set__c</field>
+        <value xsi:type="xsd:string">FS_DEMO_New_User_Reg_Company_Columns</value>
+    </values>
+    <values>
+        <field>FS_Company_Search_Field_Set__c</field>
+        <value xsi:type="xsd:string">FS_DEMO_New_User_Reg_Company_Fields</value>
+    </values>
+    <values>
+        <field>FS_Contact_Email_Match__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>FS_Create_Account_Field_Set__c</field>
+        <value xsi:type="xsd:string">FS_DEMO_New_User_Reg_New_Account</value>
+    </values>
+    <values>
+        <field>FS_Create_Contact_Field_Set__c</field>
+        <value xsi:type="xsd:string">ISOC_GlobalMemConsentFields</value>
+    </values>
+    <values>
+        <field>FS_Enable_reCaptcha__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>FS_Ind_Additional_Questions_Fieldset__c</field>
+        <value xsi:type="xsd:string">FS_Contact_Info</value>
+    </values>
+    <values>
+        <field>FS_Individual_Account_Suffix__c</field>
+        <value xsi:type="xsd:string">Person</value>
+    </values>
+    <values>
+        <field>FS_Save_Without_Account__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>FS_Self_Registration_Bucket_Account__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>FS_Self_Registration_Contact_Fieldset__c</field>
+        <value xsi:type="xsd:string">FS_Contact_Info</value>
+    </values>
+    <values>
+        <field>FS_Self_Registration_Email_Domains__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>FS_Set_Password__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>FS_Verify_Email_Field__c</field>
+        <value xsi:type="xsd:string">Email</value>
+    </values>
+</CustomMetadata>

@@ -1,0 +1,79 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalGroupListingLayout",
+  "dataProviders" : [ ],
+  "id" : "0894b863-f9f2-49e4-a2e7-a9fbb7bf23d0",
+  "label" : "Record Detail",
+  "regions" : [ {
+    "id" : "68446ddf-7fc5-4f4c-b3fb-56f71ba70412",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><span style=\"font-size: 26px;\">&nbsp;&nbsp;You do not have access to this information, click </span><a href=\"https://community.internetsociety.org/s#/profile/my_info\" rel=\"noopener noreferrer\" target=\"_self\" style=\"font-size: 26px;\"><u>here</u></a><span style=\"font-size: 26px;\"> to go to your profile.</span></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><br></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "75b06827-455e-44e5-b7a1-f78217a73ad8",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "2c6b33d6-2c14-4db3-a07a-1173e89de925",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "e889f19e-9c9b-42f3-b4bc-8fb32b971e00",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "307a5fe4-e433-4688-95d0-60cb4399a2b1",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "44825eb4-6cff-4bd7-8286-f1729323861b",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "96428120-ca23-4129-b755-c1eead70ee6c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "cb7bd1a1-ce28-4b78-854e-09ab3de07099",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5415a0c5-b2c3-43f4-808a-e27709794daf",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "1980a68c-0649-491a-9ff2-bfe7c54f39df",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6fc23c05-4647-4f96-ab6d-4f499e8e7526",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail"
+}

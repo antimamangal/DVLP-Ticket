@@ -1,0 +1,194 @@
+{
+  "activeBrandingSetId" : "06f04e46-a8b2-4af9-9116-c048492548e8",
+  "customCSS" : ".cFS_CustomFieldsets.blockHeader {\n    background-color: var(--lwc-colorBorder,rgb(208, 230, 218)) !important;\n}\n\n#recaptchaCheckbox {\n    display: flex;\n    justify-content: center;\n}\n\n[part=\"input-container\"] > lightning-primitive-icon {\n    display: none;\n}\n\nul[aria-label=\"Show More\"] > li:nth-child(2) {\n    display: none;\n}\n\n#navContent img {\n    visibility: hidden;\n}\n\n.siteforceStarterBody, .cCenterPanel, .pfm-portal_content, .pfm-portal_content > div, .ui-widget {\n    height: auto !important;\n}\n\n.LTEFontevaPortalGroupDetailLayout {\n    background-color: white !important;\n}",
+  "developerName" : "Fonteva_Member_Community_19R1",
+  "id" : "8d3fdd87-d823-4ec1-9f05-f9a8a0a62fdc",
+  "label" : "Fonteva Member Community 19R1",
+  "layouts" : {
+    "Inner" : "72aa6d3e-1f11-4cd3-bafe-568312c6bd85",
+    "Login" : "1c8856cf-41c5-48a7-9ea4-1083f39d3e92",
+    "ServiceNotAvailable" : "4c1a3138-f4ad-44c9-bb42-300405a3d6d5"
+  },
+  "type" : "theme",
+  "views" : [ {
+    "componentAttributes" : {
+      "fixedPageWidth" : 1440,
+      "isPageWidthFixed" : false
+    },
+    "componentName" : "siteforce:starterBody",
+    "id" : "72aa6d3e-1f11-4cd3-bafe-568312c6bd85",
+    "label" : "FontevaCom__Fonteva_Member_Community_19R1_themeLayout_Default",
+    "regions" : [ {
+      "components" : [ {
+        "componentAttributes" : {
+          "maxAutoCompleteResults" : 5,
+          "searchLabel" : "Search...",
+          "searchObjects" : [ {
+            "isPublic" : true,
+            "name" : "Account"
+          } ]
+        },
+        "componentName" : "forceCommunity:globalSearchInput",
+        "id" : "cfc69ca9-4fb5-4dba-b47e-3f851287a47a",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "197c2b97-8da6-4a0b-bd2c-030a5b650cb7",
+      "regionName" : "search",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "accountManagementLabel" : "Account Management",
+          "communityBuilderLabel" : "Community Builder",
+          "communitySetupLabel" : "Community Setup",
+          "contactSupportLabel" : "Contact Support",
+          "filterName" : "MyCases",
+          "homeLabel" : "Home",
+          "includeContactSupport" : true,
+          "includeMessages" : false,
+          "loginLabel" : "Login",
+          "logoutLabel" : "Logout",
+          "myAccountLabel" : "My Account",
+          "showAccountManagement" : false,
+          "showUserSettings" : true,
+          "userSettingsLabel" : "My Settings",
+          "viewProfileLabel" : "My Profile"
+        },
+        "componentName" : "selfService:userProfileMenu",
+        "id" : "33b04985-ab34-4104-a98d-28afc8f72097",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "34175c38-777e-4132-a50b-de253b533e05",
+      "regionName" : "profileMenu",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "NavigationMenuEditorRefresh" : "",
+          "hideAppLauncher" : true,
+          "hideHomeText" : true
+        },
+        "componentName" : "forceCommunity:globalNavigation",
+        "id" : "c69ea499-cdbb-4a9a-a6be-d884786496e6",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "7d7ee0bc-0301-40a5-a9ca-a2ee7aa4b126",
+      "regionName" : "navBar",
+      "type" : "region"
+    }, {
+      "id" : "9bf32155-2a57-4511-aeeb-77518f9abee6",
+      "regionName" : "themeHeader",
+      "type" : "region"
+    }, {
+      "id" : "958f90f3-e5ff-4897-87e5-80458c90d42c",
+      "regionName" : "themeHero",
+      "type" : "region"
+    }, {
+      "id" : "39e056be-225a-4ac2-b098-e9edd5f6130d",
+      "regionName" : "themeFooter",
+      "type" : "region"
+    } ],
+    "type" : "view"
+  }, {
+    "componentAttributes" : { },
+    "componentName" : "salesforceIdentity:loginBody2",
+    "id" : "1c8856cf-41c5-48a7-9ea4-1083f39d3e92",
+    "label" : "FontevaCom__Fonteva_Member_Community_19R1_themeLayout_Login",
+    "regions" : [ {
+      "components" : [ {
+        "componentAttributes" : {
+          "maxAutoCompleteResults" : 5,
+          "searchLabel" : "Search...",
+          "searchObjects" : [ {
+            "isPublic" : true,
+            "name" : "Account"
+          } ]
+        },
+        "componentName" : "forceCommunity:globalSearchInput",
+        "id" : "8e59f90d-ebb6-4186-86e2-78c44e382bce",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "e22b49b8-dcc9-48c7-bb32-33dda77a3198",
+      "regionName" : "search",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "accountManagementLabel" : "Account Management",
+          "communityBuilderLabel" : "Community Builder",
+          "communitySetupLabel" : "Community Setup",
+          "contactSupportLabel" : "Contact Support",
+          "filterName" : "MyCases",
+          "homeLabel" : "Home",
+          "includeContactSupport" : true,
+          "includeMessages" : false,
+          "loginLabel" : "Login",
+          "logoutLabel" : "Logout",
+          "myAccountLabel" : "My Account",
+          "showAccountManagement" : false,
+          "showUserSettings" : true,
+          "userSettingsLabel" : "My Settings",
+          "viewProfileLabel" : "My Profile"
+        },
+        "componentName" : "selfService:userProfileMenu",
+        "id" : "4055ceb4-22a7-4130-8619-7de36de121d7",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "7a34cea5-3672-4ab1-9098-3bba6021daff",
+      "regionName" : "profileMenu",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "NavigationMenuEditorRefresh" : "",
+          "hideAppLauncher" : true,
+          "hideHomeText" : true
+        },
+        "componentName" : "forceCommunity:globalNavigation",
+        "id" : "91f1b725-0455-4b57-b55e-8147b3a53e73",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "e8554cf8-d228-47d5-ac55-70a31f183c6f",
+      "regionName" : "navBar",
+      "type" : "region"
+    }, {
+      "id" : "6136aa2f-cc3c-4b6a-868e-fd415d618d2e",
+      "regionName" : "header",
+      "type" : "region"
+    }, {
+      "id" : "d7025574-2463-4db2-b21b-f9d5d4391b32",
+      "regionName" : "footer",
+      "type" : "region"
+    } ],
+    "type" : "view"
+  }, {
+    "componentAttributes" : {
+      "fixedPageWidth" : 1440,
+      "headerBgColor" : "rgba(0, 0, 0, 0)",
+      "isHeaderPinned" : false,
+      "isHeroUnderHeader" : false,
+      "isPageWidthFixed" : true,
+      "showHeader" : true,
+      "showHero" : true
+    },
+    "componentName" : "siteforce:themeLayoutStarter",
+    "id" : "4c1a3138-f4ad-44c9-bb42-300405a3d6d5",
+    "label" : "ServiceNotAvailable",
+    "regions" : [ {
+      "id" : "6720225b-e388-45cd-854f-9be7d2d567d8",
+      "regionName" : "themeHeader",
+      "type" : "region"
+    }, {
+      "id" : "480bcaf5-6b67-4d92-8125-a1e1c44d6312",
+      "regionName" : "themeFooter",
+      "type" : "region"
+    } ],
+    "type" : "view"
+  } ]
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Account_Type__c</fullName>
+    <description>Type of Account</description>
+    <inlineHelpText>Type of Account</inlineHelpText>
+    <label>Account Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Individual</fullName>
+                <default>false</default>
+                <label>Individual</label>
+            </value>
+            <value>
+                <fullName>Corporation</fullName>
+                <default>false</default>
+                <label>Corporation</label>
+            </value>
+            <value>
+                <fullName>Foundation - Private</fullName>
+                <default>false</default>
+                <label>Foundation - Private</label>
+            </value>
+            <value>
+                <fullName>Foundation - Public</fullName>
+                <default>false</default>
+                <label>Foundation - Public</label>
+            </value>
+            <value>
+                <fullName>Government</fullName>
+                <default>false</default>
+                <label>Government</label>
+            </value>
+            <value>
+                <fullName>Chapter</fullName>
+                <default>false</default>
+                <label>Chapter</label>
+            </value>
+            <value>
+                <fullName>Special Interest Group</fullName>
+                <default>false</default>
+                <label>Special Interest Group</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

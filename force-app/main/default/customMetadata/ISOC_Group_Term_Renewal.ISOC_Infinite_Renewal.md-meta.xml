@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>ISOC Infinite Renewal</label>
+    <protected>false</protected>
+    <values>
+        <field>ISOC_End_Date_Days_to_Add__c</field>
+        <value xsi:type="xsd:double">365.0</value>
+    </values>
+    <values>
+        <field>ISOC_End_Date_Months_to_Add__c</field>
+        <value xsi:type="xsd:double">12.0</value>
+    </values>
+    <values>
+        <field>ISOC_Grace_End_Date_Days_to_Add__c</field>
+        <value xsi:type="xsd:double">365.0</value>
+    </values>
+    <values>
+        <field>ISOC_Grace_End_Date_Months_to_Add__c</field>
+        <value xsi:type="xsd:double">12.0</value>
+    </values>
+    <values>
+        <field>ISOC_Group_Term__c</field>
+        <value xsi:type="xsd:string">Infinite (evergreen)</value>
+    </values>
+</CustomMetadata>

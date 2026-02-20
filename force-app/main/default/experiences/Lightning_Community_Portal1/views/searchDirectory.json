@@ -1,0 +1,69 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "460889e8-10aa-4f34-ab26-5ead98d75a80",
+  "label" : "SearchDirectory",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "507ba825-7aac-481d-beb2-0ef43e806553",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "31d16972-4152-40eb-976b-137e4d375dd0",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "e2189ad0-d351-417f-b43e-972cc517cfb2",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "DRCTS:SearchDirectories",
+      "id" : "b06f60c2-5986-4de7-b90f-b2287571af63",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8dcccf19-26af-4a5c-af18-f885fb7c4bce",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "de837545-fa2a-497f-b9fa-1503686a7a80",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5311a893-0628-4e0a-b91e-94e7403a3f19",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "SearchDirectory"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "ce1c386d-9e17-4bd5-be1d-99d8e13e1c0b",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "149a1fd8-3eec-46aa-9cb1-94a577c8a191",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-searchdirectory"
+}

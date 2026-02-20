@@ -1,0 +1,8 @@
+.custom-welcome-mat {
+  display: flex;
+  overflow: auto;
+}
+.exampleHolder {
+  position: relative;
+  min-height: 469px;
+}

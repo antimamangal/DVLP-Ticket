@@ -1,0 +1,105 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "5060248e-c91d-4604-9fe4-c54f4da35bc5",
+  "label" : "My Security Preferences",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "6b029a4b-9fa2-4dbe-a84e-1690d6d63ed2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f436eccb-0ba8-4f04-9032-c666feea45ac",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "c88f1455-6625-4cdd-b0a9-615707935d64",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "d6334c18-6296-4eb2-84f7-b53786bb9dea",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "richTextValue" : "<h1>Update My Login Preferences</h1>\n<p>&nbsp;</p>\n<p>To update your email address or password, please select the appropriate button below.</p>\n<p>&nbsp;</p>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "9965a0c2-3d70-4454-8d50-a16f8cc870b4",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "destinationURL" : "https://authdev.internetsociety.org/oauth2/v2.0/authorize?p=B2C_1A_PASSWORDRESET&client_id=3e6ffb3b-abdb-42b1-bf9e-1b3b08f8cdaf&nonce=defaultNonce&redirect_uri=https%3A%2F%2Finternetsociety--dvlp.sandbox.my.site.com%2Fs%2F&scope=openid&response_type=code&prompt=login",
+        "destinationURL2" : "https://authdev.internetsociety.org/oauth2/v2.0/authorize?p=B2C_1A_CHANGEEMAILADDRESS&client_id=3e6ffb3b-abdb-42b1-bf9e-1b3b08f8cdaf&nonce=defaultNonce&redirect_uri=https%3A%2F%2Finternetsociety--dvlp.sandbox.my.site.com%2Fs%2F&scope=openid&response_type=code&prompt=login",
+        "destinationURL3" : "https://authdev.internetsociety.org/oauth2/v2.0/authorize?p=B2C_1A_SIGNIN&client_id=3e6ffb3b-abdb-42b1-bf9e-1b3b08f8cdaf&nonce=defaultNonce&redirect_uri=https%3A%2F%2Fcommunity.internetsociety.org%2Fs&scope=openid&response_type=code",
+        "label" : "Update My Password",
+        "label2" : "Update My E-mail Address",
+        "label3" : "Update My MFA Method",
+        "variantType" : "brand",
+        "variantType2" : "brand",
+        "variantType3" : "brand"
+      },
+      "componentName" : "c:ISOC_AzureUserButtons",
+      "id" : "9cf024fb-fdcd-4d4c-ae41-9c8cc7d59292",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "richTextValue" : "<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p><a href=\"/s/#/profile/my_info\"><span style=\"color:#1d69d3\">Return to My Profile Page</span></a></p>\n<p>&nbsp;</p>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "f1826f4d-d019-4b9b-9b3b-3ae67e4aba8b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "dfa1ebb7-b646-40a0-a44e-fe427fb46e6c",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "83ede52d-c843-4553-ae42-0f3546e85e94",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "d387343a-2c67-4232-ba43-a423626704a7",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "43c988a1-9564-4544-8dbc-882501577cb7",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "My Security Preferences"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "faa4c078-7672-4114-88b2-f64c6ba810e8",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f4aebe9b-8384-4ff9-b20f-fef60f2956ca",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-my-security-preferences"
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Where_Query__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The WHERE part of a SOQL query. It determines what records are going to be displayed in the roster
+            table. This query is based on the Object to Display. To reference fields on the logged in user you can use
+            :usrObj in the query.
+
+            E.g. Object to Display is Contact and Where Query is “AccountId = :usrObj.Account.Id” would show contacts
+            that belong to the same account as the logged in User</description>
+    <inlineHelpText>The WHERE part of a SOQL query. It determines what records are going to be displayed in the
+            roster table. This query is based on the Object to Display. To reference fields on the logged in user you
+            can use :usrObj in the query.</inlineHelpText>
+    <label>Where Query</label>
+    <length>5000</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

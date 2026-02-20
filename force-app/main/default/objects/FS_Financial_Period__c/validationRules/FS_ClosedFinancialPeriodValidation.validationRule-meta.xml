@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_ClosedFinancialPeriodValidation</fullName>
+    <active>true</active>
+    <description>Validation rule to prevent users from opening the closed</description>
+    <errorConditionFormula>AND( ISPICKVAL( PRIORVALUE( FS_Status__c ),&quot;Closed&quot;),  ISPICKVAL(FS_Status__c,&quot;Open&quot; ))</errorConditionFormula>
+    <errorMessage>You cannot reopen a closed period</errorMessage>
+</ValidationRule>

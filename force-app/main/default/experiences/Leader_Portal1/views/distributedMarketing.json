@@ -1,0 +1,78 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "6918bb44-33eb-4120-bb0f-17e364757c36",
+  "label" : "Distributed Marketing",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "mcdm_15:CommunityCampaignMessages",
+      "id" : "c632147d-bc90-4091-a9f3-b620245122f3",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0cf5f788-d2d7-4ed5-95a8-29df2c715a63",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "bodyField" : "Description",
+        "categoryField" : "Type",
+        "dataFieldsConfig" : "",
+        "highlight" : "__",
+        "highlightColor" : "#007DB8",
+        "listLabel" : "",
+        "listViewName" : "AllActiveCampaigns",
+        "showImage" : true,
+        "sortBy" : "Name",
+        "sortOrder" : "Ascending",
+        "titleField" : "Name"
+      },
+      "componentName" : "forceCommunity:campaignTileList",
+      "id" : "f85a4e84-7454-4ebb-8241-fcd435950e8f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "designBodyForContent" : "description",
+        "designImageFlagForContent" : "",
+        "designListViewForContent" : "00BDn00000EVUj2MAH",
+        "designTitleForContent" : "name"
+      },
+      "componentName" : "mcdm_15:CampaignMarketplace",
+      "id" : "2207c9a0-211f-4239-a64b-da33c9b6a436",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "32204238-6a6d-44ae-b001-bd340e474d04",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "608335ca-c18a-451f-940b-9872fcee3d04",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Distributed Marketing"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "b01c0f76-0aab-49fc-90d3-fa15557862ac",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f2857fb4-5883-494a-866c-f772464893c3",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-distributed-marketing"
+}

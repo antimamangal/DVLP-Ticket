@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "5fcb012e-d857-4c0a-947f-bbc4cb29a196",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "MDF_and_Coop",
+  "id" : "a4c4c645-0aef-41af-8c7c-de0ddf4220f0",
+  "label" : "MDF and Coop",
+  "routeType" : "mdf",
+  "type" : "route",
+  "urlPrefix" : "mdf"
+}

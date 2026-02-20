@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Extra_ChOff_AP__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>If checked, this contact should be added to the Chapter Officer Asia Pacific group regardless of the list&apos;s logic.</description>
+    <inlineHelpText>Check this box to force add this contact to the Chapter Officer Asia Pacific group.</inlineHelpText>
+    <label>Extra Chapter Officer Asia Pacific</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Max_File_Size_MB__c</fullName>
+    <defaultValue>100</defaultValue>
+    <description>Maximum file size allowed for upload in megabytes</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Enter the maximum file size in MB (e.g., 100 for 100MB limit)</inlineHelpText>
+    <label>Max File Size (MB)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

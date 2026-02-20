@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_CGM_Term_Grace_Period_End_Date__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>Grace Period End Date is based off the related Subscription Term&apos;s Grace Period End Date, or if not filled in at the time of creation, the Term End Date will be the Grace Period End Date.</inlineHelpText>
+    <label>CGMT Grace Period End Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

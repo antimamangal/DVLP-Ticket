@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ValidationRuleOnBusinessGroupId</fullName>
+    <active>true</active>
+    <description>Business Group Id cannot exceed 18 characters</description>
+    <errorConditionFormula>LEN(FS_Business_Group_Id__c) &gt; 18</errorConditionFormula>
+    <errorMessage>Business Group Id cannot exceed 18 characters</errorMessage>
+</ValidationRule>

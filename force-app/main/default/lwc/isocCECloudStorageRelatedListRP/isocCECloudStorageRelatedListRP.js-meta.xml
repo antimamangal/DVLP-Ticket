@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+	<isExposed>true</isExposed>
+	<apiVersion>66.0</apiVersion>
+	<targets>
+		<target>lightning__RecordPage</target>
+		<target>lightningCommunity__Page</target>
+    	<target>lightningCommunity__Default</target>
+	</targets>
+   
+   <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <objects>
+                <object>ISOC_Chapter_Email__c</object>
+            </objects>
+            <property name="maxPreviewFiles"
+                      type="Integer"
+                      label="Max Preview Files"
+                      default="6" />
+            <property name="objectApiName"
+                      type="String"
+                      label="Object API Name"
+                      default="ISOC_Chapter_Email__c" />
+            <property name="configOverrideId"
+                      type="String"
+                      label="Config Override Id" />
+        </targetConfig>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="recordId"
+                      type="String"
+                      label="Record Id"
+                      description="Record Id from URL parameter" />
+            <property name="objectApiName"
+                      type="String"
+                      label="Object API Name"
+                      default="ISOC_Chapter_Email__c" />
+            <property name="maxPreviewFiles"
+                      type="Integer"
+                      label="Max Preview Files"
+                      default="6" />
+            <property name="configOverrideId"
+                      type="String"
+                      label="Config Override Id" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

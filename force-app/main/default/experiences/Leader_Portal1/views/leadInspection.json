@@ -1,0 +1,33 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "a86767c1-8699-447a-9138-4765bf4d7c46",
+  "label" : "Lead Inspection",
+  "regions" : [ {
+    "id" : "1dc4385b-d12a-4cbc-87b4-9482943837df",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "objectApiName" : "Lead"
+      },
+      "componentName" : "runtime_pipeline_inspector:pipelineInspectorHomeExperienceContainer",
+      "id" : "38aa8051-fdcd-4b0f-9da0-d349b33ceb14",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a4abcceb-a9cf-4fc4-a8fa-3c6facc03469",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "feaeec69-5904-466c-b6cd-720504be3532",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "lead-inspection"
+}

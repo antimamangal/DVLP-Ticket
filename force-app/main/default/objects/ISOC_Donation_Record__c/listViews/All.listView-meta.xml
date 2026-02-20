@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>Process_Status__c</columns>
+    <columns>created_at__c</columns>
+    <columns>NAME</columns>
+    <columns>amount_in_default_currency__c</columns>
+    <columns>Process_Sales_Order__c</columns>
+    <columns>supporter_first_name__c</columns>
+    <columns>supporter_last_name__c</columns>
+    <columns>supporter_email__c</columns>
+    <columns>campaign_name__c</columns>
+    <columns>Process_Contact__c</columns>
+    <columns>status__c</columns>
+    <columns>Process_Failed_Step__c</columns>
+    <columns>Process_Error_Message__c</columns>
+    <columns>source__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Process_Status__c</field>
+        <operation>equals</operation>
+        <value>Processed,Pending</value>
+    </filters>
+    <label>All</label>
+</ListView>

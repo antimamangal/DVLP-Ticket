@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Award_and_Badges_By_Score__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISOC_Standing_Status__c = &apos;Pre-Rejuvenation&apos;, &quot;Pre-Rejuvenation (No Badge)&quot;, 
+IF(YEAR(ISOC_Community_Group__r.ISOC_Charter_Date__c) = YEAR(ISOC_Chapter_Evaluation_Round__r.ISOC_Evaluation_Period_Start_Date__c), &quot;Newly Chartered&quot;,
+IF(ISOC_Badge_Score__c &gt;= 0.8, &quot;GigaBit Chapter&quot;,
+IF(AND(ISOC_Badge_Score__c &gt;= 0.6, ISOC_Badge_Score__c &lt;= 0.79), &quot;Megabit Chapter&quot;,
+IF(AND(ISOC_Badge_Score__c &gt;= 0.4, ISOC_Badge_Score__c &lt;= 0.59), &quot;Kilobit Chapter&quot;,
+IF(AND(ISOC_Badge_Score__c &gt;= 0.1, ISOC_Badge_Score__c &lt;= 0.39), &quot;Bit Chapter&quot;,
+IF(AND(ISOC_Badge_Score__c &lt; 0.1, ISOC_Standing_Status__c = &apos;In Good Standing&apos; ), &quot;In Good Standing (No Badge)&quot;, &quot;Pre-Rejuvenation (No Badge)&quot;) ) ) ) ) ) )</formula>
+    <inlineHelpText>The Chapter Badge awarded based on the evaluation badge score from the evaluation.
+
+Gigabit = 80+% total; 
+Megabit = 60-79% total;
+Kilobit = 40-59% total;
+Bit = 10-39% total; 
+In Good Standing (no badge) = below 10% but standing status = in good standing; 
+In pre-rejuvenation (no badge) = standing status is pre-rejuvenation; 
+Newly Chartered = based on chartered date</inlineHelpText>
+    <label>Award and Badges By Score</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,42 @@
+{
+  "forgotPasswordRouteId" : "d8562536-3b56-4993-8fd6-0d5475c93923",
+  "isAvailableToGuests" : false,
+  "isFilteredComponentsView" : false,
+  "isProgressiveRenderingEnabled" : false,
+  "loginAppPageId" : "2e559cf8-b179-43b0-aadd-96e009132a27",
+  "mainAppPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "preferredDomain" : "internetsociety--dvlp.sandbox.my.site.com",
+  "selfRegistrationRouteId" : "3d3c3d47-6032-4084-bf0d-13d966e4468f",
+  "trustedSitesForScript" : [ {
+    "id" : "237aa3f5-61f2-44a4-9648-64da160b3885",
+    "isActive" : true,
+    "trustedSiteName" : "d.bablic.com",
+    "trustedSiteUrl" : "https://d.bablic.com/snippet/638dbca73c5902000160fdbc.js",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "c665443c-c9e2-4949-ab30-c5b9504c1b0c",
+    "isActive" : true,
+    "trustedSiteName" : "d.bablic.com1",
+    "trustedSiteUrl" : "https://d.bablic.com/snippet/649200496049d0000122f187.js",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "2bcececb-ed88-46ce-a434-93ebec4b8ace",
+    "isActive" : true,
+    "trustedSiteName" : "www.google-analytics.com",
+    "trustedSiteUrl" : "https://www.google-analytics.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "603941b1-c594-4397-9bcd-4d45a913e0b7",
+    "isActive" : true,
+    "trustedSiteName" : "stats.g.doubleclick.net",
+    "trustedSiteUrl" : "https://stats.g.doubleclick.net",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "ea51be98-7c79-4981-9d96-bc2137512d3c",
+    "isActive" : true,
+    "trustedSiteName" : "www.googletagmanager.com",
+    "trustedSiteUrl" : "https://www.googletagmanager.com/gtag/js",
+    "type" : "trustedSitesForScripts"
+  } ],
+  "type" : "site"
+}

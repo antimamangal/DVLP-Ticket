@@ -1,0 +1,65 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "4296d0b6-e665-4891-a725-2701795f0d6f",
+  "label" : "My Groups",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "My Groups"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "af3631da-f270-447e-9c5c-dbde768182a9",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "7bd6af13-3a83-493d-bc9d-eb3b0d4e12d3",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "98b145c0-c69d-4332-9e4f-c2d397e976be",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "e4e3df43-d7d2-4e00-af16-ae910c0417c5",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "rosterManagementId" : "",
+        "rosterSettingId" : "a3XDn000000RJvvMAG"
+      },
+      "componentName" : "c:RosterManageComponent",
+      "id" : "dfd39054-62d3-48a7-a956-5c46bfb98fe2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "59e48021-a067-41d1-9001-f80f085c53cf",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "3b6a7fdf-8f20-462f-9594-2ae6123cf6d5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "66bebd94-9efb-4be2-ac13-d56d850dff1f",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-my-groups"
+}

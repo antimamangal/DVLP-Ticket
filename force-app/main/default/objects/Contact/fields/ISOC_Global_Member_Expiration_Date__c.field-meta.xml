@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Global_Member_Expiration_Date__c</fullName>
+    <inlineHelpText>Date when Global Member was checked False (membership lapsed/expired)</inlineHelpText>
+    <label>Global Member Expiration Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,64 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalGroupListingLayout",
+  "dataProviders" : [ ],
+  "id" : "4d9db4b4-3c95-4678-a436-85fe3587b293",
+  "label" : "Search",
+  "regions" : [ {
+    "id" : "681f97b5-a50d-4489-842b-4ce9097ae569",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "scopes" : [ {
+          "isPublic" : true,
+          "name" : "FeedPost"
+        }, {
+          "isPublic" : true,
+          "name" : "KnowledgeArticleVersion"
+        }, {
+          "isPublic" : false,
+          "name" : "Case"
+        }, {
+          "isPublic" : true,
+          "name" : "CollaborationGroup"
+        } ],
+        "searchResultFiltering" : true,
+        "searchTerm" : "{!searchString}",
+        "showTopResults" : true
+      },
+      "componentName" : "forceCommunity:search",
+      "id" : "d8f47cce-3580-4ef2-a010-6aea30a986d5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b5f8890c-1ec7-4083-b56f-b3aa18499ad5",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "15f382da-daa7-4bcf-9186-59224d616918",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "82bf499b-151d-48e1-b01f-ed69a385c919",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "1d2e51a5-210c-4de9-bea3-85480a67fada",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "id" : "1b035172-242f-4950-ae9a-a08182e01908",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "global-search"
+}

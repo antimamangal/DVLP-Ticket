@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Suppress_Background_Comms__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Visible to System Admins only. Suppresses email communications during leader upgrade or downgrade.</description>
+    <inlineHelpText>Visible to System Admins only. Suppresses email communications during leader upgrade or downgrade. Select this field ONLY when manually triggering an upgrade or downgrade.</inlineHelpText>
+    <label>Suppress Background Communications</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,46 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "cd6fc628-4759-4c14-b98d-18fd242f4a10",
+  "label" : "Record List",
+  "regions" : [ {
+    "id" : "c576bde6-4795-44f3-b660-f108cda8e9fd",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "enableInlineEdit" : true,
+        "filterName" : "Armenia_Chapter_Contacts",
+        "layout" : "FULL",
+        "pageSize" : 25,
+        "scope" : "Contact",
+        "showActionBar" : true,
+        "showChartsPanel" : true,
+        "showDisplay" : "showall",
+        "showFilterPanel" : true,
+        "showImageIcon" : true,
+        "showManualRefreshButton" : true,
+        "showObjectName" : true,
+        "showPinnedList" : true,
+        "showSearchBar" : true
+      },
+      "componentName" : "forceCommunity:objectHome",
+      "id" : "64328697-4316-47dc-899a-b72e2f31e426",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c51bd91b-af9a-41cc-9e24-beadf3e3e81b",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "1d84f124-1615-48e8-b929-64e15f36ffdf",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list"
+}

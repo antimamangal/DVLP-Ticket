@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Legacy_HubSpot_Lead__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Was marked as a Lead in HubSpot</description>
+    <inlineHelpText>Was marked as a Lead in HubSpot</inlineHelpText>
+    <label>Legacy HubSpot Lead</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rich_Text_After_Submit_Button__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The rich text that appears immediately below the add record button. If the Add Record button is
+            hidden, this still displays.</description>
+    <inlineHelpText>The rich text that appears immediately below the add record button. If the Add Record button is
+            hidden, this still displays.</inlineHelpText>
+    <label>Rich Text After Submit Button</label>
+    <length>10000</length>
+    <trackTrending>false</trackTrending>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

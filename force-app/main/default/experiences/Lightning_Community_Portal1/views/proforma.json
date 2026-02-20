@@ -1,0 +1,112 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:InvoiceLayout1",
+  "dataProviders" : [ ],
+  "id" : "3e505321-5464-4f84-b2c6-3a484648a974",
+  "label" : "Proforma",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementHeader",
+      "id" : "f6e5e02b-1bd0-4062-a6dc-9d71ef07dc8b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "850d9ff1-da11-442f-ace1-cfbec8463ccc",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCompanyInfo",
+      "id" : "ea3ddde2-6e95-47cd-87da-11c621bf3431",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9dd01d9f-f188-4c24-bdce-e0c1f7f2c1b3",
+    "regionName" : "companyInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCustomerInfo",
+      "id" : "10534b85-2144-4332-a5da-6ac04e3dce36",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3faf80f9-2dff-404b-8e44-29696aaac2c8",
+    "regionName" : "customerInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementDataTable",
+      "id" : "c6bae39e-91f2-420a-b71e-39dab921bc36",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8a3d80ce-2b25-4f97-a545-8f03cd43507e",
+    "regionName" : "detail",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementMemo",
+      "id" : "80a99557-089d-4708-8f81-1e94d2badf1d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "792b4301-e61b-44d2-a184-ab0622680876",
+    "regionName" : "additionalInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementSummary",
+      "id" : "768a38c1-3a47-4979-ae05-cbdc327f3c54",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "7d2de494-efed-48f6-8ff4-24dee01d24a0",
+    "regionName" : "summaryInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p><strong>The Internet Society is a 501(c)(3) non-profit organization, incorporated in the District of Columbia, U.S.A., to conduct scientific, technical and educational activities. Federal Identification Number: 54-1650477.</strong></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "ac724f72-ba2b-4fe4-af5b-b4007e5b8fe9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "fffd1da2-b991-4609-af70-cd584b36e918",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Proforma"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "688b5502-92d5-440a-a74e-bc692bc77518",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "69d4abb4-47d6-4e3c-aa37-cfad14fb17c6",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Proforma"
+}

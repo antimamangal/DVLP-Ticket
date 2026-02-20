@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Areas_of_Expertise__c</fullName>
+    <description>Areas of Expertise</description>
+    <inlineHelpText>What are your areas of expertise?</inlineHelpText>
+    <label>Areas of Expertise</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Blogger Writer Journalist</fullName>
+                <default>false</default>
+                <label>Blogger Writer Journalist</label>
+            </value>
+            <value>
+                <fullName>Business Analysis</fullName>
+                <default>false</default>
+                <label>Business Analysis</label>
+            </value>
+            <value>
+                <fullName>Communications/Telecom</fullName>
+                <default>false</default>
+                <label>Communications/Telecom</label>
+            </value>
+            <value>
+                <fullName>Community Networks</fullName>
+                <default>false</default>
+                <label>Community Networks</label>
+            </value>
+            <value>
+                <fullName>Digital Marketing Specialist</fullName>
+                <default>false</default>
+                <label>Digital Marketing Specialist</label>
+            </value>
+            <value>
+                <fullName>Economics</fullName>
+                <default>false</default>
+                <label>Economics</label>
+            </value>
+            <value>
+                <fullName>Encryption</fullName>
+                <default>false</default>
+                <label>Encryption</label>
+            </value>
+            <value>
+                <fullName>Internet Communications Telecom Lawyer</fullName>
+                <default>false</default>
+                <label>Internet Communications Telecom Lawyer</label>
+            </value>
+            <value>
+                <fullName>Internet Communications Telecom Policy Expert</fullName>
+                <default>false</default>
+                <label>Internet Communications Telecom Policy Expert</label>
+            </value>
+            <value>
+                <fullName>Internet Policy Advocacy</fullName>
+                <default>false</default>
+                <label>Internet Policy Advocacy</label>
+            </value>
+            <value>
+                <fullName>Internet security protocols</fullName>
+                <default>false</default>
+                <label>Internet security protocols</label>
+            </value>
+            <value>
+                <fullName>IXP</fullName>
+                <default>false</default>
+                <label>IXP</label>
+            </value>
+            <value>
+                <fullName>Journalism</fullName>
+                <default>false</default>
+                <label>Journalism</label>
+            </value>
+            <value>
+                <fullName>Law Enforcement</fullName>
+                <default>false</default>
+                <label>Law Enforcement</label>
+            </value>
+            <value>
+                <fullName>Marketing</fullName>
+                <default>false</default>
+                <label>Marketing</label>
+            </value>
+            <value>
+                <fullName>Network Analysis</fullName>
+                <default>false</default>
+                <label>Network Analysis</label>
+            </value>
+            <value>
+                <fullName>Network Engineering</fullName>
+                <default>false</default>
+                <label>Network Engineering</label>
+            </value>
+            <value>
+                <fullName>Network Security</fullName>
+                <default>false</default>
+                <label>Network Security</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Partnership/Community</fullName>
+                <default>false</default>
+                <label>Partnership/Community</label>
+            </value>
+            <value>
+                <fullName>Peering and Interconnection</fullName>
+                <default>false</default>
+                <label>Peering and Interconnection</label>
+            </value>
+            <value>
+                <fullName>Project Management</fullName>
+                <default>false</default>
+                <label>Project Management</label>
+            </value>
+            <value>
+                <fullName>Public Speaking</fullName>
+                <default>false</default>
+                <label>Public Speaking</label>
+            </value>
+            <value>
+                <fullName>Research/Science</fullName>
+                <default>false</default>
+                <label>Research/Science</label>
+            </value>
+            <value>
+                <fullName>Small Local Network Operations</fullName>
+                <default>false</default>
+                <label>Small Local Network Operations</label>
+            </value>
+            <value>
+                <fullName>Social Media</fullName>
+                <default>false</default>
+                <label>Social Media</label>
+            </value>
+            <value>
+                <fullName>Telecom Engineering</fullName>
+                <default>false</default>
+                <label>Telecom Engineering</label>
+            </value>
+            <value>
+                <fullName>Training/Education</fullName>
+                <default>false</default>
+                <label>Training/Education</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

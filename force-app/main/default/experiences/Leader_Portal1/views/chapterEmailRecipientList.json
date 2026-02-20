@@ -1,0 +1,46 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "a6716d1d-1f72-4e40-8667-095078ba855b",
+  "label" : "Chapter Email Recipient List",
+  "regions" : [ {
+    "id" : "cc9e3440-0a2e-4720-a2f8-01a9a1581340",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "enableInlineEdit" : true,
+        "filterName" : "{!filterId}",
+        "layout" : "FULL",
+        "pageSize" : 25,
+        "scope" : "{!objectName}",
+        "showActionBar" : true,
+        "showChartsPanel" : true,
+        "showDisplay" : "showall",
+        "showFilterPanel" : true,
+        "showImageIcon" : true,
+        "showManualRefreshButton" : true,
+        "showObjectName" : true,
+        "showPinnedList" : true,
+        "showSearchBar" : true
+      },
+      "componentName" : "forceCommunity:objectHome",
+      "id" : "44b60f87-1e1b-4e9f-b820-c186ba36a6b0",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b3534dcc-e8da-4ded-b8ff-f4dcec5fdf2f",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "9e642a37-6351-4ed5-8e65-4e4e20bef324",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-a4Z"
+}

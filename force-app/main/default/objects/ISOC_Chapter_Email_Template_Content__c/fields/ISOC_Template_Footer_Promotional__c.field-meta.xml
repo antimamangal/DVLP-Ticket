@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Template_Footer_Promotional__c</fullName>
+    <description>Promotional footer is displayed the footer if the email type is promotional.</description>
+    <inlineHelpText>Promotional footer is displayed the footer if the email type is promotional.</inlineHelpText>
+    <label>Template Footer Promotional</label>
+    <length>32768</length>
+    <trackTrending>false</trackTrending>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

@@ -1,0 +1,18 @@
+.manager-body {
+    padding: 1.5rem 2rem 2rem;
+}
+
+.mode-toggle {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.search-section {
+    margin-bottom: 2rem;
+}
+
+.footer-buttons {
+    display: flex;
+    justify-content: flex-end;
+}

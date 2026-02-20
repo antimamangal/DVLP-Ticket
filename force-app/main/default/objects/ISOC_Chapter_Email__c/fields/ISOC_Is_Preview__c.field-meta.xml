@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Is_Preview__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates if the email outreach was a Send to Self test.</description>
+    <inlineHelpText>Indicates if the email outreach was a Send to Self test.</inlineHelpText>
+    <label>Send Test to Self</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

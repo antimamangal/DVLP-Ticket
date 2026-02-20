@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Is_Corporate_Partner__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Account is flagged as a Corporate Partner</description>
+    <inlineHelpText>Account is flagged as a Corporate Partner</inlineHelpText>
+    <label>Is Corporate Partner</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_View_Pro_Forma_URL__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The URL hyperlink to view Pro Forma&apos;s. If blank, the View Pro Forma button will not show in portal.</description>
+    <externalId>false</externalId>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>The URL hyperlink to view Pro Forma&apos;s. If blank, the View Pro Forma button will not show in portal.</inlineHelpText>
+    <label>View Pro Forma URL</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

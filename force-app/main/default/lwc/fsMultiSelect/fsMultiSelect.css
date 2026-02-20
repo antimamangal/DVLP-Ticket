@@ -1,0 +1,46 @@
+.slds-wcag {
+    --slds-g-color-neutral-base-50: #747474;
+}
+
+.slds-listbox-my {
+    /* display: inline-flex;
+    flex-wrap: wrap-reverse;
+    align-items: center; */
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/*.slds-listbox-item {
+    margin-right: 10px;
+}*/
+/*
+.positionClass {
+    display: flex;
+    align-items: baseline;
+}
+
+.pillColor {
+    background-color: rgb(245 245 245);
+    color: #0176D3;
+    border: 1px solid #0176D3;
+}
+*/
+
+.labelBorder {
+    border-right: 1px solid;
+    padding-right: 5px;
+}
+
+.slds-input {
+    height: 100%
+}
+input {border:0;outline:0;}
+
+input:focus {outline:none!important;}
+input:focus, select:focus, textarea:focus {
+    box-shadow: none;
+}
+
+.fs-input_faux {
+    color: var(--slds-g-color-neutral-base-50, #747474);
+}

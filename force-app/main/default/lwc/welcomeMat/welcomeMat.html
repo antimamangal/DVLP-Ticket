@@ -1,0 +1,79 @@
+<template>
+  <template if:true={loaded}>
+    <section
+      role="dialog"
+      tabindex="-1"
+      class={size}
+      aria-labelledby="modal-heading-01"
+      aria-modal="true"
+      aria-describedby="modal-content-id-1"
+    >
+      <div class="slds-modal__container">
+        <div class="slds-modal__content" id="welcome-mat-100-content">
+          <div class="slds-welcome-mat">
+            <div class="slds-welcome-mat__content slds-grid">
+              <div class={welcomeMatClass}>
+                <div class="slds-welcome-mat__info-content">
+                  <template if:true={showWelcome}>
+                    <h2
+                      id="welcome-mat-200-label"
+                      class="slds-welcome-mat__info-title"
+                    >
+                      {localMessage}
+                    </h2>
+                  </template>
+                  <h2
+                    id="welcome-mat-100-label"
+                    class="slds-welcome-mat__info-title"
+                  >
+                    {header}
+                  </h2>
+                  <p
+                    class="slds-welcome-mat__info-description slds-text-longform"
+                  >
+                    {description}
+                  </p>
+                  <template if:true={showExpire}>
+                    <div
+                      if:true={hasExpire}
+                      class="slds-welcome-mat__info-progress"
+                    >
+                      <p>
+                        <strong>{expireMessage}</strong>
+                        <lightning-badge
+                          label={badgeOut}
+                          class={badgeType}
+                        ></lightning-badge>
+                      </p>
+                    </div>
+                  </template>
+                </div>
+              </div>
+              <ul class="slds-welcome-mat__tiles slds-size_1-of-2">
+                <template if:true={stepsData}>
+                  <template
+                    for:each={stepsData}
+                    for:item="step"
+                    for:index="index"
+                    ><li class="slds-welcome-mat__tile" key={step.Id}>
+                      <c-welcome-mat-item step-item={step}></c-welcome-mat-item>
+                    </li>
+                  </template>
+                </template>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </template>
+  <template if:false={loaded}>
+    <div class="exampleHolder slds-var-m-around_xx-large">
+      <lightning-spinner
+        alternative-text="Loading"
+        size="medium"
+        variant="brand"
+      ></lightning-spinner>
+    </div>
+  </template>
+</template>

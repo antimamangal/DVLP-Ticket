@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Is_Active__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <inlineHelpText>The Community Group Member Term is Active, IF CGMT Grace Period End Date is greater than or equal to to TODAY, or CGMT Term Start is less than or equal to TODAY. If you need the Community Group Member to deactivate on Today&apos;s Date, uncheck Is Active and set CGMT Grace Period End Date AND CGMT End Date as TODAY&apos;s date.</inlineHelpText>
+    <label>Is Active</label>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

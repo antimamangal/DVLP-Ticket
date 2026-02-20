@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_PositionEndDateValidation</fullName>
+    <active>true</active>
+    <errorConditionFormula>FS_Position_End_Date__c  &lt;  FS_Position_Start_Date__c</errorConditionFormula>
+    <errorDisplayField>FS_Position_End_Date__c</errorDisplayField>
+    <errorMessage>End Date cannot be before start date</errorMessage>
+</ValidationRule>

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Profession__c</fullName>
+    <description>Records the contact’s primary occupation for segmentation and reporting.</description>
+    <inlineHelpText>Enter the contact’s main profession or job role (e.g., Data Scientist, Fibre Technician, Journalist).</inlineHelpText>
+    <label>Profession</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Business Executive</fullName>
+                <default>false</default>
+                <label>Business Executive</label>
+            </value>
+            <value>
+                <fullName>Business Operations Professional</fullName>
+                <default>false</default>
+                <label>Business Operations Professional</label>
+            </value>
+            <value>
+                <fullName>Consultant</fullName>
+                <default>false</default>
+                <label>Consultant</label>
+            </value>
+            <value>
+                <fullName>Counselor, Social Worker, or Other Community and Social Service Specialist</fullName>
+                <default>false</default>
+                <label>Counselor, Social Worker, or Other Community and Social Service Specialist</label>
+            </value>
+            <value>
+                <fullName>Cybersecurity Professional</fullName>
+                <default>false</default>
+                <label>Cybersecurity Professional</label>
+            </value>
+            <value>
+                <fullName>Data Center Operations Professional</fullName>
+                <default>false</default>
+                <label>Data Center Operations Professional</label>
+            </value>
+            <value>
+                <fullName>Data Scientist</fullName>
+                <default>false</default>
+                <label>Data Scientist</label>
+            </value>
+            <value>
+                <fullName>Electrician</fullName>
+                <default>false</default>
+                <label>Electrician</label>
+            </value>
+            <value>
+                <fullName>Entrepreneur or Business Owner</fullName>
+                <default>false</default>
+                <label>Entrepreneur or Business Owner</label>
+            </value>
+            <value>
+                <fullName>Fibre Technician</fullName>
+                <default>false</default>
+                <label>Fibre Technician</label>
+            </value>
+            <value>
+                <fullName>Financial Specialist, Accountant, or Auditor</fullName>
+                <default>false</default>
+                <label>Financial Specialist, Accountant, or Auditor</label>
+            </value>
+            <value>
+                <fullName>Government IT specialist</fullName>
+                <default>false</default>
+                <label>Government IT specialist</label>
+            </value>
+            <value>
+                <fullName>Healthcare Practitioners or Assistant (Doctor, Dentist, Physician, Nurse, and more)</fullName>
+                <default>false</default>
+                <label>Healthcare Practitioners or Assistant (Doctor, Dentist, Physician, Nurse, and more)</label>
+            </value>
+            <value>
+                <fullName>IT Business Development Professional</fullName>
+                <default>false</default>
+                <label>IT Business Development Professional</label>
+            </value>
+            <value>
+                <fullName>IT Services Support/Technician</fullName>
+                <default>false</default>
+                <label>IT Services Support/Technician</label>
+            </value>
+            <value>
+                <fullName>IXP Operations Professional</fullName>
+                <default>false</default>
+                <label>IXP Operations Professional</label>
+            </value>
+            <value>
+                <fullName>Journalist</fullName>
+                <default>false</default>
+                <label>Journalist</label>
+            </value>
+            <value>
+                <fullName>Legal professional</fullName>
+                <default>false</default>
+                <label>Legal professional</label>
+            </value>
+            <value>
+                <fullName>Librarian or Information Services Professional</fullName>
+                <default>false</default>
+                <label>Librarian or Information Services Professional</label>
+            </value>
+            <value>
+                <fullName>Marketing, Communications, Advertising, or Sales Professional</fullName>
+                <default>false</default>
+                <label>Marketing, Communications, Advertising, or Sales Professional</label>
+            </value>
+            <value>
+                <fullName>Network Engineer</fullName>
+                <default>false</default>
+                <label>Network Engineer</label>
+            </value>
+            <value>
+                <fullName>Network Installation Technician (Wireless/Fixed)</fullName>
+                <default>false</default>
+                <label>Network Installation Technician (Wireless/Fixed)</label>
+            </value>
+            <value>
+                <fullName>Network/System Administrator</fullName>
+                <default>false</default>
+                <label>Network/System Administrator</label>
+            </value>
+            <value>
+                <fullName>Non-profit, Non-governmental Organization, or civil society professional</fullName>
+                <default>false</default>
+                <label>Non-profit, Non-governmental Organization, or civil society professional</label>
+            </value>
+            <value>
+                <fullName>Postsecondary Teacher (e.g., College Professor)</fullName>
+                <default>false</default>
+                <label>Postsecondary Teacher (e.g., College Professor)</label>
+            </value>
+            <value>
+                <fullName>Project/Program or Product Manager</fullName>
+                <default>false</default>
+                <label>Project/Program or Product Manager</label>
+            </value>
+            <value>
+                <fullName>Public Policy Professional</fullName>
+                <default>false</default>
+                <label>Public Policy Professional</label>
+            </value>
+            <value>
+                <fullName>Researcher or Scientist</fullName>
+                <default>false</default>
+                <label>Researcher or Scientist</label>
+            </value>
+            <value>
+                <fullName>School Teacher (Primary, Secondary, or Special Education)</fullName>
+                <default>false</default>
+                <label>School Teacher (Primary, Secondary, or Special Education)</label>
+            </value>
+            <value>
+                <fullName>Software Developer</fullName>
+                <default>false</default>
+                <label>Software Developer</label>
+            </value>
+            <value>
+                <fullName>Student</fullName>
+                <default>false</default>
+                <label>Student</label>
+            </value>
+            <value>
+                <fullName>Technical and Vocational Educator or Trainer</fullName>
+                <default>false</default>
+                <label>Technical and Vocational Educator or Trainer</label>
+            </value>
+            <value>
+                <fullName>Not applicable</fullName>
+                <default>false</default>
+                <label>Not applicable</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

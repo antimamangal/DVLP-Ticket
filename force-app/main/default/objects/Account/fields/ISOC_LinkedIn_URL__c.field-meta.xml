@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_LinkedIn_URL__c</fullName>
+    <description>Account Facebook Profile URL</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter the Account&apos;s Facebook Profile URL</inlineHelpText>
+    <label>LinkedIn Profile URL</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

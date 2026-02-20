@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Auto_Renew__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>If checked, an opportunity will automatically be created for forecasting purposes.</description>
+    <inlineHelpText>Check this box to create an auto-renew opportunity.</inlineHelpText>
+    <label>Auto-Renew</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

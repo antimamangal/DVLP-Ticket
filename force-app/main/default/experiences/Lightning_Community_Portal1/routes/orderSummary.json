@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "678fcbc9-958e-48db-a3fe-d4ac1da1ed80",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Order_Summary",
+  "id" : "6ac24b69-93f3-4d2e-8bc0-5a0aadc27d27",
+  "label" : "Order Summary",
+  "pageAccess" : "Public",
+  "routeType" : "custom-Order Summary",
+  "type" : "route",
+  "urlPrefix" : "order-summary"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Extra_Connect_ME__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>If checked, this contact will be added to the Connect Middle East group regardless of the list&apos;s logic.</description>
+    <inlineHelpText>Check this box to force add this contact to the Connect Middle East group.</inlineHelpText>
+    <label>Extra Connect Middle East</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

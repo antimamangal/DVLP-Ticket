@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "cf628d13-c6a1-43dd-a530-655c54655937",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Campaign_Member_Configuration_Related_Li__c",
+  "id" : "7f0e16df-6a23-48e3-b374-0ceb946b3d42",
+  "label" : "Campaign Member Configuration Related List",
+  "objectApiName" : "et4ae5__Campaign_Member_Configuration__c",
+  "routeType" : "relatedlist-a2q",
+  "type" : "route",
+  "urlPrefix" : "campaign-member-configuration"
+}

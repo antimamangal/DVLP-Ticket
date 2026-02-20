@@ -1,0 +1,25 @@
+<template>
+    <template lwc:if={displayClassifications}>
+        <lightning-card>
+            <div class="slds-align_absolute-center">
+                <div class="slds-var-m-around_medium slds-text-align_center">
+                    <template lwc:if={OFAC}>
+                        <span class="redClassification">{OFAC}</span>
+                    </template>
+                    <template lwc:if={badActor}>
+                        <span class="redClassification">{badActor}</span>
+                    </template>
+                    <template lwc:if={member}>
+                        <span class="greenClassification">{member}</span>
+                    </template>
+                    <template lwc:if={donor}>
+                        <span class="blueClassification">{donor}</span>
+                    </template>
+                    <template lwc:if={portalUser}>
+                        <span class="greenClassification">{portalUser}</span>
+                    </template>
+                </div>
+            </div>
+        </lightning-card>
+    </template>
+</template>

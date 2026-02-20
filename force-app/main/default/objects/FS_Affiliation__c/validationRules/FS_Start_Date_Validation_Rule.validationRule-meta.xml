@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Start_Date_Validation_Rule</fullName>
+    <active>true</active>
+    <description>Validation rule to check if End date is less than Start Date</description>
+    <errorConditionFormula>FS_End_Date__c  &lt;  FS_Start_Date__c</errorConditionFormula>
+    <errorMessage>End Date should be always greater than End Date</errorMessage>
+</ValidationRule>

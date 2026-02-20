@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Contacts_Test_Records</fullName>
+    <columns>FULL_NAME</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ISOC_MemberId__c</columns>
+    <columns>CONTACT.EMAIL</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <columns>CONTACT.CREATED_DATE</columns>
+    <columns>CONTACT.ADDRESS2_STATE</columns>
+    <columns>ISOC_Is_Test_Data__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ISOC_Is_Test_Data__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>All Contacts Test Records</label>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

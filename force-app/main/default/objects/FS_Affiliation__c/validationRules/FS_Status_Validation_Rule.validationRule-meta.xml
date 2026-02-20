@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Status_Validation_Rule</fullName>
+    <active>true</active>
+    <description>Validation Rule on moving the status from PAST to ACTIVE OR FUTURE for expired Affiliation</description>
+    <errorConditionFormula>FS_End_Date__c  &lt; TODAY ()  &amp;&amp; (ISPICKVAL( FS_Status__c, &quot;Active&quot;)  || ISPICKVAL( FS_Status__c, &quot;Future&quot;) ) &amp;&amp; ISPICKVAL(  PRIORVALUE(FS_Status__c), &quot;Past&quot;)</errorConditionFormula>
+    <errorMessage>Status cannot be changed for the Past Affiliation. Instead please change the Start Date or End Date to Future for changing the status.</errorMessage>
+</ValidationRule>

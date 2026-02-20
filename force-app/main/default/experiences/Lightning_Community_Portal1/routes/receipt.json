@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "08e8c2ba-ceae-4696-86da-513afe76c4b8",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Receipt",
+  "id" : "10e58560-3552-4ba2-a73e-19e98ed5d90b",
+  "label" : "Receipt",
+  "pageAccess" : "Public",
+  "routeType" : "custom-Receipt",
+  "type" : "route",
+  "urlPrefix" : "receipt"
+}

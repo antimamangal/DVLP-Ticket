@@ -1,0 +1,46 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "bd826302-35f3-4c69-a8e6-fc81471f1924",
+  "label" : "Campaign List",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "enableInlineEdit" : false,
+        "filterName" : "All_Campaigns",
+        "layout" : "FULL",
+        "pageSize" : 25,
+        "scope" : "Campaign",
+        "showActionBar" : true,
+        "showChartsPanel" : true,
+        "showDisplay" : "showall",
+        "showFilterPanel" : true,
+        "showImageIcon" : true,
+        "showManualRefreshButton" : true,
+        "showObjectName" : true,
+        "showPinnedList" : true,
+        "showSearchBar" : true
+      },
+      "componentName" : "forceCommunity:objectHome",
+      "id" : "55459820-f1b9-4f6c-b4cd-6da3b1c73d12",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5e3f44a4-e610-4d2c-aad7-b7d44a3e4a1d",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "be8c4c0d-bd4b-4cc6-b878-bd73a85cd946",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "d35675c8-2407-40ba-9434-8817bb16b844",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-701"
+}

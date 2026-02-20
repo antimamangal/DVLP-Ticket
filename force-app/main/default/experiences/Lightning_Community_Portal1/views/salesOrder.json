@@ -1,0 +1,120 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:InvoiceLayout1",
+  "dataProviders" : [ ],
+  "id" : "5c2f056b-efbd-45e8-8200-082803811d52",
+  "label" : "Sales Order",
+  "regions" : [ {
+    "id" : "ae8b4ef4-4d1d-4030-b750-03fb6cf3940e",
+    "regionName" : "rightHeader",
+    "type" : "region"
+  }, {
+    "id" : "89edb5dd-af17-403e-a291-3d1faf35b261",
+    "regionName" : "leftHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCompanyInfo",
+      "id" : "63e55e5d-1a2f-4e68-ad19-cf2e4690c582",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9544dde0-ab62-491d-a6f0-30d816f1fcc4",
+    "regionName" : "companyInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCustomerInfo",
+      "id" : "02bbee97-3803-42cd-886e-28651b3004ad",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c2600bdc-6012-40fb-a711-319c14015d13",
+    "regionName" : "customerInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementDataTable",
+      "id" : "55fbb946-3570-4644-b76f-1e0d2905a948",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "bdde7af6-1936-42e8-83dd-3afc1b7bd6f8",
+    "regionName" : "detail",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementMemo",
+      "id" : "dea2063e-0606-46d0-bb0c-a1f349f86908",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d4a09b16-71cb-4cfb-89f4-19af32524b41",
+    "regionName" : "additionalInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementSummary",
+      "id" : "b8c0e455-8d6b-45b6-88b1-2f4224ba33f3",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "12dace16-29d9-4f85-b82f-a2896ccb7219",
+    "regionName" : "summaryInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p><strong>Bank Information</strong></p><p>INTERNET SOCIETY</p><p>Account #: 240-328204.01F</p><p>IBAN: CH12 0024 0240 3282 0401 F</p><p>BIC: UBSWCHZHB0A</p><p>UBS SA</p><p>CasePostale</p><p>CH-1211 Geneva 2</p><p>Switzerland</p><p><br></p><p><em>The Internet Society is a 501(c)(3) non-profit organization, incorporated in the District of Columbia, U.S.A., to conduct scientific, technical and educational activities. Federal Identification Number: 54-1650477</em></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "4aad1a1f-9dcb-4b4a-9d5f-5380f473b3b1",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a92d70c1-63ae-4394-a6a1-2327cf34df9c",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Sales Order"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "b8faadeb-d471-40b8-b03b-cf20fbda64e8",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b415cf7d-d8b1-4f8c-a9fe-a73ad1a1d980",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementHeader",
+      "id" : "517b7ae4-d8e6-4997-b8e2-bc0cc0a961ff",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ecf30372-c8fe-44fe-92f6-e39d8cc746f5",
+    "regionName" : "header",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-sales-order"
+}

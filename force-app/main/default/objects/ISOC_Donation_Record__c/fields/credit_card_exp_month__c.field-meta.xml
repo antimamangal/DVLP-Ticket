@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>credit_card_exp_month__c</fullName>
+    <description>Two-symbol string. Examples: 01, 11</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Two-symbol string. Examples: 01, 11</inlineHelpText>
+    <label>Credit Card Exp Month</label>
+    <precision>2</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

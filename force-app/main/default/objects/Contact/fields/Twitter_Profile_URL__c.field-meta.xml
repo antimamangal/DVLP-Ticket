@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Twitter_Profile_URL__c</fullName>
+    <description>URL where the user should be redirected when they click the Twitter icon in the group dashboard.</description>
+    <inlineHelpText>Enter your X (formerly Twitter) profile URL</inlineHelpText>
+    <label>Twitter Profile URL</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Url</type>
+</CustomField>

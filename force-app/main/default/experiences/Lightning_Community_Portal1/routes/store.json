@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "70155bc2-65d1-448a-94cb-33a4b1f97c64",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Store",
+  "id" : "e29659a2-fac2-4729-bda5-9ecd7cada81b",
+  "label" : "Store",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-Store",
+  "type" : "route",
+  "urlPrefix" : "store"
+}

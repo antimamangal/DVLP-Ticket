@@ -1,0 +1,65 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "LTE:FontevaPortalGroupListingLayout",
+  "dataProviders" : [ ],
+  "id" : "f78ffb33-1276-4ebe-839d-5d69e22b98b4",
+  "label" : "Chapter Activity Roster",
+  "regions" : [ {
+    "id" : "9e9a3bae-9431-4b8e-9153-f7f90852b49b",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "5584bc74-1f4e-49c6-ac74-bfeded0b0a6b",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "rosterManagementId" : "",
+        "rosterSettingId" : "a3XDn000000RQb7MAG"
+      },
+      "componentName" : "c:RosterManageComponent",
+      "id" : "9ba3e352-962e-46bb-8fcd-9ed858bf8372",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ae957d57-c853-488a-9684-6dc644f1ecac",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "966958a3-a788-48b3-8a52-d385e228ad11",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "c04240e7-f370-49c0-9fb7-5e39e544fd0f",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Chapter Activity Roster"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "11cc7325-38c9-4d0f-b150-cdb0be5e6d85",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "666a58d2-8dd6-45a1-9d95-9f08828b2b02",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "id" : "a9b28a05-f7ae-4ff7-b0b5-f97c017c94ae",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "id" : "7fdd4272-08d2-4681-b5a8-06304cf2f5ce",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-chapter-activity-roster"
+}

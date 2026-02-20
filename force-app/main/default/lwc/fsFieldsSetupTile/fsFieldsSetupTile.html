@@ -1,0 +1,115 @@
+<!--
+ /**
+ * /*************************************************************************
+ *
+ * fusionSpan CONFIDENTIAL
+ * __________________
+ *
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of fusionSpan LLC,
+ * The intellectual and technical concepts contained
+ * herein are proprietary to fusionSpan
+ * and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from fusionSpan.
+ */
+ -->
+
+<!-- Fs Fields Setup Tile -->
+<!--<template lwc:render-mode='light'>-->
+<template>
+    <div class="slds-m-around_large">
+        <h1 class="slds-text-align_center slds-text-heading_large slds-m-top_medium slds-m-bottom_large">Configure Tile View</h1>
+
+        <div class="slds-box slds-m-left_medium slds-m-right_medium slds-m-bottom_medium">
+            <div class="slds-grid slds-grid_align-center slds-gutters slds-wrap">
+                <div class="slds-col slds-size_2-of-3">
+                    <h2 class="slds-text-align_center slds-text-heading_medium slds-m-bottom_small">Tile Template</h2>
+                    <div class="slds-m-bottom_medium">
+                        <lightning-button onclick= {toggleHTMLEditor}
+                                          label= {htmlEditorButtonText}
+                                          variant="brand-outline"
+                        ></lightning-button>
+                    </div>
+
+                    <lightning-textarea
+                            lwc:if={showHTMLEditor}
+                            class="htmlEditor tile-template"
+                            value={savedTemplateText}
+                            variant="label-hidden"
+                            label="Enter Template Format"
+                    >
+                    </lightning-textarea>
+
+                    <lightning-input-rich-text lwc:else
+                                               required="true"
+                                               label="Enter Template Format"
+                                               class="tile-template"
+                                               value={savedTemplateText}>
+                        <lightning-rich-text-toolbar-button-group
+                                slot="toolbar"
+                                aria-label="Custom Controls"
+                        >
+                            <lightning-rich-text-toolbar-button
+                                    icon-name="utility:merge_field"
+                                    icon-alternative-text="Add Field"
+                                    onclick={handleAddField}
+                            >
+                            </lightning-rich-text-toolbar-button>
+                            <lightning-rich-text-toolbar-button
+                                    icon-name="utility:button_choice"
+                                    icon-alternative-text="Create Button"
+                                    onclick={handleCreateButton}
+                            ></lightning-rich-text-toolbar-button>
+                        </lightning-rich-text-toolbar-button-group>
+                    </lightning-input-rich-text>
+                </div>
+                <div class="slds-col slds-size_2-of-3">
+                    <lightning-input data-id="tilesPerPage"
+                                     label="Number of Tiles Per Page"
+                                     name="tilesPerPage"
+                                     required="true"
+                                     onchange={handleTilesPerPageChange}
+                                     class="number-of-tiles-per-page slds-m-top_large"
+                                     type="number"
+                                     step="1"
+                                     value={tileViewSettings.numberOfTilesPerPage}
+                                     message-when-pattern-mismatch="Enter positive number"
+                                     pattern="\d+">
+                    </lightning-input>
+                </div>
+                <div class="slds-col slds-size_2-of-3">
+                    <c-fs-multi-select
+                            label="Filterable Fields"
+                            name="filterableFields"
+                            preload-data={filterFieldSelectedOptions}
+                            option-values={filterFieldOptions}
+                            placeholder="Select"
+                            onchangevalue={filterOptionsChanged}
+                    ></c-fs-multi-select>
+                </div>
+                <div class="slds-col slds-size_2-of-3">
+                    <c-fs-multi-select
+                            label="Sortable Fields"
+                            name="sortableFields"
+                            preload-data={sotByFieldSelectedOptions}
+                            option-values={sortByFieldOptions}
+                            placeholder="Select"
+                            onchangevalue={sortByOptionsChanged}
+                    ></c-fs-multi-select>
+                </div>
+                <div class="slds-col slds-col slds-size_2-of-3">
+                    <div class="slds-m-top_medium slds-m-bottom_large slds-align_absolute-center">
+                        <lightning-button class="slds-m-top_medium slds-m-bottom_large" variant="brand" label="Save" onclick={nextPage}>
+                        </lightning-button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</template>

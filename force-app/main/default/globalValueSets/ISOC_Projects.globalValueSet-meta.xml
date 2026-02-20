@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Building Wireless Community Networks</fullName>
+        <default>false</default>
+        <label>Building Wireless Community Networks</label>
+    </customValue>
+    <customValue>
+        <fullName>Chapter Management Essentials</fullName>
+        <default>false</default>
+        <label>Chapter Management Essentials</label>
+    </customValue>
+    <customValue>
+        <fullName>Community Network Readiness Assessment</fullName>
+        <default>false</default>
+        <label>Community Network Readiness Assessment</label>
+    </customValue>
+    <customValue>
+        <fullName>Connecting the Unconnected</fullName>
+        <default>false</default>
+        <label>Connecting the Unconnected</label>
+    </customValue>
+    <customValue>
+        <fullName>Designing and Deploying Computer Networks</fullName>
+        <default>false</default>
+        <label>Designing and Deploying Computer Networks</label>
+    </customValue>
+    <customValue>
+        <fullName>Digital Diplomacy</fullName>
+        <default>false</default>
+        <label>Digital Diplomacy</label>
+    </customValue>
+    <customValue>
+        <fullName>Digital Footprint</fullName>
+        <default>false</default>
+        <label>Digital Footprint</label>
+    </customValue>
+    <customValue>
+        <fullName>Digital Futures and Strategic Foresight</fullName>
+        <default>false</default>
+        <label>Digital Futures and Strategic Foresight</label>
+    </customValue>
+    <customValue>
+        <fullName>Digital Geopolitics</fullName>
+        <default>false</default>
+        <label>Digital Geopolitics</label>
+    </customValue>
+    <customValue>
+        <fullName>Digital Transformation and Key Internet Issues</fullName>
+        <default>false</default>
+        <label>Digital Transformation and Key Internet Issues</label>
+    </customValue>
+    <customValue>
+        <fullName>Empowering Internet Champions to Defend the Internet</fullName>
+        <default>false</default>
+        <label>Empowering Internet Champions to Defend the Internet</label>
+    </customValue>
+    <customValue>
+        <fullName>Enabling Sustainable Technical Communities</fullName>
+        <default>false</default>
+        <label>Enabling Sustainable Technical Communities</label>
+    </customValue>
+    <customValue>
+        <fullName>Entrepreneurship</fullName>
+        <default>false</default>
+        <label>Entrepreneurship</label>
+    </customValue>
+    <customValue>
+        <fullName>Extending Encryption</fullName>
+        <default>false</default>
+        <label>Extending Encryption</label>
+    </customValue>
+    <customValue>
+        <fullName>Fostering Sustainable Peering Infrastructure</fullName>
+        <default>false</default>
+        <label>Fostering Sustainable Peering Infrastructure</label>
+    </customValue>
+    <customValue>
+        <fullName>Grant applications</fullName>
+        <default>false</default>
+        <label>Grant applications</label>
+    </customValue>
+    <customValue>
+        <fullName>Helping Shape Legal Precedent in Alignment with Our Mission</fullName>
+        <default>false</default>
+        <label>Helping Shape Legal Precedent in Alignment with Our Mission</label>
+    </customValue>
+    <customValue>
+        <fullName>Internet Exchange Points (IXP)</fullName>
+        <default>false</default>
+        <label>Internet Exchange Points (IXP)</label>
+    </customValue>
+    <customValue>
+        <fullName>Internet Governance</fullName>
+        <default>false</default>
+        <label>Internet Governance</label>
+    </customValue>
+    <customValue>
+        <fullName>Internet Impact Brief</fullName>
+        <default>false</default>
+        <label>Internet Impact Brief</label>
+    </customValue>
+    <customValue>
+        <fullName>Internet Security</fullName>
+        <default>false</default>
+        <label>Internet Security</label>
+    </customValue>
+    <customValue>
+        <fullName>Leadership and Decision-Making</fullName>
+        <default>false</default>
+        <label>Leadership and Decision-Making</label>
+    </customValue>
+    <customValue>
+        <fullName>MANRS</fullName>
+        <default>false</default>
+        <label>MANRS</label>
+    </customValue>
+    <customValue>
+        <fullName>Measuring the Internet</fullName>
+        <default>false</default>
+        <label>Measuring the Internet</label>
+    </customValue>
+    <customValue>
+        <fullName>Network Operations</fullName>
+        <default>false</default>
+        <label>Network Operations</label>
+    </customValue>
+    <customValue>
+        <fullName>Peering and Interconnection</fullName>
+        <default>false</default>
+        <label>Peering and Interconnection</label>
+    </customValue>
+    <customValue>
+        <fullName>Privacy</fullName>
+        <default>false</default>
+        <label>Privacy</label>
+    </customValue>
+    <customValue>
+        <fullName>Project Management</fullName>
+        <default>false</default>
+        <label>Project Management</label>
+    </customValue>
+    <customValue>
+        <fullName>Protecting the Internet from Fragmentation</fullName>
+        <default>false</default>
+        <label>Protecting the Internet from Fragmentation</label>
+    </customValue>
+    <customValue>
+        <fullName>Recognizing Internet Champions</fullName>
+        <default>false</default>
+        <label>Recognizing Internet Champions</label>
+    </customValue>
+    <customValue>
+        <fullName>Securing Global Routing</fullName>
+        <default>false</default>
+        <label>Securing Global Routing</label>
+    </customValue>
+    <customValue>
+        <fullName>Securing Resources for Growth and Greater Impact</fullName>
+        <default>false</default>
+        <label>Securing Resources for Growth and Greater Impact</label>
+    </customValue>
+    <customValue>
+        <fullName>Sharing Cutting Edge Knowledge at the NDSS Symposium</fullName>
+        <default>false</default>
+        <label>Sharing Cutting Edge Knowledge at the NDSS Symposium</label>
+    </customValue>
+    <customValue>
+        <fullName>Systems and Design Thinking</fullName>
+        <default>false</default>
+        <label>Systems and Design Thinking</label>
+    </customValue>
+    <customValue>
+        <fullName>The Internet Ecosystem</fullName>
+        <default>false</default>
+        <label>The Internet Ecosystem</label>
+    </customValue>
+    <customValue>
+        <fullName>What the Internet Needs to Exist</fullName>
+        <default>false</default>
+        <label>What the Internet Needs to Exist</label>
+    </customValue>
+    <customValue>
+        <fullName>What the Internet Needs to Thrive</fullName>
+        <default>false</default>
+        <label>What the Internet Needs to Thrive</label>
+    </customValue>
+    <description>Internet Society Projects</description>
+    <masterLabel>Projects</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

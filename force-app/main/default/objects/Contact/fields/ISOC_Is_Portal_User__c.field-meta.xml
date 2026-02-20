@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Is_Portal_User__c</fullName>
+    <description>Readonly. Indicates if the Contact is a registered Community Portal User</description>
+    <formula>ISOC_Active_User__c != null</formula>
+    <inlineHelpText>Readonly. Indicates if the Contact is a registered Community Portal User</inlineHelpText>
+    <label>Is Portal User</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

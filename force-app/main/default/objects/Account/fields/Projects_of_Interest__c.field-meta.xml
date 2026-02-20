@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Projects_of_Interest__c</fullName>
+    <description>ISOC Project the organisation is most interested in</description>
+    <inlineHelpText>ISOC Project the Company is most interested in</inlineHelpText>
+    <label>Projects of Interest</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>ISOC_Projects</valueSetName>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

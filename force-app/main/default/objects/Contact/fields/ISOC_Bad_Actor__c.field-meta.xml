@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Bad_Actor__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Updated by ISOC Staff to indicate if a contact has participated in suspicious or fraudulent activities.</inlineHelpText>
+    <label>Bad Actor</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

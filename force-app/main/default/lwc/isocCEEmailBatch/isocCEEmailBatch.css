@@ -1,0 +1,15 @@
+.radio-container {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+ }
+ .radio-inline lightning-radio-group {
+     display: flex;
+     flex-direction: row;
+ }
+
+ .custom-heading {
+    font-size: 1.5rem; /* Adjust based on Salesforce’s default h1 size */
+    font-weight: bold;
+    text-align: center;
+}

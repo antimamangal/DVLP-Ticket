@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "0de940a6-84b4-4b4d-b602-71ca00ea3555",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Position_List__c",
+  "id" : "6dba3079-d2b4-4845-a63b-7667665b1b92",
+  "label" : "Position List",
+  "objectApiName" : "FS_Position__c",
+  "routeType" : "list-a2d",
+  "type" : "route",
+  "urlPrefix" : "fs-position"
+}

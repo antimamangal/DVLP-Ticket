@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "5060248e-c91d-4604-9fe4-c54f4da35bc5",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "my_security_preferences_c__c",
+  "id" : "26ba3cc9-14c0-42d5-b308-b2b9613161d2",
+  "label" : "My Login Preferences",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-my-security-preferences",
+  "type" : "route",
+  "urlPrefix" : "my-login-preferences"
+}

@@ -1,0 +1,56 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "0d142d10-0239-4154-835c-1db39f5917a3",
+  "label" : "Community Group Member List",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<font size=\"+1\"><u>Members of the Chapter</u></font>\n<p><b>Active Group Members</b> = Current Active Members of the Chapter.</p>\n<p><b>Active Members - 1 month</b> =  Active Members Term End Date expiring within the next 1 Month.</p>\n<p><b>Active Members - 3 month</b> =  Active Members Term End Date expiring within the next 3 Months.</p>\n<p><b>Active Members - 6 month</b> =  Active Members Term End Date expiring within the next 6 Months.</p>\n<p><b>Active Members - Grace Period</b> = Active Members Term End Date expired. Chapter Members are in the Grace Period.</p>\n<p><strong>NOTE:</strong> Dates are in MM/DD/YYYY format</p><br>\n<font size=\"+1\"><u>Chapter Officer Positions</u></font>\n<p>To manage Member Roles click on the Community Group Member ID</p>\n<p><a href=\"https://communitytraining.internetsociety.org/wp-content/uploads/2025/04/ISOC-Chapter-Officers-Positions.pdf\" title=\"Open Chapter Officer Positions instructions\" target=\"new\">Open Chapter Officer Positions instructions</a></p>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "af19acc5-9eea-4437-b567-200c00fdae8d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "03ee4a80-1cc2-45fb-85f0-e8d043152dd2",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "enableInlineEdit" : true,
+        "filterName" : "{!filterId}",
+        "layout" : "FULL",
+        "pageSize" : 25,
+        "scope" : "{!objectName}",
+        "showActionBar" : true,
+        "showChartsPanel" : true,
+        "showDisplay" : "showall",
+        "showFilterPanel" : true,
+        "showImageIcon" : true,
+        "showManualRefreshButton" : true,
+        "showObjectName" : true,
+        "showPinnedList" : true,
+        "showSearchBar" : true
+      },
+      "componentName" : "forceCommunity:objectHome",
+      "id" : "86bc0a15-d244-42c0-bf48-eac5c01fedc7",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "99d61b98-0ac8-47d2-ae2a-daee38496436",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "ff5da491-9368-4a2b-88c0-cce0f7df9267",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-a0N"
+}

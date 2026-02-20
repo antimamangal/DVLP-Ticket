@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "5c2f056b-efbd-45e8-8200-082803811d52",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Sales_Order__c",
+  "id" : "2af63382-601a-4650-926f-0337b8d67840",
+  "label" : "Sales Order",
+  "pageAccess" : "Public",
+  "routeType" : "custom-sales-order",
+  "type" : "route",
+  "urlPrefix" : "sales-order"
+}

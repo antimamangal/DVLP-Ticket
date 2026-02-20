@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Contacts_Chapter_Officers</fullName>
+    <columns>FULL_NAME</columns>
+    <columns>DonorApi__Suffix__c</columns>
+    <columns>CONTACT.TITLE</columns>
+    <columns>CONTACT.PHONE1</columns>
+    <columns>CONTACT.PHONE3</columns>
+    <columns>CONTACT.EMAIL</columns>
+    <columns>CONTACT.ADDRESS2_STREET</columns>
+    <columns>CONTACT.ADDRESS2_CITY</columns>
+    <columns>CONTACT.ADDRESS2_STATE</columns>
+    <columns>CONTACT.ADDRESS2_ZIP</columns>
+    <columns>CONTACT.ADDRESS2_COUNTRY</columns>
+    <columns>ISOC_Region__c</columns>
+    <columns>ISOC_PromotionalEmailOptIn__c</columns>
+    <columns>ISOC_Global_Member__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ISOC_Global_Member__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Internet Society Contacts</label>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

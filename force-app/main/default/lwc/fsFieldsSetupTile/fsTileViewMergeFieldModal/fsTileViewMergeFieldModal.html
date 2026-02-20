@@ -1,0 +1,159 @@
+<!--
+ /**
+ * /*************************************************************************
+ *
+ * fusionSpan CONFIDENTIAL
+ * __________________
+ *
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of fusionSpan LLC,
+ * The intellectual and technical concepts contained
+ * herein are proprietary to fusionSpan
+ * and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from fusionSpan.
+ */
+ -->
+
+<!-- fsTileViewMergeFieldModal -->
+<template>
+    <lightning-modal-header label="My Modal Heading"></lightning-modal-header>
+    <lightning-modal-body>
+        <div class="modal-min-height">
+            <c-fs-searchable-combobox options={fieldOptions} onchange={fieldSelected}></c-fs-searchable-combobox>
+            <div lwc:if={button}>
+                <table lwc:if={fieldDetailsSelected}>
+                    <tr>
+                        <th>Field</th>
+                        <td><span class="slds-m-bottom_small">{fieldDetailsSelected.api}</span></td>
+                    </tr>
+                    <tr>
+                        <th>Button/Link Label</th>
+                        <td>
+                            <lightning-input class="slds-m-bottom_small"
+                                             data-id="buttonLabel"
+                                             name="buttonLabel"
+                                             type="text"
+                                             value={buttonLabel}
+                                             onchange={updateButtonLabel}>
+
+                            </lightning-input>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Is Link</th>
+                        <td>
+                            <!--             TODO update renderer to support buttons               -->
+                            <!--             Has to be selected due to lwc limitations               -->
+                            <lightning-input class="slds-m-bottom_small"
+                                             disabled="true"
+                                             data-id="displayFieldLabelOnEmpty"
+                                             name="buttonIsLink"
+                                             type="checkbox"
+                                             value={buttonIsLink}
+                                             checked={buttonIsLink}
+                                             onchange={toggleButtonIsLink}>
+
+                            </lightning-input>
+                        </td>
+                    </tr>
+                    <tr lwc:if={buttonIsLink}>
+                        <th>Link Target</th>
+                        <td>
+                            <lightning-combobox name="linkTargetOptionSelected"
+                                                options={linkTargetOptions}
+                                                value={linkTargetSelected}
+                                                onchange={handleTargetOptionSelected}>
+                            </lightning-combobox>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Button Variant</th>
+                        <td>
+                            <lightning-combobox name="buttonVariant"
+                                                options={buttonVariants}
+                                                value={buttonVariantSelected}
+                                                onchange={handleButtonVariantSelected}>
+                            </lightning-combobox>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div lwc:elseif={mergeField}>
+                <table lwc:if={fieldDetailsSelected}>
+                    <tr>
+                       <th>Field</th>
+                        <td><span class="slds-m-bottom_small">{fieldDetailsSelected.api}</span></td>
+                    </tr>
+                    <tr>
+                        <th>Display Field Label?</th>
+                        <td>
+                            <lightning-input class="slds-m-bottom_small"
+                                             data-id="displayFieldLabel"
+                                             name="displayFieldLabel"
+                                             type="checkbox"
+                                             value={displayFieldLabel}
+                                             onchange={handleDisplayFieldLabel}
+
+                            >
+
+                            </lightning-input>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Display Field Label When Empty?</th>
+                        <td>
+                            <lightning-input class="slds-m-bottom_small"
+                                             data-id="displayFieldLabelOnEmpty"
+                                             name="displayFieldLabelOnEmpty"
+                                             type="checkbox"
+                                             value={displayFieldLabelOnEmpty}
+                                             onchange={handleDisplayFieldLabelOnEmpty}>
+
+                            </lightning-input>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Empty Field Text</th>
+                        <td>
+                            <lightning-input data-id="emptyFieldText"
+                                             variant="label-hidden"
+                                             name="emptyFieldText"
+                                             type="text"
+                                             value={emptyFieldText}
+                                             onchange={handleEmptyFieldText}>
+                            </lightning-input>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Advanced Display Options</th>
+                        <td>
+                            <lightning-combobox name="fieldDisplayOption"
+                                                options={fieldDisplayOptions}
+                                                onchange={handleFieldDisplayOption}>
+
+                            </lightning-combobox>
+                            <div lwc:if={displayAsImage}>
+                                <c-fs-multi-select
+                                        label="Image Options (Select Multiple)"
+                                        name="imageOptionsStyleSelected"
+                                        option-values={imageStyleOptions}
+                                        placeholder="Select"
+                                        onchangevalue={handleImageOptionsStyleSelected}
+                                ></c-fs-multi-select>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </lightning-modal-body>
+    <lightning-modal-footer>
+        <lightning-button label="Cancel" onclick={cancel} class="slds-m-right_small"></lightning-button>
+        <lightning-button label="Save Field" variant="brand" onclick={createMergeField}></lightning-button>
+    </lightning-modal-footer>
+</template>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Object_Name_or_Security_Class</fullName>
+    <active>true</active>
+    <description>Throws an error if both the object name and the security class is blank</description>
+    <errorConditionFormula>ISBLANK(Object_Name__c) &amp;&amp; ISBLANK(Security_Class__c)</errorConditionFormula>
+    <errorMessage>Please fill in the Object Name field or the Security Class field.</errorMessage>
+</ValidationRule>

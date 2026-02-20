@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Tutor_Courses__c</fullName>
+    <description>Courses in which the tutor can be assigned</description>
+    <inlineHelpText>Courses in which the tutor can be assigned</inlineHelpText>
+    <label>Tutor Courses</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Advanced Networks Operations</fullName>
+                <default>false</default>
+                <label>Advanced Networks Operations</label>
+            </value>
+            <value>
+                <fullName>Building Wireless Community Networks</fullName>
+                <default>false</default>
+                <label>Building Wireless Community Networks</label>
+            </value>
+            <value>
+                <fullName>Community Networks Readiness Assessment</fullName>
+                <default>false</default>
+                <label>Community Networks Readiness Assessment</label>
+            </value>
+            <value>
+                <fullName>Encryption</fullName>
+                <default>false</default>
+                <label>Encryption</label>
+            </value>
+            <value>
+                <fullName>Fundamentals of Designing and Deploying Computer Networks</fullName>
+                <default>false</default>
+                <label>Fundamentals of Designing and Deploying Computer Networks</label>
+            </value>
+            <value>
+                <fullName>Internet Governance</fullName>
+                <default>false</default>
+                <label>Internet Governance</label>
+            </value>
+            <value>
+                <fullName>Introduction of Networks Operations</fullName>
+                <default>false</default>
+                <label>Introduction of Networks Operations</label>
+            </value>
+            <value>
+                <fullName>IPv6</fullName>
+                <default>false</default>
+                <label>IPv6</label>
+            </value>
+            <value>
+                <fullName>IXP</fullName>
+                <default>false</default>
+                <label>IXP</label>
+            </value>
+            <value>
+                <fullName>Mutually Agreed Norms for Networking Security (MANRS)</fullName>
+                <default>false</default>
+                <label>Mutually Agreed Norms for Networking Security (MANRS)</label>
+            </value>
+            <value>
+                <fullName>What the Internet needs to exist (Internet Way of Networking)</fullName>
+                <default>false</default>
+                <label>What the Internet needs to exist (Internet Way of Networking)</label>
+            </value>
+            <value>
+                <fullName>What the Internet needs to Thrive (IWN Enablers)</fullName>
+                <default>false</default>
+                <label>What the Internet needs to Thrive (IWN Enablers)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

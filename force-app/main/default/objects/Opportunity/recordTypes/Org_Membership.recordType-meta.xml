@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Org_Membership</fullName>
+    <active>true</active>
+    <businessProcess>Org Membership</businessProcess>
+    <label>Org Membership</label>
+    <picklistValues>
+        <picklist>Acknowledgement_Status__c</picklist>
+        <values>
+            <fullName>Acknowledged</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Do Not Acknowledge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email Acknowledgment Not Sent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email Acknowledgment Now</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>To Be Acknowledged</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>DB_Competitor__c</picklist>
+        <values>
+            <fullName>Competitor A</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competitor B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competitor C</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ForecastCategoryName</picklist>
+        <values>
+            <fullName>Best Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pipeline</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ISOC_Areas_of_Interest__c</picklist>
+        <values>
+            <fullName>Amicus Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Awards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chapters</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Community Networks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Encryption</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fellowship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fragmentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Infrastructure and Community Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internet Way of Networking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Leadership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MANRS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Measuring the Internet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NDSS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Peering Infrastructure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TeL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Technical Communities</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ISOC_Matching_Gift_Status__c</picklist>
+        <values>
+            <fullName>Potential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ISOC_Membership_Type__c</picklist>
+        <values>
+            <fullName>Affiliate Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bronze Membership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chapter Membership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Copper Membership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gold Membership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Platinum Membership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Professional Membership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Silver Membership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small Enterprise Membership</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ISOC_Org_Membership_Type__c</picklist>
+        <values>
+            <fullName>New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renewal</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ISOC_Payment_Method__c</picklist>
+        <values>
+            <fullName>ACH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cash</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Check</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PayPal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Payment Processor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wire</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ISOC_Price_Plan__c</picklist>
+        <values>
+            <fullName>Nonprofit</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ISOC_Region__c</picklist>
+        <values>
+            <fullName>APAC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Africa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Europe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Global</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LATAM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ME</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ISOC_Transaction_Type__c</picklist>
+        <values>
+            <fullName>Donation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Agreement</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ISOC_Tribute_Type__c</picklist>
+        <values>
+            <fullName>Honor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Memorial</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>By Invitation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>External Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Facebook Lead Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fundraising</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Google Ad Words</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ISOC Board Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ISOC Employee Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ISOC Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ISOC Partner Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ISOC Prospect Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ISOC Supporter Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Purchased List</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Request for Proposal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Research%2FMarket Knowledge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Website</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Existing Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Business</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

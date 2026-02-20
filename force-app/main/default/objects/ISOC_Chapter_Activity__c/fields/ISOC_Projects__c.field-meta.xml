@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Projects__c</fullName>
+    <description>Projects that can be selected for the Chapter Activity</description>
+    <inlineHelpText>Projects that can be selected for the Chapter Activity [Editable by any Chapter Officer]</inlineHelpText>
+    <label>Focus Area</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Affordable and Reliable Access</fullName>
+                <default>false</default>
+                <label>Affordable and Reliable Access</label>
+            </value>
+            <value>
+                <fullName>Community and Partners Mobilization</fullName>
+                <default>false</default>
+                <label>Community and Partners Mobilization</label>
+            </value>
+            <value>
+                <fullName>Community-Centered Connectivity</fullName>
+                <default>false</default>
+                <label>Community-Centered Connectivity</label>
+            </value>
+            <value>
+                <fullName>Internet Insights and Innovation</fullName>
+                <default>false</default>
+                <label>Internet Insights and Innovation</label>
+            </value>
+            <value>
+                <fullName>Online Trust and Safety</fullName>
+                <default>false</default>
+                <label>Online Trust and Safety</label>
+            </value>
+            <value>
+                <fullName>Open and Trustworthy Internet</fullName>
+                <default>false</default>
+                <label>Open and Trustworthy Internet</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Connecting the Unconnected</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Connecting the Unconnected</label>
+            </value>
+            <value>
+                <fullName>Countering Internet Threats</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Countering Internet Threats</label>
+            </value>
+            <value>
+                <fullName>Defending the Internet in the United Nations</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Defending the Internet in the United Nations</label>
+            </value>
+            <value>
+                <fullName>Developing Internet Leaders to Protect the Internet</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Developing Internet Leaders to Protect the Internet</label>
+            </value>
+            <value>
+                <fullName>Enabling Sustainable Technical Communities</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Enabling Sustainable Technical Communities</label>
+            </value>
+            <value>
+                <fullName>Equipping Policymakers with Internet Technology Insight</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Equipping Policymakers with Internet Technology Insight</label>
+            </value>
+            <value>
+                <fullName>Extending Encryption</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Extending Encryption</label>
+            </value>
+            <value>
+                <fullName>Fostering Sustainable Peering Infrastructure</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Fostering Sustainable Peering Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Guiding Constructive Internet Policy</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Guiding Constructive Internet Policy</label>
+            </value>
+            <value>
+                <fullName>Helping Shape Internet Legal Precedent</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Helping Shape Internet Legal Precedent</label>
+            </value>
+            <value>
+                <fullName>Internet Governance</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Internet Governance</label>
+            </value>
+            <value>
+                <fullName>Internet Society Community Week</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Internet Society Community Week</label>
+            </value>
+            <value>
+                <fullName>Internet Way of Networking</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Internet Way of Networking</label>
+            </value>
+            <value>
+                <fullName>Internet of Things</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Internet of Things</label>
+            </value>
+            <value>
+                <fullName>Low Earth Orbit</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Low Earth Orbit</label>
+            </value>
+            <value>
+                <fullName>Measuring the Internet</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Measuring the Internet</label>
+            </value>
+            <value>
+                <fullName>Mobilizing a Strong Community to Protect the Internet</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Mobilizing a Strong Community to Protect the Internet</label>
+            </value>
+            <value>
+                <fullName>Open Standard Everywhere</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Open Standard Everywhere</label>
+            </value>
+            <value>
+                <fullName>Protecting the Internet from Fragmentation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Protecting the Internet from Fragmentation</label>
+            </value>
+            <value>
+                <fullName>Recognizing Internet Champions</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Recognizing Internet Champions</label>
+            </value>
+            <value>
+                <fullName>Recognizing Internet Pioneers</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Recognizing Internet Pioneers</label>
+            </value>
+            <value>
+                <fullName>Securing Global Routing</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Securing Global Routing</label>
+            </value>
+            <value>
+                <fullName>Securing Resources for Growth and Greater Impact</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Securing Resources for Growth and Greater Impact</label>
+            </value>
+            <value>
+                <fullName>Sharing Cutting Edge Knowledge</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sharing Cutting Edge Knowledge</label>
+            </value>
+            <value>
+                <fullName>Sharing Cutting Edge Knowledge at the NDSS Symposium</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sharing Cutting Edge Knowledge at the NDSS Symposium</label>
+            </value>
+            <value>
+                <fullName>Time Security</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Time Security</label>
+            </value>
+            <value>
+                <fullName>Training and e-Learning</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Training and e-Learning</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

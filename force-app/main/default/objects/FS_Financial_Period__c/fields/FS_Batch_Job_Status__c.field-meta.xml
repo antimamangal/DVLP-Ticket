@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Batch_Job_Status__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>This is an internal field for keeping track of processing state on the record.</inlineHelpText>
+    <label>Batch Job Status</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Processing Assign</fullName>
+                <default>false</default>
+                <label>Processing Assign</label>
+            </value>
+            <value>
+                <fullName>Completed Assign</fullName>
+                <default>false</default>
+                <label>Completed Assign</label>
+            </value>
+            <value>
+                <fullName>Processing Lock</fullName>
+                <default>false</default>
+                <label>Processing Lock</label>
+            </value>
+            <value>
+                <fullName>Completed Lock</fullName>
+                <default>false</default>
+                <label>Completed Lock</label>
+            </value>
+            <value>
+                <fullName>Assign Error</fullName>
+                <default>false</default>
+                <label>Assign Error</label>
+            </value>
+            <value>
+                <fullName>Lock Error</fullName>
+                <default>false</default>
+                <label>Lock Error</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

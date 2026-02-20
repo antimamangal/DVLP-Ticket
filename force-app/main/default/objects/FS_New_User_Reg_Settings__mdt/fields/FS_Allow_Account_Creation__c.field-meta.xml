@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Allow_Account_Creation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>The user will be allowed to create an account if this is checked</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>The user will be allowed to create an account if this is checked</inlineHelpText>
+    <label>Allow Account Creation</label>
+    <type>Checkbox</type>
+</CustomField>

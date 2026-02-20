@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Other_Profile_URL__c</fullName>
+    <description>URL where the user should be redirected when they click the Other icon in the group dashboard.</description>
+    <inlineHelpText>Enter any additional social media URL</inlineHelpText>
+    <label>Other Profile URL</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Url</type>
+</CustomField>

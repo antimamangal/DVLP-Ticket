@@ -1,0 +1,20 @@
+:host {
+    display: block;
+}
+
+/* Make the entire tile clickable */
+.slds-tile {
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: .25rem;
+}
+
+.slds-tile:hover {
+    background-color: var(--slds-g-color-neutral-base-95);
+    border-color: var(--slds-g-color-border-base-4);
+}
+
+/* Ensure the footer link is centered */
+.slds-card__footer {
+    text-align: center;
+}

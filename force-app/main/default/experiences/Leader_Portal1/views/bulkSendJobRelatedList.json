@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "5c5573eb-4486-4a4e-87f3-d8eff2d1fcf5",
+  "label" : "Bulk Send Job Related List",
+  "regions" : [ {
+    "id" : "d87cbdc1-1c5a-4c1c-a761-db415003f2ea",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "0517b64b-2fac-4cad-9160-c52f3d757214",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0e830687-a463-4561-8adc-559dd09233e4",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "6b7124a0-4f94-43b4-a3b9-3b948fa87ee6",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a3G"
+}

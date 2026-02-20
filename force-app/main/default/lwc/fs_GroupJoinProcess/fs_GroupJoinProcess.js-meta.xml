@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <description>FS Group Join Process</description>
+    <isExposed>true</isExposed>
+    <masterLabel>FS Group Join Process</masterLabel>
+    <targets>
+        <target>lightningCommunity__Page</target>
+        <target>lightningCommunity__Default</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="fieldsMode" type="String" description="Should Field Set be displayed or one Rich text field?"
+                      default="Rich Text Field" label="Fields Mode" datasource="Field Set,Rich Text Field"/>
+            <property name="fieldSetOrRichTextField" type="String" description="Enter the Field Set or Rich Text name depending on the selection above"
+                      label="Field Set API Name or Rich Text Field API Name"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

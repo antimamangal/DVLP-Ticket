@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Internal_Point_of_Contact__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This is the ISOC internal point of contact who is most familiar with this account.</description>
+    <inlineHelpText>This is the ISOC internal point of contact who is most familiar with this account.</inlineHelpText>
+    <label>Internal Point of Contact</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Accounts2</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

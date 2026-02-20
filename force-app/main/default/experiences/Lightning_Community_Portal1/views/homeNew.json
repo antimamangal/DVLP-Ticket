@@ -1,0 +1,410 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "0d657f04-97d7-48a6-964d-cbcfb4dd47f7",
+  "label" : "Home-New",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "dfb9f2c2-5a6e-4e1c-886d-a463943486db",
+          "columns" : [ {
+            "UUID" : "fb38f446-d3e0-4063-8c91-7537f9a91fbf",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "dfb9f2c2-5a6e-4e1c-886d-a463943486db",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:FS_Header",
+          "id" : "e51a30cc-5e2f-4eac-a5aa-e3ec3ebf8616",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : { },
+          "componentName" : "LTE:Navbar",
+          "id" : "94d510c0-0e9a-4eb9-96d0-6660533ba141",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "richTextValue" : "<p style=\"background-color:#24366e;padding: 30px 0px 20px 0px; color: white; font-size: 30px\" align=\"center\" >Welcome to the Internet Society.</p>\n<p style=\"background-color:#24366e;padding: 5px 0px 40px 0px; color: white; font-size: 15px\" align=\"center\">You can help preserve the foundations on which the Internet was built and join us in keeping it open, global and available to all.</p>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "f6ae42f2-4b6e-4aaa-8c2d-2037de1b6e12",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "fb38f446-d3e0-4063-8c91-7537f9a91fbf",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "8bd8d591-1c65-47ac-871c-e2346e69a1f9",
+          "columns" : [ {
+            "UUID" : "6f736e41-34de-499a-8793-e4697f044f8b",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "2",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "e108e066-2790-4f0b-91aa-b02900c32dfa",
+            "columnKey" : "d546f",
+            "columnName" : "Column 2",
+            "columnWidth" : "1",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "c3c0e577-d6f8-40a3-b123-21d4a683f191",
+            "columnKey" : "25d24",
+            "columnName" : "Column 3",
+            "columnWidth" : "4",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "0e68782c-b79d-496d-a1f9-e1c52b570044",
+            "columnKey" : "cad88",
+            "columnName" : "Column 4",
+            "columnWidth" : "4",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "6f99caff-1d97-44a2-8980-7f3e269807ff",
+            "columnKey" : "01131",
+            "columnName" : "Column 5",
+            "columnWidth" : "1",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 149
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "8bd8d591-1c65-47ac-871c-e2346e69a1f9",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "backgroundColor" : "rgb(255, 255, 255)",
+            "width" : "auto"
+          },
+          "componentName" : "c:fs_homepage",
+          "id" : "e0dd884c-7b53-4313-ac27-caaab672710b",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "richTextValue" : "<table width=\"25%\" border=\"0\" cellpadding=\"5\" cellspacing=\"5\">\n  <tbody>\n    <tr>\n        <td style=\"text-align: center;\"><h3>Quick Links:</h3>\n            <!--&nbsp;&nbsp;&nbsp;<a href=\"/s/#/profile/roster/a3XDn000000RJwAMAW\" target=\"_self\">My Groups</a>&nbsp;&nbsp;&nbsp;<a href=\"/s/#/profile/my_info\" target=\"_self\">My Profile</a>--></td>\n    </tr>\n\t<tr>\n      <td style=\"padding-top: 10px; text-align: center;\"><a href=\"/s/#/profile/roster/a3XDn000000RJwAMAW\" target=\"_self\"><p style=\"color:rgb(126,36,92);\">My Groups</p></a></td>\n    </tr>\n    <tr>\n      <td style=\"padding-top: 10px; text-align: center;\"><a href=\"/s/#/profile/my_info\" target=\"_self\"><p  style=\"color:rgb(126,36,92);\">My Profile</p></a></td>\n      </tr>\n  </tbody>\n</table>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "283ebd38-7132-4aa6-906b-2c4b5198b709",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "6f736e41-34de-499a-8793-e4697f044f8b",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "id" : "e108e066-2790-4f0b-91aa-b02900c32dfa",
+        "regionLabel" : "Column 2",
+        "regionName" : "d546f",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div class=\"one\" style=\"border: 1px solid #cccccc; border-radius: 5px; padding: 10px 20px; margin: 5px;\">\n        <h3 style=\"background-color:white;\" align=\"center\">Get Involved</h3>\n\t\t<p style=\"background-color:white;\" align=\"center\"><img src=\"https://s3.us-east-1.amazonaws.com/fonteva-customer-media/00DU8000008Cj9eMAC/nWskecml_Iconography_Leadership_Dark_RGB_150x150_jpg\" width=\"100\" height=\"100\" alt=\"This is a logo image for getting involved at internet society.\"/></p>\n    <p style=\"background-color:white;\"></br></p>\t\n    \t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\">Take a look at our opportunities dashboard to see how you can help further the Internet Society’s mission.</p></br>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\">You can join working groups, sign open letters, contribute to policy briefs, attend briefing sessions and events, and more.</p>\t\t\n\t\t<p style=\"background-color:white;\"></br></br></p>\n\t\t<p style=\"background-color:white;\" align=\"center\"><a href=\"https://opportunities.internetsociety.org/\" target=\"new\"><button type=\"button\" class=\"button button1\">Find Opportunities</button></a></p>\n\t</div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "e4438871-e798-4eaa-8d0b-5a2934f36e5e",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "c3c0e577-d6f8-40a3-b123-21d4a683f191",
+        "regionLabel" : "Column 3",
+        "regionName" : "25d24",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div class=\"two\" style=\"border: 1px solid #cccccc; border-radius: 5px; padding: 10px 20px; margin: 5px;\">\n\t\t<h3 style=\"background-color:white;\" align=\"center\">Join your local Chapter</h3>\n  \t\t<p style=\"background-color:white;\" align=\"center\"><img src=\"https://s3.us-east-1.amazonaws.com/fonteva-customer-media/00DDn0000071ceiMAA/xupXOeuG_Open_internet_Blue_Yellow_200px_png\" width=\"100\" height=\"100\" alt=\"This is a logo to join a local chapter.\"/></p>\n    \t<p style=\"background-color:white;\"></br></p>\n  \t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\">Chapters and Special Interest Groups (SIGs) are central to our work.</p></br>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\">They bring together our members in local and regional groups that run programmes and activities dedicated to achieving Internet Society’s mission.</p>\n\t\t<p style=\"background-color:white;\"></br></br></p>\n\t\t<p style=\"background-color:white;\" align=\"center\"><a href=\"https://community.internetsociety.org/s/searchdirectory?id=a2FDn000000u5FY\"><button type=\"button\" class=\"button button1\">Join a Chapter</button></a></p>\n\t</div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "cde26f1f-4cd7-465e-abf3-3a6369bf5623",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "0e68782c-b79d-496d-a1f9-e1c52b570044",
+        "regionLabel" : "Column 4",
+        "regionName" : "cad88",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "id" : "6f99caff-1d97-44a2-8980-7f3e269807ff",
+        "regionLabel" : "Column 5",
+        "regionName" : "01131",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "ed8d028c-c3de-4b2b-8843-2ca837d3b000",
+          "columns" : [ {
+            "UUID" : "777b2018-f289-401d-b79c-d5ab32d9fe89",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "2",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "8cb77c14-7c52-4bcf-9deb-04b0db033a04",
+            "columnKey" : "5a9eb",
+            "columnName" : "Column 2",
+            "columnWidth" : "1",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "592fb922-3091-4aa8-845b-3755464cf898",
+            "columnKey" : "9a90e",
+            "columnName" : "Column 3",
+            "columnWidth" : "4",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "db99b172-c857-46d5-b18b-7a8f24b3ab12",
+            "columnKey" : "ace8f",
+            "columnName" : "Column 4",
+            "columnWidth" : "4",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "c7bada0a-0569-489f-8e83-93b06dbbc502",
+            "columnKey" : "4b92c",
+            "columnName" : "Column 5",
+            "columnWidth" : "1",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "ed8d028c-c3de-4b2b-8843-2ca837d3b000",
+      "regions" : [ {
+        "id" : "777b2018-f289-401d-b79c-d5ab32d9fe89",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "id" : "8cb77c14-7c52-4bcf-9deb-04b0db033a04",
+        "regionLabel" : "Column 2",
+        "regionName" : "5a9eb",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div class=\"three\" style=\"border: 1px solid #cccccc; border-radius: 5px; padding: 10px 20px; margin: 5px;\">\n        <h3 style=\"background-color:white;\" align=\"center\">Learning @ Internet Society</h3>\n\t\t<p style=\"background-color:white;\" align=\"center\"><img src=\"https://s3.us-east-1.amazonaws.com/fonteva-customer-media/00DDn0000071ceiMAA/xfSKEeeT_Education_Blue_Yellow_200px_png\" width=\"100\" height=\"100\" alt=\"This is a logo image for learning at internet society.\"/></p>\n    \t<p style=\"background-color:white;\"></br></p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\">We offer moderated online courses, face-to-face courses, and self-paced tutorials for the Internet Society community.</p>\n\t\t<p style=\"background-color:white;\"></br></p>\n\t\t<p style=\"background-color:white;\" align=\"center\"><a href=\"https://learning.internetsociety.org\" target=\"new\"><button type=\"button\" class=\"button button1\">Start Learning</button></a></p>\n\t</div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "63ce3af0-56ac-4643-97d6-212d001d4b53",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "592fb922-3091-4aa8-845b-3755464cf898",
+        "regionLabel" : "Column 3",
+        "regionName" : "9a90e",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div class=\"four\" style=\"border: 1px solid #cccccc; border-radius: 5px; padding: 10px 20px; margin: 5px;\">\n\t\t<h3 style=\"background-color:white;\" align=\"center\">Make a donation today</h3>\n      \t<p style=\"background-color:white;\" align=\"center\"><img src=\"https://s3.us-east-1.amazonaws.com/fonteva-customer-media/00DDn0000071ceiMAA/FYFYThTm_Standard_JPG_Icon_Gift_Dark_RGB_jpg\" width=\"100\" height=\"97\" alt=\"This is a heart image.\"/></p>\n\t\t<p style=\"background-color:white;\"></br></p>\n    \t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\">Let's work together to build the Internet we want!</p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\"></br></p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\">The Internet is no longer optional. It is vital to lives and livelihoods. However, 2.6 billion remain unconnected, and it's being fragmented along national borders, threatening innovation and global progress. Online security fears are rising fast. </p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\"></br></p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\"><b>The stakes are high. Help bridge the digital divide and defend a global, open Internet for everyone by giving a donation today!</b></p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\"></br></p>\n\t\t<p style=\"background-color:white;\" align=\"center\"><a href=\"https://donorportal.internetsociety.org/-/XAFJRUSX\" target=\"new\"><button type=\"button\" class=\"button button1\">♥ Donate Now</button></a></p>\n\t</div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "15a0361b-71e4-4fd6-94fd-e0f89e945594",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "db99b172-c857-46d5-b18b-7a8f24b3ab12",
+        "regionLabel" : "Column 4",
+        "regionName" : "ace8f",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "id" : "c7bada0a-0569-489f-8e83-93b06dbbc502",
+        "regionLabel" : "Column 5",
+        "regionName" : "4b92c",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "39c7b7c7-815d-4f27-898a-106392ed4cf5",
+          "columns" : [ {
+            "UUID" : "0d694ba0-5b45-47e7-9241-ee14451a267f",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "1",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "b0e3bf7c-c6a6-4338-b321-9e007d726e1a",
+            "columnKey" : "9f7fc",
+            "columnName" : "Column 2",
+            "columnWidth" : "2",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "cfb5dc80-afde-46d5-bfd6-260a346644ea",
+            "columnKey" : "eaad3",
+            "columnName" : "Column 3",
+            "columnWidth" : "8",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "95ee3fc3-fa67-4d32-a18f-48829e695974",
+            "columnKey" : "d3285",
+            "columnName" : "Column 4",
+            "columnWidth" : "1",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 172
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "39c7b7c7-815d-4f27-898a-106392ed4cf5",
+      "regions" : [ {
+        "id" : "0d694ba0-5b45-47e7-9241-ee14451a267f",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "id" : "b0e3bf7c-c6a6-4338-b321-9e007d726e1a",
+        "regionLabel" : "Column 2",
+        "regionName" : "9f7fc",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div style=\"\n  margin-left: 0px;\n  background-color: #FAF3D1;\n  color: #676767;\n  border-top: 2px solid #E5A000;\n  padding: 12px 20px;\n  font-size: 14px;\n  box-shadow: 0 -2px 4px rgba(0,0,0,0.1);\n\">\n<p>Notice: Our translation feature is currently unavailable due to technical issues. We are working to restore the service as soon as possible.</p></br>\n<p>Avis : Notre service de traduction est actuellement indisponible en raison de problèmes techniques. Nous mettons tout en œuvre pour le rétablir au plus vite.</p></br>\n<p>Aviso: Nuestra función de traducción no está disponible actualmente debido a problemas técnicos. Estamos trabajando para restablecer el servicio lo antes posible.</p>\n</div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "567f3213-94f5-459e-a542-1534f2aa7630",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "cfb5dc80-afde-46d5-bfd6-260a346644ea",
+        "regionLabel" : "Column 3",
+        "regionName" : "eaad3",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "id" : "95ee3fc3-fa67-4d32-a18f-48829e695974",
+        "regionLabel" : "Column 4",
+        "regionName" : "d3285",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "a27f1351-0cda-4a77-a350-3c1fb9911ae3",
+          "columns" : [ {
+            "UUID" : "2dee11d1-78c8-4c16-b511-71003543415f",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "a27f1351-0cda-4a77-a350-3c1fb9911ae3",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:FS_Footer",
+          "id" : "44fd9a37-c18d-49e4-bb4d-7d4196b892e8",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "2dee11d1-78c8-4c16-b511-71003543415f",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ba21c6e5-2843-4e52-af5a-4bf2432725d8",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Home-Community"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "3dba774d-9034-4d22-bf2b-c94b49d93e58",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3c8c19bf-d31f-42b5-8dba-c8f738162123",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-home-community"
+}

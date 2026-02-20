@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Community_Group_Member__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>The Community Group Member is linked to this Position. Is automatically filled in when using the Add Position Button on  Community Group Member Object.his field will auto populate when Add Position button is clicked on Community Group or Community Group Member object.upon creation. It is kept as a read only field on the page layout when editing a position.</description>
+    <inlineHelpText>The Community Group Member is linked to this Position. Is automatically filled in when using the Add Position Button on  Community Group Member Object.his field will auto populate when Add Position button is clicked on Community Group or Community Group Member object.upon creation. It is kept as a read only field on the page layout when editing a position.</inlineHelpText>
+    <label>Community Group Member</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>PagesApi__Community_Group_Member__c.PagesApi__Community_Group__c</field>
+            <operation>equals</operation>
+            <valueField>$Source.FS_Community_Group__c</valueField>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>PagesApi__Community_Group_Member__c</referenceTo>
+    <relationshipLabel>Positions</relationshipLabel>
+    <relationshipName>Positions</relationshipName>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

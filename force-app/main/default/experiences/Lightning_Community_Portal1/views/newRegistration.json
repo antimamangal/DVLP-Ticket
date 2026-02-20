@@ -1,0 +1,129 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "99c1268b-2728-489c-9af1-5063e994afc2",
+  "label" : "New Registration",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "517c5588-dd89-465b-b246-3edd3541acb0",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c06a49a1-f0b9-4713-bf3a-e2f03621eda1",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "c20a404d-a42d-4114-b17a-98c9159e03c2",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "accountSearchNoAccountSelected" : "No Account Specified",
+        "bannedEmailErrorMessage" : "Please contact staff to register.",
+        "bucketAccountButtonLabel" : "I don't have a company",
+        "captchaErrorMessage" : "Captcha failed. Please reload the page and try again.",
+        "companySearch" : false,
+        "companySearchHeader" : "Find Your Company",
+        "companySearchInstructions" : "Find your company, work site, institution, or organization in our database using the fields below. Don’t see yours? Click on Create New Organization",
+        "companySearchTableDisplay" : false,
+        "companySearchTypeAhead" : false,
+        "contactExistsMessage" : "<p>&nbsp;</p>Redirecting you to set up your password. <p>&nbsp;</p>",
+        "createIndAdditionalQuestionFSetHeadong" : "",
+        "createIndAdditionalQuestionFSetInstructions" : "<p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\">Thank you for creating an account with the Internet Society, you are taking the first step to protect the Internet!</span></p><p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\"><strong>&nbsp;</strong></span></p><p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\">With an account, you’ll be able to take a course, attend an event and become a member.</span></p>",
+        "createNewContactHeading" : "",
+        "createNewContactInstructions" : "<p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\"><strong>&nbsp;</strong></span></p><p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\"><strong>Want to become a member right away?</strong> </span></p><p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\"><strong>&nbsp;</strong></span></p><p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\">Check the box below. As a member you will be able to:</span></p><p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\"><strong>&nbsp;</strong></span></p><p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\">&nbsp;&nbsp;&nbsp;&ndash;&nbsp;&nbsp;Meet members around the world<br />&nbsp;&nbsp;&nbsp;&ndash;&nbsp;&nbsp;Implement projects locally with a chapter<br />&nbsp;&nbsp;&nbsp;&ndash;&nbsp;&nbsp;Tackle issues globally via a special interest group<br />&nbsp;&nbsp;&nbsp;&ndash;&nbsp;&nbsp;Access our exclusive Action Network where you can plan, organise, and advocate for an Internet for everyone</span></p>",
+        "createNewOrgHeading" : "Create New Organization",
+        "createNewOrgSearchInstructions" : "",
+        "customMetadataSettingName" : "DEFAULT",
+        "domainMatching" : true,
+        "emailAlreadyExistsMessage" : "The email you entered already exists in the system. Please login or click Forget Password to reset your password.",
+        "emailAvailableMessage" : "This email is available to use. Please register.",
+        "emailSentMessage" : "Email is sent for password creation!",
+        "loggedInMessage" : "You are already logged in.",
+        "loginUrl" : "/s",
+        "newUserRegDetailsFooterHeading" : "",
+        "newUserRegDetailsFooterInstructions" : "<p data-aura-rendered-by=\"195:338;a\"><span style=\"font-size: small;\">&nbsp;</span></p> <p data-aura-rendered-by=\"195:338;a\"><span style=\"font-size: small;\">By submitting your information, you acknowledge that you have read and understand the Internet Society <a class=\"css-1rn59kg\" title=\"https://www.internetsociety.org/privacy-policy/\" href=\"https://www.internetsociety.org/privacy-policy/\" data-renderer-mark=\"true\" target=\"_blank\"><span style=\"color: #0000ff;text-decoration:underline;\">Privacy Statement</span></a></span>.</p><p data-aura-rendered-by=\"195:338;a\"><span style=\"font-size: small;\">&nbsp;</span></p> <p data-aura-rendered-by=\"195:338;a\"><span style=\"font-size: small;\">I acknowledge that as a member of the Internet Society community it is my responsibility to read and adhere to the principles outlined in the <a class=\"css-1rn59kg\" title=\"https://www.internetsociety.org/become-a-member/code-of-conduct/\" href=\"https://www.internetsociety.org/become-a-member/code-of-conduct/\" data-renderer-mark=\"true\" target=\"_blank\"><span style=\"color: #0000ff;text-decoration:underline;\">Code of Conduct for Individual Members of the Internet Society</span></a></span>.</p>",
+        "newUserRegDetailsHeading" : "Create an Account",
+        "newUserRegDetailsInstructions" : "<p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\"><strong>Hello! Welcome!</strong></span></p> <p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\"><strong>&nbsp;</strong></span></p> <p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\">The Internet Society is a Global non profit. When you create an account, you will join an incredible community of advocates and champions who are protecting the Internet as a force for good.</span></p> <p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\"><strong>&nbsp;</strong></span></p> <p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\">Let’s get started.</span></p><p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\"><strong>&nbsp;</strong></span></p><p data-aura-rendered-by=\"11:343;a\"><span style=\"font-size: small;\">Tell us what email you’d like to login with:</span></p>",
+        "noAccountSelectedMessage" : "Please select the value for Organization Name to proceed with the new user registration.",
+        "noAccountsFoundMessage" : "No Accounts Found",
+        "noValidDomainsMessage" : "No valid account found for your                                domain. Please contact staff.",
+        "organizationNameLabel" : "Organization Name",
+        "selfRegConFSetHeading" : "",
+        "selfRegConFSetInstructions" : "",
+        "successMessage" : "Thank you for registering! Redirecting you to set up your password."
+      },
+      "componentName" : "c:FS_NewUserReg",
+      "id" : "20835768-6d3a-40ac-a370-54165be74e5b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9907be11-9449-4b88-96f9-23da5b29b16f",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "d0c28987-56bf-45a4-b9dc-56864f9f419f",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "2d8bf97b-6fea-4e3f-85bd-6b1df56fb521",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3e2c14ea-da57-495c-add1-8c95a4789fad",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "New Registration"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "b59eb5e3-dfb8-464d-9ae7-1094636156e9",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "727d6762-cf18-4d6c-a2bf-bef33876dc94",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "13e6d90d-9cb9-41e9-af72-8b17529350bc",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "2b2983c5-7349-4e3d-bfc1-db11c1443e5b",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "8c57b58e-394c-4c8d-af1d-6db410ff14ff",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "38b1e616-8f74-496e-bbe8-ab71c928566e",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-new-registration"
+}

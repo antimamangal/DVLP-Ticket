@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "21e0c603-9448-4389-a9cb-8d66a1c3b1d6",
+  "label" : "MCDM Scheduled Send Related List",
+  "regions" : [ {
+    "id" : "35f6f050-2827-48d3-b5e7-0184d33aa3e5",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "1f71061f-92f9-4560-9d48-a9d5d4c8f1fe",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8185eae6-a542-4c85-a45f-bb66a0f2f2ce",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "c8df74da-2a22-4509-8160-1d445fcf7718",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a3o"
+}

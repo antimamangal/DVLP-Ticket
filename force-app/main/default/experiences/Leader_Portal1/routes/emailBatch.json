@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "291ee622-5e9b-4557-b93e-d06f2e1b77f1",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "outreachEmailBatch__c",
+  "id" : "aaf62a51-7448-4da9-90b0-fe705333b44f",
+  "label" : "EmailBatch",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-outreachemailbatch",
+  "type" : "route",
+  "urlPrefix" : "emailbatch"
+}

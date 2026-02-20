@@ -1,0 +1,102 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:InvoiceLayout1",
+  "dataProviders" : [ ],
+  "id" : "678fcbc9-958e-48db-a3fe-d4ac1da1ed80",
+  "label" : "Order Summary",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementHeader",
+      "id" : "031d673d-d882-40c7-8e7e-d087a2e32ac8",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "57edddfe-4538-4fd4-93e8-d1d7efea1dc1",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCompanyInfo",
+      "id" : "663099b4-42d1-4b7c-8014-05b7f0d2de0e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0afb5e1e-24a2-4961-af02-0492d2a9cf01",
+    "regionName" : "companyInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCustomerInfo",
+      "id" : "67fca5b8-2cdb-42dd-8744-97e67352b939",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "926f781c-a102-40a1-8feb-e5c6f3973e17",
+    "regionName" : "customerInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementDataTable",
+      "id" : "cd4c60e8-3a0a-42fc-9611-8b220f688f04",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "67c331ae-7a0f-44c7-ad05-87886ccffe28",
+    "regionName" : "detail",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementMemo",
+      "id" : "58d62624-052a-4cad-baa0-9b5453e6ec37",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5dd0ccc1-330a-4eb9-832e-cbf27af8711a",
+    "regionName" : "additionalInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementSummary",
+      "id" : "ab605f60-8429-4499-b428-335ca14d864d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "e468b430-247d-43d1-9b92-727351739d1f",
+    "regionName" : "summaryInfo",
+    "type" : "region"
+  }, {
+    "id" : "3ca0324b-c441-41c7-b56a-41318cffc7dc",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Order Summary"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "5f9f3d23-b070-4a35-b046-4ae0828ceb7e",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "45e25ea4-bf7c-421f-9dc4-a1000e76ed40",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Order Summary"
+}

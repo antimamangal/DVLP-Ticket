@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "3e505321-5464-4f84-b2c6-3a484648a974",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Proforma",
+  "id" : "62e4f453-b806-4f58-b0cd-2f0d21f5c2e8",
+  "label" : "Proforma",
+  "pageAccess" : "Public",
+  "routeType" : "custom-Proforma",
+  "type" : "route",
+  "urlPrefix" : "proforma"
+}

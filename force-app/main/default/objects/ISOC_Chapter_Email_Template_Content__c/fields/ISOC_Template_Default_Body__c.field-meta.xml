@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Template_Default_Body__c</fullName>
+    <description>Placeholder text for the body of the email. This is editable in the Leader Portal by the Chapter&apos;s leaders.</description>
+    <inlineHelpText>Placeholder text for the body of the email. This is editable in the Leader Portal by the Chapter&apos;s leaders.</inlineHelpText>
+    <label>Template Default Body</label>
+    <length>32768</length>
+    <trackTrending>false</trackTrending>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

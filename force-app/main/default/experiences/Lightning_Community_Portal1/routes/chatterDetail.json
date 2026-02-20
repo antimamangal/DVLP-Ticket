@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "901f50d5-6bd0-452f-94d9-2a34e528bd77",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Chatter_Detail__c",
+  "id" : "aef7059e-f6f1-4c52-a110-4f899fb8211c",
+  "label" : "Chatter Detail",
+  "routeType" : "feeditem-generic",
+  "type" : "route",
+  "urlPrefix" : "feed"
+}

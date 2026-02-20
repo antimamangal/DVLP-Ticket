@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>currency__c</fullName>
+    <description>Three-letter ISO currency code, lowercase</description>
+    <inlineHelpText>Three-letter ISO currency code, lowercase</inlineHelpText>
+    <label>Currency</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>ISOC_FundraiseUp_Currency</valueSetName>
+    </valueSet>
+</CustomField>

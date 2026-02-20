@@ -1,0 +1,370 @@
+:host {
+    --lwc-tableColorBackgroundHeader: #f3f2f2 !important;
+    --lwc-heightInput: 30px;
+}
+
+.LTEPortalAssets .slds-input {
+    height: 0px !important;
+}
+
+
+
+.my-custom-datatable thead th {
+    background-color: #f3f2f2 !important;
+    /* Set to default gray */
+    color: #181818 !important;
+    /* Ensure text color is visible */
+}
+
+
+.custom-container {
+    color: black;
+}
+
+/* CSS */
+.disabled-row {
+    opacity: 0.5;
+    background-color: #f3f3f3;
+    pointer-events: none;
+    /* Disable clicks */
+}
+
+.custom-card {
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    border-bottom: 1px solid #dcdcdc;
+    padding-bottom: 2px;
+    margin-bottom: 4px;
+}
+
+.icon {
+    margin-right: 8px;
+}
+
+.c-container {
+    padding: 0px;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    /* Adjust spacing as needed */
+}
+
+.field-group {
+    display: flex;
+    align-items: center;
+}
+
+.field-label {
+    margin-right: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+.email-merge-container {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-family: Arial, sans-serif;
+    flex: 1 50%;
+    /* added by tm 10.10.20 */
+    /* tm commented out 10.10.25 
+    max-width: 500px; */
+}
+
+/* added by tm 10.10.25 */
+.instuctions-container {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    gap: 20px;
+    /* flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px; */
+}
+
+/* added by tm 10.10.25 */
+.instuctions-container>* {
+    flex: 1 auto;
+}
+
+/* added by tm 10.10.25 */
+.attachment-instructions {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-family: Arial, sans-serif;
+    flex: 1 50%;
+}
+
+/* added by tm 10.10.25 */
+.attachment-instructions ul {
+    list-style-type: disc;
+}
+
+.title {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+code {
+    background: #e9ecef;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+.example {
+    color: #070707;
+    font-weight: bold;
+}
+
+/* Email Size Warning Styles */
+.size-warning {
+    display: flex;
+    align-items: flex-start;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid;
+    margin-bottom: 16px;
+    gap: 12px;
+}
+
+.size-warning.info {
+    background-color: #e8f4f8;
+    border-color: #0176d3;
+    color: #014486;
+}
+
+.size-warning.warning {
+    background-color: #fef7e5;
+    border-color: #fe9339;
+    color: #6b4400;
+}
+
+.size-warning.error {
+    background-color: #feded8;
+    border-color: #ea001e;
+    color: #8a0000;
+}
+
+.size-icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.size-content {
+    flex: 1;
+}
+
+.size-content p {
+    margin: 4px 0 0 0;
+    font-size: 14px;
+}
+
+.size-content strong {
+    font-weight: 600;
+}
+
+/* Spinner Overlay Styles */
+.spinner-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.spinner-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* UAT: Mobile responsiveness - one field per line */
+@media screen and (max-width: 768px) {
+    .my-custom-datatable {
+        display: block;
+        overflow-x: auto;
+        /* Enables scrolling */
+        min-width: 100%;
+        /* Ensures container fills width */
+    }
+
+    .slds-grid.slds-gutters {
+        flex-direction: column;
+    }
+
+    .slds-col.slds-size_1-of-2 {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex-basis: 100% !important;
+    }
+
+    .instuctions-container {
+        flex-direction: column;
+    }
+
+    /* UAT: Horizontal scroll for datatable on Screen 2 */
+    .my-custom-datatable {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* UAT: Full-width buttons stacked vertically on mobile */
+    .mobile-buttons {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 12px;
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+    /* 2. Base Button Styles */
+    .mobile-buttons .mobile-btn {
+        width: 100% !important;
+        margin-right: 0 !important;
+        margin-left: 0 !important;
+        display: block;
+    }
+
+    /* Top Priority (Next, Send) - Order 1 */
+    .mobile-buttons .btn-next,
+    .mobile-buttons .btn-send {
+        order: 1;
+        margin-bottom: 4px !important;
+    }
+
+    /* Secondary Priority (Test, Preview) - Order 2 */
+    .mobile-buttons .btn-test,
+    .mobile-buttons .btn-preview {
+        order: 2;
+    }
+
+    /* Bottom Priority (Back, Save) - Order 3 */
+    .mobile-buttons .btn-back,
+    .mobile-buttons .btn-save {
+        order: 3;
+        margin-top: 4px !important;
+        /* Removed custom colors/borders here so it uses standard SLDS Neutral style */
+    }
+
+    /* UAT: Email preview modal - full width on mobile */
+    .email-preview-container {
+        padding: 4px !important;
+    }
+
+    /* UAT: Preview modal full-width on mobile */
+    .preview-modal-container {
+        width: 100% !important;
+        max-width: 100vw !important;
+        height: 100% !important;
+        /* Fills the height of the parent section */
+        min-height: 100vh !important;
+        /* Ensures it covers the viewport */
+        margin: 0 !important;
+        /* Removes centering margins */
+        padding: 0 !important;
+        /* Removes padding around the modal */
+        border-radius: 0 !important;
+
+        /* Flex column ensures Header (top), Content (middle), Footer (bottom) */
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    /* 2. Force the Content Area to grow and override the inline limit */
+    .preview-modal-container .slds-modal__content {
+        max-height: none !important;
+        /* CRITICAL: Overrides the inline 'max-height: 80vh' */
+        height: auto !important;
+        flex: 1 1 auto !important;
+        /* Grow to fill all available space */
+        border-radius: 0 !important;
+        /* Removes rounded corners */
+        overflow-y: auto !important;
+        /* Enables internal scrolling */
+    }
+
+    /* 3. Remove rounded corners from Header and Footer for a clean mobile look */
+    .preview-modal-container .slds-modal__header,
+    .preview-modal-container .slds-modal__footer {
+        border-radius: 0 !important;
+        flex-shrink: 0 !important;
+        /* Prevents header/footer from shrinking */
+    }
+}
+
+/* UAT: Preview modal close button styling */
+.preview-close-btn {
+    background-color: #006d5b !important;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+.preview-close-btn:hover {
+    background-color: #005a4a !important;
+}
+
+/* UAT: Preview modal container - desktop styling */
+.preview-modal-container {
+    width: 98%;
+    max-width: 700px;
+    height: auto;
+    max-height: 85vh;
+    margin: auto;
+    position: relative;
+    top: 0;
+    transform: none;
+}
+
+.rtl-editor {
+    direction: rtl;
+}
+
+/* This targets the internal content area specifically */
+.rtl-editor :host .slds-rich-text-area__content {
+    text-align: right;
+    direction: rtl;
+}
+
+.ltr-editor {
+    direction: ltr;
+}
+
+.slds-input {
+    height: 30px !important;
+}

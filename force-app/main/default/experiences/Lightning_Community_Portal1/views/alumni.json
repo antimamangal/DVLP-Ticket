@@ -1,0 +1,60 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "8cf4259f-b47f-43ca-93b4-2d95994dcb90",
+  "label" : "Alumni",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "ff512766-5b9f-4e76-aa67-d56f9dd6d418",
+          "columns" : [ {
+            "UUID" : "3fbacf09-9c2e-407f-906a-462b7d838945",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "ff512766-5b9f-4e76-aa67-d56f9dd6d418",
+      "regions" : [ {
+        "id" : "3fbacf09-9c2e-407f-906a-462b7d838945",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6f09ea21-74ca-4a01-bbf2-ec1b8b3f3981",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Alumni"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "e79032c9-338c-44f2-b9f4-fa68d0d2ca82",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "930d7bfe-903e-437b-b675-bfbb33106044",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-alumni"
+}

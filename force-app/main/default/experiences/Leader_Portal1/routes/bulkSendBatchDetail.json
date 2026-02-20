@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "5603f0b4-0384-483a-a875-1d9dfa631798",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Bulk_Send_Batch_Detail__c",
+  "id" : "cb5dafb1-23ee-4e94-aaf3-6a281e1a5608",
+  "label" : "Bulk Send Batch Detail",
+  "objectApiName" : "mcdm_15__Bulk_Send_Batch__c",
+  "routeType" : "detail-a3F",
+  "type" : "route",
+  "urlPrefix" : "bulk-send-batch"
+}

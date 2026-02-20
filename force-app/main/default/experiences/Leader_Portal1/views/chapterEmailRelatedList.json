@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "7a8f693d-481e-4b85-85f2-db76bf43f4c3",
+  "label" : "Chapter Email Related List",
+  "regions" : [ {
+    "id" : "23a7a2b0-86d5-409d-934f-865b53d57b27",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "7d75588b-61c4-4bfd-bd89-32a625bf2dee",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "01998bb6-5647-4dc2-9abd-231c6f90a05e",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "eafae38f-942f-4104-addf-19d1fbffc984",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a4Y"
+}

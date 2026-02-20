@@ -1,0 +1,57 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "7eab08f8-a0a9-4b74-8b71-4af621339e49",
+  "label" : "Join Process",
+  "regions" : [ {
+    "id" : "6d2c5652-37c2-4081-ba00-6675b05d0e04",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "fieldSetOrRichTextField" : "ISOC_Chapter_Group_Join_Field_Set",
+        "fieldsMode" : "Field Set"
+      },
+      "componentName" : "c:fs_GroupJoinProcess",
+      "id" : "2d6f7a00-2c2c-4dc8-88f0-a983af7121ac",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "af1fb711-a253-4324-b1dd-c105952a0d89",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "68ddd677-374a-478f-a576-9bbfbbff6967",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Join Process"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "7ff7f619-d784-4361-aada-62ad47cd072a",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "dc5ee345-2f95-4347-867c-34c13443ad64",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "id" : "a8494810-e57e-421a-91dc-e64ba6d2f88c",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "d52fe7ea-442a-4593-b0ba-6a51dd2a9216",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-join-process"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Staff__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Selected if the Contact is a Staff Member</description>
+    <inlineHelpText>Selected if the Contact is a Staff Member</inlineHelpText>
+    <label>Staff</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Community_Group__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>The Community Group (Chapter) this list belongs to.</description>
+    <label>Community Group</label>
+    <referenceTo>PagesApi__Community_Group__c</referenceTo>
+    <relationshipLabel>Recipient Lists</relationshipLabel>
+    <relationshipName>Recipient_Lists</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

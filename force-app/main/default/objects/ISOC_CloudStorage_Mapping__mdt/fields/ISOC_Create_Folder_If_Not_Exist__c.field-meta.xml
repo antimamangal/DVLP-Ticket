@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Create_Folder_If_Not_Exist__c</fullName>
+    <defaultValue>true</defaultValue>
+    <description>Whether to automatically create the folder structure if it doesn&apos;t exist</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Check to automatically create folders when they don&apos;t exist</inlineHelpText>
+    <label>Create Folder If Not Exist</label>
+    <type>Checkbox</type>
+</CustomField>

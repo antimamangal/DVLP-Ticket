@@ -1,0 +1,54 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "291ee622-5e9b-4557-b93e-d06f2e1b77f1",
+  "label" : "outreachEmailBatch",
+  "regions" : [ {
+    "id" : "1fcc72fc-f24c-4af4-ae3e-b4bf926b0409",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:isocCEEmailBatch",
+      "id" : "2af92982-2aa6-43c6-9c03-fccf23b453db",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "47c5fe62-40df-4236-abf9-4dee08881554",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "bbe3a752-d210-4dcf-8a6f-09ec0593e338",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Chapter Email Batch"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "879fbe4f-adea-447e-a624-6c7e8127c7f0",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "19558548-5d46-45b5-a797-4b523e10d55a",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "id" : "f375ebcf-1533-43a6-b060-c1628c52dc80",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "id" : "cd6a64c4-5265-4d0e-a4c3-d81acc5fbe82",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-outreachemailbatch"
+}

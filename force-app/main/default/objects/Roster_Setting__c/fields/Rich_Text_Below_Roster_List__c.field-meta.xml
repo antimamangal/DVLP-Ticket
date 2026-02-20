@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rich_Text_Below_Roster_List__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The rich text that appears immediately below the roster list.</description>
+    <inlineHelpText>The rich text that appears immediately below the roster list.</inlineHelpText>
+    <label>Rich Text Below Roster List</label>
+    <length>10000</length>
+    <trackTrending>false</trackTrending>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

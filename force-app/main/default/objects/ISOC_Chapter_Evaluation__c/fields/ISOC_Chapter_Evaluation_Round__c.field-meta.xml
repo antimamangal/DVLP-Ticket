@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Chapter_Evaluation_Round__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>Identifies the Round a chapter evaluation record belongs to.</inlineHelpText>
+    <label>Evaluation Round</label>
+    <referenceTo>ISOC_Chapter_Evaluation_Round__c</referenceTo>
+    <relationshipLabel>Chapter Evaluations</relationshipLabel>
+    <relationshipName>Chapter_Evaluations</relationshipName>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

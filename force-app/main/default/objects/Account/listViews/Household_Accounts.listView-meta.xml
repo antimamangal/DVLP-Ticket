@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Household_Accounts</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ISOC_Is_Test_Data__c</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>012Dn000000diFw</value>
+    </filters>
+    <label>Household Accounts</label>
+</ListView>

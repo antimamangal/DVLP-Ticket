@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Use_Default_Account__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>If Checked to TRUE it determines if Bucket Account or Default account needs to be set on the Contact based on the default affiliation</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>If Checked to TRUE it determines if Bucket Account or Default account needs to be set on the Contact based on the default affiliation</inlineHelpText>
+    <label>Use Default Account</label>
+    <type>Checkbox</type>
+</CustomField>

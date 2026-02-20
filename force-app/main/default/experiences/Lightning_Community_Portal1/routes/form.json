@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "bf4ece29-e0cd-474a-9c6f-19ad8e4487dc",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Form",
+  "id" : "18811135-9255-4f83-80a5-dd2c53ae01c5",
+  "label" : "Form",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-Form",
+  "type" : "route",
+  "urlPrefix" : "form"
+}

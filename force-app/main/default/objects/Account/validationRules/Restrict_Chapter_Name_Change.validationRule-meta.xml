@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Chapter_Name_Change</fullName>
+    <active>true</active>
+    <description>Restricts chapter officers from changing the chapter name.</description>
+    <errorConditionFormula>AND(
+    $Profile.Name = &quot;Leader Community AMS Admin&quot;,
+    ISCHANGED(Name)
+)</errorConditionFormula>
+    <errorMessage>You do not have permission to change this information, please contact your Chapter Engagement Manager for assistance.</errorMessage>
+</ValidationRule>

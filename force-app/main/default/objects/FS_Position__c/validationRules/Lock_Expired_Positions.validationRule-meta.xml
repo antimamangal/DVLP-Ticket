@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lock_Expired_Positions</fullName>
+    <active>true</active>
+    <description>Lock record when inactive and position end date has expired.</description>
+    <errorConditionFormula>AND(PRIORVALUE(FS_Position_End_Date__c) &lt; TODAY(), PRIORVALUE(FS_Is_Active__c) = FALSE)</errorConditionFormula>
+    <errorMessage>You cannot create or edit an expired Position.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,331 @@
+/* OneDrive File List Component Styles */
+
+:host {
+    display: block;
+}
+
+/* Table styling */
+.slds-table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.slds-table thead th {
+    /* background-color: var(--slds-g-color-neutral-base-95); */
+    border-bottom: 2px solid var(--slds-g-color-border-base-1);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.slds-table tbody tr:hover {
+    /* background-color: var(--slds-g-color-neutral-base-95); */
+}
+
+/* File row styling */
+.file-row {
+    transition: background-color 0.15s ease-in-out;
+}
+
+.file-row:hover {
+    /* background-color: var(--slds-g-color-neutral-base-95); */
+}
+
+/* Sort button styling */
+.slds-th__action-button {
+    width: 100%;
+    text-align: left;
+    border: none;
+    background: transparent;
+    padding: 0.5rem;
+    font-weight: 700;
+    color: var(--slds-g-color-neutral-base-10);
+}
+
+.slds-th__action-button:hover {
+    /* background-color: var(--slds-g-color-neutral-base-90); */
+    /* color: var(--slds-g-color-brand-base-60); */
+}
+
+.slds-th__action-button:focus {
+    /* outline: 2px solid var(--slds-g-color-brand-base-60); */
+    /* outline-offset: -2px; */
+}
+
+/* File icon styling */
+.slds-icon_container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+}
+
+/* File metadata styling */
+.file-size {
+    font-weight: 500;
+    color: var(--slds-g-color-neutral-base-40);
+}
+
+.file-date {
+    color: var(--slds-g-color-neutral-base-50);
+}
+
+/* Action buttons styling */
+.slds-button-group {
+    display: flex;
+    gap: 0.25rem;
+    justify-content: center;
+}
+
+.slds-button-icon {
+    transition: all 0.15s ease-in-out;
+}
+
+.slds-button-icon:hover {
+    background-color: var(--slds-g-color-neutral-base-90);
+    transform: scale(1.05);
+}
+
+.slds-button-icon:focus {
+    box-shadow: var(--slds-shadow-button-focus);
+}
+
+/* Pagination styling */
+.pagination-container {
+    border-top: 1px solid var(--slds-g-color-border-base-4);
+    background-color: var(--slds-g-color-neutral-base-100);
+}
+
+.page-size-selector {
+    min-width: 5rem;
+}
+
+/* Loading state */
+.slds-spinner_container {
+    position: relative;
+    min-height: 8rem;
+}
+
+/* Error and empty states */
+.slds-illustration {
+    text-align: center;
+    padding: 2rem;
+}
+
+.slds-illustration lightning-icon {
+    margin-bottom: 1rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .slds-table_fixed-layout {
+        table-layout: auto;
+    }
+    
+    .slds-table thead {
+        display: none;
+    }
+    
+    .slds-table tbody tr {
+        display: block;
+        border: 1px solid var(--slds-g-color-border-base-4);
+        margin-bottom: 0.5rem;
+        border-radius: 0.25rem;
+        padding: 1rem;
+    }
+    
+    .slds-table tbody td {
+        display: block;
+        text-align: left !important;
+        border: none;
+        padding: 0.25rem 0;
+    }
+    
+    .slds-table tbody td:before {
+        content: attr(data-label) ": ";
+        font-weight: 700;
+        color: var(--slds-g-color-neutral-base-30);
+        display: inline-block;
+        width: 6rem;
+    }
+    
+    .slds-button-group {
+        justify-content: flex-start;
+        margin-top: 0.5rem;
+    }
+    
+    /* Pagination adjustments */
+    .slds-grid.slds-grid_align-spread {
+        display: block;
+    }
+    
+    .slds-grid.slds-grid_align-spread .slds-col {
+        display: block;
+        text-align: center;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .slds-table {
+        border: 2px solid var(--slds-g-color-border-base-1);
+    }
+    
+    .slds-table thead th {
+        border-bottom-width: 3px;
+    }
+    
+    .slds-button-icon {
+        border-width: 2px;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .file-row,
+    .slds-button-icon {
+        transition: none;
+    }
+    
+    .slds-button-icon:hover {
+        transform: none;
+    }
+}
+
+/* Focus management */
+.slds-table:focus-within {
+    outline: 2px solid var(--slds-g-color-brand-base-60);
+    outline-offset: 2px;
+}
+
+/* Sort indicator styling */
+.sort-indicator {
+    margin-left: 0.25rem;
+    opacity: 0.7;
+}
+
+/* File name truncation */
+.file-name {
+    max-width: 15rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Media query for file name on larger screens */
+@media (min-width: 1024px) {
+    .file-name {
+        max-width: 25rem;
+    }
+}
+
+/* Accessibility improvements */
+.slds-assistive-text {
+    position: absolute !important;
+    margin: -1px !important;
+    border: 0 !important;
+    padding: 0 !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+    clip: rect(0 0 0 0) !important;
+    text-transform: none !important;
+    white-space: nowrap !important;
+}
+
+/* Custom scrollbar for table container */
+.slds-table_header-fixed_container {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.slds-table_header-fixed_container::-webkit-scrollbar {
+    width: 0.5rem;
+}
+
+.slds-table_header-fixed_container::-webkit-scrollbar-track {
+    /* background: var(--slds-g-color-neutral-base-95); */
+}
+
+.slds-table_header-fixed_container::-webkit-scrollbar-thumb {
+    background: var(--slds-g-color-neutral-base-80);
+    border-radius: 0.25rem;
+}
+
+.slds-table_header-fixed_container::-webkit-scrollbar-thumb:hover {
+    background: var(--slds-g-color-neutral-base-70);
+}
+
+/* Loading overlay */
+.loading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+/* Animation for row updates */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-0.5rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.file-row {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Print styles */
+@media print {
+    .slds-button-group,
+    .pagination-container {
+        display: none !important;
+    }
+    
+    .slds-table {
+        border-collapse: collapse;
+    }
+    
+    .file-row:hover {
+        background-color: transparent;
+    }
+}
+
+:host .slds-modal__header .slds-modal__close .slds-button__icon {
+    fill: #545454; 
+}
+
+.slds-th__action-button::before,
+.slds-th__action::before {
+  content: none !important;
+}
+
+/* Also make sure no background color leaks through on hover or focus */
+.slds-th__action-button:hover,
+.slds-th__action-button:focus,
+.slds-th__action:hover,
+.slds-th__action:focus {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Optional: Keep header clean and aligned */
+.slds-th__action-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+}

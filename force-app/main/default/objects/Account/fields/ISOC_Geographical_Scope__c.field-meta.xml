@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Geographical_Scope__c</fullName>
+    <description>Geographical Scope of Company</description>
+    <inlineHelpText>Geographical Scope of Company</inlineHelpText>
+    <label>Geographical Scope</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Global</fullName>
+                <default>false</default>
+                <label>Global</label>
+            </value>
+            <value>
+                <fullName>Local Community Level</fullName>
+                <default>false</default>
+                <label>Local Community Level</label>
+            </value>
+            <value>
+                <fullName>National Country Level</fullName>
+                <default>false</default>
+                <label>National Country Level</label>
+            </value>
+            <value>
+                <fullName>Regional</fullName>
+                <default>false</default>
+                <label>Regional</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

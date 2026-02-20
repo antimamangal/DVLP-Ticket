@@ -1,0 +1,43 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "b760e5ce-fbe8-41f1-909a-4d76e0df888f",
+  "label" : "Contact List",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "designContactMobileCustomField" : "Phone",
+        "designLeadMobileCustomField" : "Phone"
+      },
+      "componentName" : "mcdm_15:QuickSendAudience",
+      "id" : "5b7ff72f-eee2-4574-bbfe-7053eeccc575",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "designMobileCustomField" : "Phone"
+      },
+      "componentName" : "mcdm_15:QuickSend",
+      "id" : "2d201e93-26e9-4841-b3f1-aa0e9900fc5a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "69f80ca4-0228-461f-ac3b-aad711bfef57",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "9432f8c7-384d-4ff0-a876-4b693037ec6c",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "de5175b4-bf90-477c-ba4d-1215304a5acc",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-003"
+}

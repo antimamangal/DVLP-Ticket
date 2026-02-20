@@ -1,0 +1,48 @@
+<template>
+    <template lwc:if={joinProcessResult.data}>
+        <div class="slds-grid slds-grid_align-center slds-m-top_large">
+            <div class="slds-p-around_medium slds-size_1-of-2">
+                <div class="slds-size_1-of-1 slds-grid slds-grid_align-center">
+                    <img class="slds-size_1-of-3"
+                         src={joinProcessResult.data.CommunityGroup.ImageUrl}
+                         alt={joinProcessResult.data.CommunityGroup.Name}/>
+                </div>
+
+                <h2 class="slds-text-heading_medium slds-m-top_medium slds-text-align_center">
+                    {label.ISOC_Join_Process_Thanks_for_Interest} {joinProcessResult.data.CommunityGroup.Name}
+                </h2>
+
+                <template lwc:if={joinProcessResult.data.CommunityGroup.AutoApproved}>
+                    <p class="slds-m-top_medium slds-text-align_center">
+                        {label.ISOC_Join_Process_Application_Accepted}
+                    </p>
+                </template>
+                <template lwc:else>
+                    <p class="slds-m-top_medium slds-text-align_center">
+                        {label_ISOC_Join_Process_Application_Pending}
+                    </p>
+
+                    <p class="slds-m-top_medium slds-text-align_center">
+                        {label_ISOC_Join_Process_Check_Mailbox}
+                    </p>
+                </template>
+
+                <div class="slds-grid slds-grid_align-center slds-m-top_xx-large fs-gap">
+                    <a lwc:if={joinProcessResult.data.CommunityGroup.AutoApproved} href="/#/profile/roster/a3XDn000000RJwAMAW" role="button"
+                       class="fs-button slds-p-left_small slds-p-right_small slds-p-top_xx-small slds-p-bottom_xx-small">
+                        {label.ISOC_Join_Process_Go_to_Member_Area}
+                    </a>
+                    <a lwc:else href="/s/#/profile/roster/a3XDn000000RK96MAG" role="button"
+                       class="fs-button slds-p-left_small slds-p-right_small slds-p-top_xx-small slds-p-bottom_xx-small">
+                        {label.ISOC_Join_Process_View_Applications}
+                    </a>
+
+                    <a href="/#/profile" role="button"
+                       class="fs-button slds-p-left_small slds-p-right_small slds-p-top_xx-small slds-p-bottom_xx-small">
+                        {label.ISOC_Join_Process_View_My_Profile}
+                    </a>
+                </div>
+            </div>
+        </div>
+    </template>
+</template>

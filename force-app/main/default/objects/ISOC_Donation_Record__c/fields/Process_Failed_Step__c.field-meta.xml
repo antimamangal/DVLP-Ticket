@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Process_Failed_Step__c</fullName>
+    <label>Process Failed Step</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1- Contact Creation</fullName>
+                <default>false</default>
+                <label>1- Contact Creation</label>
+            </value>
+            <value>
+                <fullName>2- Sales Order Creation</fullName>
+                <default>false</default>
+                <label>2- Sales Order Creation</label>
+            </value>
+            <value>
+                <fullName>3- Sales Order Line Creation</fullName>
+                <default>false</default>
+                <label>3- Sales Order Line Creation</label>
+            </value>
+            <value>
+                <fullName>4- Receipt Creation</fullName>
+                <default>false</default>
+                <label>4- Receipt Creation</label>
+            </value>
+            <value>
+                <fullName>5- Receipt Line Creation</fullName>
+                <default>false</default>
+                <label>5- Receipt Line Creation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

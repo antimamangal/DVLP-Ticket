@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Chapter_Accounts</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ISOC_Account_Type__c</columns>
+    <columns>ISOC_Engagement_Manager__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ISOC_Account_Type__c</field>
+        <operation>equals</operation>
+        <value>Chapter</value>
+    </filters>
+    <label>Chapter Accounts</label>
+</ListView>

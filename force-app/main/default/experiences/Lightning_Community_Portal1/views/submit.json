@@ -1,0 +1,48 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "11ffa394-b2bc-4f97-97d3-373f9d6f3807",
+  "label" : "Submit",
+  "regions" : [ {
+    "id" : "490ee749-1829-4c58-80b5-c4958e7c8c8d",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p style=\"text-align: center;\">Thank you for completing the form</p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "9a521789-7526-4477-a20c-e4f79b50f770",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3b08366b-9ec9-47d6-8f1c-1c3d51afaf92",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "3060c3e8-b2d2-423d-a5f9-d2cdfd0c11da",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Submit"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "53e4b9b1-3d7a-4dde-8bf2-f43d0e025cb6",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "72d29828-7b88-4407-8506-4476dc70b130",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-submit"
+}

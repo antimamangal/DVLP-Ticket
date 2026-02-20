@@ -1,0 +1,383 @@
+<template>
+    <div class="slds-p-around_medium">
+        <h1 class="slds-text-heading_large slds-m-bottom_medium">Create Advocacy Action</h1>
+        <lightning-card title="Common Information" data-id="common-info-card">
+            <div class="slds-p-around_medium">
+
+                <div class="slds-grid slds-gutters slds-m-bottom_medium">
+                    <div class="slds-col slds-size_1-of-3">
+                        <lightning-input label="Advocacy Action Name" name="Name" onchange={handleCommonFieldChange}
+                            required>
+                        </lightning-input>
+                    </div>
+                    <div class="slds-col slds-size_1-of-3">
+                        <c-isoc-custom-lookup label="Advocacy Effort" object-api-name="ISOC_Advocacy_campaign__c"
+                            onrecordselected={handleCommonFieldChange} unique-key="advocacyCampaign"
+                            data-id="campaign-lookup" required>
+                        </c-isoc-custom-lookup>
+                    </div>
+                    <div class="slds-col slds-size_1-of-3">
+                        <lightning-combobox name="ISOC_Advocacy_Tactic__c" label="Advocacy Tactic"
+                            options={tacticOptions} onchange={handleCommonFieldChange} required>
+                        </lightning-combobox>
+                    </div>
+                </div>
+
+                <div class="slds-grid slds-gutters slds-wrap slds-m-bottom_medium">
+                    <template if:true={showCountry}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-combobox name="ISOC_Country__c" label="Country" options={countryOptions}
+                                onchange={handleCommonFieldChange}>
+                            </lightning-combobox>
+                        </div>
+                    </template>
+
+                    <template if:true={showLinkToDocument}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-input type="url" label="Link to Document" name="ISOC_Link_to_Document__c"
+                                onchange={handleCommonFieldChange}
+                                required={isLinkToDocumentRequired}></lightning-input>
+                        </div>
+                    </template>
+
+                    <template if:true={showTargetAudience}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-input label="Target Audience" name="ISOC_Target_Audience__c"
+                                onchange={handleCommonFieldChange}></lightning-input>
+                        </div>
+                    </template>
+
+                    <template if:true={showDuration}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-input type="number" label="Duration" name="ISOC_Duration__c"
+                                onchange={handleCommonFieldChange}></lightning-input>
+                        </div>
+                    </template>
+
+                    <template if:true={showPublishedDate}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-input type="date" label="Published Date" name="Published_Date__c"
+                                required={isPublishedDateRequired} onchange={handleCommonFieldChange}></lightning-input>
+                        </div>
+                    </template>
+
+                    <template if:true={showPublicationDate}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-input type="date" label="Publication Date" name="ISOC_Publication_Date__c"
+                                onchange={handleCommonFieldChange}
+                                required={isPublicationDateRequired}></lightning-input>
+                        </div>
+                    </template>
+
+                    <template if:true={showAuthoredCo_Authored_CheckBox}>
+                        <div class="slds-col slds-size_1-of-3 slds-p-top_x-large">
+                            <lightning-input type="checkbox" label="ISOC Authored or Co-Authored"
+                                name="ISOC_Authored_or_Co_Authored__c"
+                                onchange={handleCommonFieldChange}></lightning-input>
+                        </div>
+                    </template>
+
+                    <template if:true={showPetitionLink}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-input type="url" label="Petition Link" name="ISOC_Petition_Link__c"
+                                onchange={handleCommonFieldChange}></lightning-input>
+                        </div>
+                    </template>
+
+                    <template if:true={showLobbyingId}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-input type="text" label="Lobbying ID" name="ISOC_Lobbying_ID__c"
+                                onchange={handleCommonFieldChange}></lightning-input>
+                        </div>
+                    </template>
+
+                    <template if:true={showCourtLevel}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-combobox name="ISOC_Court_Jurisdiction__c" label="Court jurisdiction"
+                                options={courtOptions} onchange={handleCommonFieldChange}>
+                            </lightning-combobox>
+                        </div>
+                    </template>
+
+                    <template if:true={showAuthorFields}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <c-isoc-custom-lookup label="Author" object-api-name="Contact"
+                                onrecordselected={handleCommonFieldChange} data-id="author-contact-lookup"
+                                unique-key="authorContactLookup">
+                            </c-isoc-custom-lookup>
+                        </div>
+                        <div class="slds-col slds-size_1-of-3">
+                            <c-isoc-custom-lookup label="Author Organization" object-api-name="Account"
+                                onrecordselected={handleCommonFieldChange} data-id="author-org-lookup"
+                                unique-key="authorOrgLookup">
+                            </c-isoc-custom-lookup>
+                        </div>
+                    </template>
+
+                    <template if:true={showReportingMediaOrg}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <c-isoc-custom-lookup label="Reporting Media Organization" object-api-name="Account"
+                                onrecordselected={handleCommonFieldChange} data-id="reporting-media-org-lookup"
+                                unique-key="reportingMediaOrgLookup" required>
+                            </c-isoc-custom-lookup>
+                        </div>
+                    </template>
+
+                    <template if:true={showStartEndDates}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-input type="date" label="Start Date" name="ISOC_Start_Date__c"
+                                onchange={handleCommonFieldChange}></lightning-input>
+                        </div>
+                        <div class="slds-col slds-size_1-of-3">
+                            <lightning-input type="date" label="End Date" name="ISOC_End_Date__c"
+                                onchange={handleCommonFieldChange}></lightning-input>
+                        </div>
+                    </template>
+
+                    <template if:true={showReference}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <c-isoc-custom-lookup label="Used ISOC Research" object-api-name="ISOC_Research__c"
+                                onrecordselected={handleCommonFieldChange} data-id="ISOC_Research__c"
+                                unique-key="researchLookup">
+                            </c-isoc-custom-lookup>
+                        </div>
+                    </template>
+
+                    <template if:true={showTaskCall}>
+                        <div class="slds-col slds-size_1-of-3">
+                            <div class="slds-form-element">
+                                <div class="slds-form-element__control slds-grid slds-gutters_small"
+                                    id="task-lookup-container">
+                                    <div class="slds-col slds-grow slds-size_4-of-5">
+                                        <c-isoc-joint-activity-lookup label="Call/ Meeting" unique-key="mainActivity"
+                                            data-id="main-activity-lookup" onrecordselected={handleActivitySelected}>
+                                        </c-isoc-joint-activity-lookup>
+                                    </div>
+                                    <div class="slds-col slds-shrink slds-align-bottom slds-size_1-of-5">
+                                        <lightning-button-icon icon-name="utility:add" variant="border-filled"
+                                            alternative-text="Create New Activity" title="Create New Activity"
+                                            onclick={handleShowChoiceModal}>
+                                        </lightning-button-icon>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </template>
+
+                    <template if:true={showDescription}>
+                        <div class="slds-col slds-size_1-of-1">
+                            <lightning-textarea label="Description" name="ISOC_Description__c"
+                                onchange={handleCommonFieldChange}
+                                required={isDescriptionRequired}></lightning-textarea>
+                        </div>
+                    </template>
+
+                </div>
+            </div>
+        </lightning-card>
+
+        <div style="margin-top: 20px">
+            <lightning-card title="Select Actor Details">
+                <div class="slds-p-around_medium">
+                    <div class="slds-grid slds-gutters slds-wrap slds-m-bottom_medium">
+                        <div class="slds-col slds-size_1-of-4">
+                            <c-isoc-custom-lookup label="Account" object-api-name="Account"
+                                onrecordselected={handleAccountSelected} unique-key="actorAccountLookup"
+                                disabled={isAccountLookupDisabled}
+                                filter-clause="ISOC_Account_Type__c IN ('Corporation', 'Chapter')">
+                            </c-isoc-custom-lookup>
+                        </div>
+                        <div class="slds-col slds-size_1-of-4">
+                            <c-isoc-custom-lookup label="Contact" object-api-name="Contact"
+                                onrecordselected={handleContactSelected} unique-key="actorContactLookup"
+                                disabled={isContactLookupDisabled}>
+                            </c-isoc-custom-lookup>
+                        </div>
+                        <div class="slds-col slds-size_1-of-4">
+                            <lightning-combobox name="Role" label="What action did they take?" options={roleOptions}
+                                value={selectedRole} onchange={handleRoleChange} placeholder="Select Action">
+                            </lightning-combobox>
+                        </div>
+
+                        <div class="slds-col slds-size_1-of-4 slds-align-bottom">
+                            <lightning-button label="Add Actor" icon-name="utility:add" onclick={handleAddRow}
+                                disabled={isAddDisabled}>
+                            </lightning-button>
+                        </div>
+                    </div>
+
+                    <template if:true={hasData}>
+                        <h3 class="slds-section-title--divider">Actors to Create</h3>
+                        <lightning-datatable key-field="tempId" data={data} columns={columns} hide-checkbox-column>
+                        </lightning-datatable>
+                    </template>
+
+                    <div class="slds-align_right slds-p-top_medium" style="padding-left:45%">
+                        <lightning-button label="Cancel" onclick={handleCancel}></lightning-button>
+                        <lightning-button variant="brand" label="Save Records" onclick={handleSave} disabled={isSaving}
+                            class="slds-m-left_x-small"></lightning-button>
+                    </div>
+                </div>
+            </lightning-card>
+        </div>
+    </div>
+
+    <template if:true={isChoiceModalOpen}>
+        <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="modal-heading-choice"
+            class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse"
+                        title="Close" onclick={handleCloseChoiceModal}>
+                        <lightning-icon icon-name="utility:close" alternative-text="close" variant="inverse"
+                            size="small"></lightning-icon>
+                        <span class="slds-assistive-text">Close</span>
+                    </button>
+                    <h2 id="modal-heading-choice" class="slds-modal__title slds-hyphenate">New Activity</h2>
+                </header>
+                <div class="slds-modal__content slds-p-around_large">
+                    <div class="slds-grid slds-gutters slds-grid_align-center">
+                        <div class="slds-col slds-size_1-of-3 slds-p-around_medium">
+                            <div class="slds-box slds-box_link slds-text-align_center slds-p-around_medium"
+                                style="cursor: pointer; height: 100%;" onclick={handleChooseLogCall}>
+                                <lightning-icon icon-name="standard:log_a_call" size="large"
+                                    class="slds-m-bottom_small"></lightning-icon>
+                                <div class="slds-text-heading_small slds-m-bottom_x-small">Log a Call</div>
+                                <div class="slds-text-body_small">Log details about a call.</div>
+                            </div>
+                        </div>
+                        <div class="slds-col slds-size_1-of-3 slds-p-around_medium">
+                            <div class="slds-box slds-box_link slds-text-align_center slds-p-around_medium"
+                                style="cursor: pointer; height: 100%;" onclick={handleChooseNewEvent}>
+                                <lightning-icon icon-name="standard:event" size="large"
+                                    class="slds-m-bottom_small"></lightning-icon>
+                                <div class="slds-text-heading_small slds-m-bottom_x-small">New Event</div>
+                                <div class="slds-text-body_small">Create a new event or meeting.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <footer class="slds-modal__footer">
+                    <lightning-button label="Cancel" onclick={handleCloseChoiceModal}></lightning-button>
+                </footer>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+
+
+    <template if:true={isLogCallModalOpen}>
+        <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="modal-heading-logcall"
+            class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse"
+                        title="Close" onclick={handleCloseLogCallModal}>
+                        <lightning-icon icon-name="utility:close" alternative-text="close" variant="inverse"
+                            size="small"></lightning-icon>
+                    </button>
+                    <h2 id="modal-heading-logcall" class="slds-modal__title slds-hyphenate">Log a Call</h2>
+                </header>
+                <div class="slds-modal__content slds-p-around_medium" data-id="logcall-content">
+                    <lightning-input label="Subject" name="Subject" value={logCallTask.Subject}
+                        onchange={handleLogCallFieldChange} required>
+                    </lightning-input>
+                    <lightning-input type="date" label="Date" name="ActivityDate" value={logCallTask.ActivityDate}
+                        onchange={handleLogCallFieldChange} required>
+                    </lightning-input>
+                    <lightning-combobox label="Status" name="Status" value={logCallTask.Status}
+                        options={taskStatusOptions} onchange={handleLogCallFieldChange} required>
+                    </lightning-combobox>
+                    <lightning-textarea label="Comments" name="Description" value={logCallTask.Description}
+                        onchange={handleLogCallFieldChange}>
+                    </lightning-textarea>
+                </div>
+                <footer class="slds-modal__footer">
+                    <lightning-button label="Cancel" onclick={handleCloseLogCallModal}></lightning-button>
+                    <lightning-button variant="brand" label="Save Call" onclick={handleSaveLogCall}
+                        class="slds-m-left_x-small"></lightning-button>
+                </footer>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+
+    <template if:true={isEventModalOpen}>
+        <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="modal-heading-event"
+            class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse"
+                        title="Close" onclick={handleCloseEventModal}>
+                        <lightning-icon icon-name="utility:close" alternative-text="close" variant="inverse"
+                            size="small"></lightning-icon>
+                    </button>
+                    <h2 id="modal-heading-event" class="slds-modal__title slds-hyphenate">New Event</h2>
+                </header>
+                <div class="slds-modal__content slds-p-around_medium" data-id="event-content">
+
+                    <lightning-input label="Subject" name="Subject" value={newEvent.Subject}
+                        onchange={handleEventFieldChange} required class="slds-m-bottom_small">
+                    </lightning-input>
+
+                    <lightning-textarea label="Description" name="Description" value={newEvent.Description}
+                        onchange={handleEventFieldChange} class="slds-m-bottom_small">
+                    </lightning-textarea>
+
+                    <div class="slds-grid slds-gutters slds-m-bottom_small">
+                        <div class="slds-col slds-size_1-of-2">
+                            <lightning-input type="datetime" label="Start" name="StartDateTime"
+                                value={newEvent.StartDateTime} onchange={handleEventFieldChange} required>
+                            </lightning-input>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2">
+                            <lightning-input type="datetime" label="End" name="EndDateTime" value={newEvent.EndDateTime}
+                                onchange={handleEventFieldChange} required>
+                            </lightning-input>
+                        </div>
+                    </div>
+
+                    <div class="slds-grid slds-gutters slds-m-bottom_small">
+
+                        <div class="slds-col slds-size_1-of-2">
+                            <c-isoc-custom-lookup label="Search Contacts" object-api-name="Contact"
+                                onrecordselected={handleEventContactSelect} unique-key="eventContactLookup"
+                                data-id="event-contact-lookup" placeholder="Search Contacts..." variant="label-hidden">
+                            </c-isoc-custom-lookup>
+
+                            <div class="slds-p-top_x-small">
+                                <template if:true={hasEventContacts}>
+                                    <lightning-pill-container items={eventContactPills}
+                                        onitemremove={handleEventContactRemove}>
+                                    </lightning-pill-container>
+                                </template>
+                            </div>
+                        </div>
+
+                        <div class="slds-col slds-size_1-of-2">
+                            <c-isoc-custom-lookup label="Related To" object-api-name="Account"
+                                onrecordselected={handleEventWhatIdSelect} unique-key="eventAccountLookup"
+                                data-id="event-account-lookup" placeholder="Search Accounts...">
+                            </c-isoc-custom-lookup>
+                        </div>
+                    </div>
+
+                    <div class="slds-m-bottom_small">
+                        <c-isoc-custom-lookup label="Work Engagement" object-api-name="ISOC_Work_Engagement__c"
+                            onrecordselected={handleWorkEngagementSelect} unique-key="eventWorkEngagementLookup"
+                            data-id="event-work-engagement-lookup" placeholder="Search Work Engagements...">
+                        </c-isoc-custom-lookup>
+                    </div>
+
+                </div>
+                <footer class="slds-modal__footer">
+                    <lightning-button label="Cancel" onclick={handleCloseEventModal}></lightning-button>
+                    <lightning-button variant="brand" label="Save Event" onclick={handleSaveEvent}
+                        class="slds-m-left_x-small"></lightning-button>
+                </footer>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+</template>

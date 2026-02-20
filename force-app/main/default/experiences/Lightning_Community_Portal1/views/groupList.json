@@ -1,0 +1,47 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalGroupListingLayout",
+  "dataProviders" : [ ],
+  "id" : "4130b142-5a31-4c1b-99dd-dabed382313a",
+  "label" : "Group List",
+  "regions" : [ {
+    "id" : "bf397f5e-5ee0-4a6f-be0f-ac4e7ac46e05",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "forceCommunity:groupObjectHome",
+      "id" : "0711dd01-1cd5-4c2b-be28-2a7ceeec1d4b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "aa13b751-b1bc-4f02-b2e8-bc917480f101",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "0edf174c-3544-4cf1-973d-7aed69cc87a9",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "82f985b4-550b-42fa-a4b2-27a3b48d6275",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "633d981f-2fef-4ff7-9f1c-d7780350326a",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "id" : "a00fb89d-baa2-4e1f-9fa8-88d5e9991bc2",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-0F9"
+}

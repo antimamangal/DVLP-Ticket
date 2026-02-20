@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Revenue_Size__c</fullName>
+    <description>Revenue Size of Company</description>
+    <inlineHelpText>Revenue Size of Company</inlineHelpText>
+    <label>Revenue Size</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Up to $100,000</fullName>
+                <default>false</default>
+                <label>Up to $100,000</label>
+            </value>
+            <value>
+                <fullName>$100,001 to $250,000</fullName>
+                <default>false</default>
+                <label>$100,001 to $250,000</label>
+            </value>
+            <value>
+                <fullName>$250,001 to $500,000</fullName>
+                <default>false</default>
+                <label>$250,001 to $500,000</label>
+            </value>
+            <value>
+                <fullName>$500,001 to $1,000,000</fullName>
+                <default>false</default>
+                <label>$500,001 to $1,000,000</label>
+            </value>
+            <value>
+                <fullName>$1,000,001 to $3,500,000</fullName>
+                <default>false</default>
+                <label>$1,000,001 to $3,500,000</label>
+            </value>
+            <value>
+                <fullName>$3,500,001 to $5,000,000</fullName>
+                <default>false</default>
+                <label>$3,500,001 to $5,000,000</label>
+            </value>
+            <value>
+                <fullName>$5 Million to $25 Million</fullName>
+                <default>false</default>
+                <label>$5 Million to $25 Million</label>
+            </value>
+            <value>
+                <fullName>$25 Million to $100 Million</fullName>
+                <default>false</default>
+                <label>$25 Million to $100 Million</label>
+            </value>
+            <value>
+                <fullName>$100 Million to $500 Million</fullName>
+                <default>false</default>
+                <label>$100 Million to $500 Million</label>
+            </value>
+            <value>
+                <fullName>$500 Million to $2 Billion</fullName>
+                <default>false</default>
+                <label>$500 Million to $2 Billion</label>
+            </value>
+            <value>
+                <fullName>$2 Billion to $10 Billion</fullName>
+                <default>false</default>
+                <label>$2 Billion to $10 Billion</label>
+            </value>
+            <value>
+                <fullName>Over $10 Billion</fullName>
+                <default>false</default>
+                <label>Over $10 Billion</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

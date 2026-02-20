@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Segment__c</fullName>
+    <inlineHelpText>Select a Primary Segment to display the Secondary Segment</inlineHelpText>
+    <label>Primary Segment</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Cloud &amp; Hosting Providers</fullName>
+                <default>false</default>
+                <label>Cloud &amp; Hosting Providers</label>
+            </value>
+            <value>
+                <fullName>Hardware &amp; Devices</fullName>
+                <default>false</default>
+                <label>Hardware &amp; Devices</label>
+            </value>
+            <value>
+                <fullName>Infrastructure &amp; Connectivity Providers</fullName>
+                <default>false</default>
+                <label>Infrastructure &amp; Connectivity Providers</label>
+            </value>
+            <value>
+                <fullName>Internet Governance and Infrastructure</fullName>
+                <default>false</default>
+                <label>Internet Governance and Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Research &amp; Education</fullName>
+                <default>false</default>
+                <label>Research &amp; Education</label>
+            </value>
+            <value>
+                <fullName>Security &amp; Trust Solutions Providers</fullName>
+                <default>false</default>
+                <label>Security &amp; Trust Solutions Providers</label>
+            </value>
+            <value>
+                <fullName>Web Services &amp; Platforms Providers</fullName>
+                <default>false</default>
+                <label>Web Services &amp; Platforms Providers</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Creation_and_Ind_Account_Checked</fullName>
+    <active>true</active>
+    <description>Create Individual Account and Allow Account Creation both checked</description>
+    <errorConditionFormula>FS_Save_Without_Account__c &amp;&amp;  FS_Allow_Account_Creation__c</errorConditionFormula>
+    <errorMessage>Choose one: Create Individual Account or Allow Account Creation</errorMessage>
+</ValidationRule>

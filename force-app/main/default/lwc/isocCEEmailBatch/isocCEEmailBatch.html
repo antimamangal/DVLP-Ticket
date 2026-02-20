@@ -1,0 +1,30 @@
+<template>
+    <!--<lightning-tabset active-tab-value={activeTab} >
+        
+        <lightning-tab label="List Email" id="listEmailTab" value="listEmailTab" default onactive={handleTabSelect}>
+            <c-isoc-c-e-list-email-batch onrowaction={handleRowAction}></c-isoc-c-e-list-email-batch>
+           
+        
+        </lightning-tab>
+
+        
+        <lightning-tab label="New Chapter Email" id="newEmailTab" value="newEmailTab" onactive={handleTabSelect}>            
+                <c-isoc-c-e-chapter-email-screen-flow email-batch-id={emailBatchId}></c-isoc-c-e-chapter-email-screen-flow>           
+        </lightning-tab>
+    </lightning-tabset> -->
+    <div class="slds-grid slds-grid_align-spread slds-p-around_medium">
+            <div class="slds-col slds-grow slds-align_absolute-center">
+                <h1 class="custom-heading" role="heading" aria-level="1">
+                    Chapter Email Communication
+                </h1>
+            </div>
+            <div class="slds-hide">
+                <button class="slds-assistive-text" onclick={handleHiddenAction} data-id="hiddenBtn" aria-hidden="true">
+                    Hidden Button
+                </button>
+            </div>
+        </div>
+    <c-isoc-c-e-list-email-batch onrowaction={handleRowAction}></c-isoc-c-e-list-email-batch>
+
+    
+</template>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Is_DSA_Signed__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Tracks if a Data Sharing Agreement has been signed</description>
+    <inlineHelpText>A Data Sharing Agreement allows greater control over data. Contact Chapter Support - chapter-support@isoc.org for assistance in signing the agreement.</inlineHelpText>
+    <label>Data Sharing Agreement Signed</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contact_Match_Exact_Email_4_February_2</fullName>
+    <columns>Name</columns>
+    <columns>RecordCount</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Parent</field>
+        <operation>equals</operation>
+        <value>Contact Match Exact Email - 4 February 2025</value>
+    </filters>
+    <label>Contact Match Exact Email - 4 February 2</label>
+</ListView>

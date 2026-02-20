@@ -1,0 +1,130 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "53ce4345-1829-4a2f-b5e4-911f4e4929a9",
+  "label" : "Order View",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementHeader",
+      "id" : "3df31b32-5134-4811-b101-7c749c1e10d7",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c62c3a9b-ba7e-4826-9322-900ed5cb5120",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCompanyInfo",
+      "id" : "b3a2ec9a-7de3-4bd4-8aa5-e2fb29acf4c3",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "72cf49d0-f25d-4994-bfd8-628357de4cb8",
+    "regionName" : "companyInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCustomerInfo",
+      "id" : "bc580ac4-63e9-4955-82c7-180544a125d5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "655afae6-c899-49b0-83d8-c259fd5d42db",
+    "regionName" : "customerInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementDataTable",
+      "id" : "4eba843e-4ee8-44d7-9254-fd84fc670e94",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "38f6f5c5-4297-47d2-acbf-51e5aecf9136",
+    "regionName" : "detail",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementMemo",
+      "id" : "d1993fa4-7ad3-4a2e-80ea-a418a58d197a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3a6a6617-51a6-4b47-bb3f-f319e84b6722",
+    "regionName" : "additionalInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementSummary",
+      "id" : "a9b8fe0d-5b49-4bcf-8d8d-df2d30aa1709",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ae1c8ff9-0ec6-4c91-94fc-c35e6049908b",
+    "regionName" : "summaryInfo",
+    "type" : "region"
+  }, {
+    "id" : "5dfcc95b-9962-43a5-a220-440f598aeffb",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Order View"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "2c35fcc6-6208-4de5-b237-0129dedc7742",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5b901100-dc06-4874-a32e-5c10b2e4b982",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "b6f0ab35-6387-4e61-9ff1-9d9816bf8568",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "01a761b2-f95f-417a-9ee8-da87503c636a",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:orderOverviewWrapper",
+      "id" : "aa9467f9-719c-4f33-94ef-5ee517427453",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "39740bea-57e1-4570-bf53-371eed8b79e3",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "252bea30-350f-49c2-af28-c1f558755a09",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Order View"
+}

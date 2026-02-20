@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Company_Search_Columns_Field_Set__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Used in Account Search. Result Columns Field Set - The API name of the field set on the Account of the columns in the search results table of the Accounts.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Used in Account Search. Result Columns Field Set - The API name of the field set on the Account of the columns in the search results table of the Accounts.</inlineHelpText>
+    <label>Company Search Columns Field Set</label>
+    <length>255</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

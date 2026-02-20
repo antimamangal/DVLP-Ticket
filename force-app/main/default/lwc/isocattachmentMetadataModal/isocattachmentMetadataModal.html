@@ -1,0 +1,39 @@
+<template>
+    <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+        <div class="slds-modal__container">
+            <header class="slds-modal__header">
+                <h2 class="slds-text-heading_medium">Categorize Uploaded Files</h2>
+            </header>
+
+            <div class="slds-modal__content slds-p-around_medium">
+                <template for:each={files} for:item="file">
+                    <div key={file.id} class="slds-grid slds-gutters slds-m-bottom_small slds-grid_vertical-align-center">
+                        <div class="slds-col slds-size_6-of-12 slds-truncate" title={file.name}>
+                            <lightning-icon icon-name="doctype:attachment" size="small" class="slds-m-right_small"></lightning-icon>
+                            {file.name}
+                        </div>
+                        <div class="slds-col slds-size_6-of-12">
+                            <lightning-combobox
+                                name="attachmentType"
+                                label="Attachment Type"
+                                variant="label-hidden"
+                                value={file.selectedType}
+                                placeholder="Select a type..."
+                                options={attachmentTypeOptions}
+                                onchange={handleTypeChange}
+                                data-id={file.id}
+                                required>
+                            </lightning-combobox>
+                        </div>
+                    </div>
+                </template>
+            </div>
+
+            <footer class="slds-modal__footer">
+                <lightning-button label="Cancel" onclick={handleCancel} class="slds-m-right_x-small"></lightning-button>
+                <lightning-button variant="brand" label="Save" onclick={handleSave} disabled={isSaveDisabled} ></lightning-button>
+            </footer>
+        </div>
+    </section>
+    <div class="slds-backdrop slds-backdrop_open"></div>
+</template>

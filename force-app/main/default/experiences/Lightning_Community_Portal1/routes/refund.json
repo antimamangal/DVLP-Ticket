@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "94abb167-4b3e-4d36-a897-3dffc8cd1cc1",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Refund",
+  "id" : "730667eb-c388-42ae-b19c-b0b281a1ae0b",
+  "label" : "Refund",
+  "pageAccess" : "Public",
+  "routeType" : "custom-Refund",
+  "type" : "route",
+  "urlPrefix" : "refund"
+}

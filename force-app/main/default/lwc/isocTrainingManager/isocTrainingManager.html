@@ -1,0 +1,138 @@
+<template>
+    <lightning-card title="Training Manager" icon-name="standard:education">
+        <div class="slds-p-around_medium">
+            <div class="slds-m-bottom_medium slds-text-align_center">
+                <lightning-button-group>
+                    <lightning-button label="Attach Existing Training" name="attach" onclick={handleModeChange} variant={attachButtonVariant}></lightning-button>
+                    <lightning-button label="Create New Training" name="create" onclick={handleModeChange} variant={createButtonVariant}></lightning-button>
+                </lightning-button-group>
+            </div>
+
+            <template if:true={isCreateMode}>
+                <lightning-record-edit-form
+                    object-api-name={objectApiName}
+                    onsuccess={handleSuccess}
+                    onsubmit={handleSubmit}
+                    onerror={handleError}>
+                    
+                    <lightning-messages></lightning-messages>
+
+                    <h3 class="slds-section-title--divider slds-m-bottom_small">Information</h3>
+                    <div class="slds-grid slds-wrap slds-gutters">
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="Name" required></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="OwnerId" required></lightning-input-field></div>
+                        
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Completion_Rate__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Work_Engagement__c" value={recordId}></lightning-input-field></div>
+                        
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Satisfaction_Rate__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Event_Id__c"></lightning-input-field></div>
+
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Track_Name__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Source_Record_Id__c"></lightning-input-field></div>
+
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Course_Name__c"></lightning-input-field></div>
+                        <!-- <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Region__c"></lightning-input-field></div>
+
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_International_Fora_List__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Country__c"></lightning-input-field></div> -->
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                            <lightning-input-field 
+                                field-name="ISOC_Geographic_Level__c" 
+                                onchange={handleGeoLevelChange}>
+                            </lightning-input-field>
+                        </div>
+
+                        <template if:true={showGlobal}>
+                            <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                                <lightning-input-field field-name="ISOC_International_Fora_List__c"></lightning-input-field>
+                            </div>
+                        </template>
+                        
+                        <template if:true={showRegional}>
+                            <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                                <lightning-input-field field-name="ISOC_Region__c"></lightning-input-field>
+                            </div>
+                        </template>
+                        
+                        <template if:true={showCountry}>
+                            <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                                <lightning-input-field field-name="ISOC_Country__c"></lightning-input-field>
+                            </div>
+                        </template>
+                       
+                    </div>
+
+                    <h3 class="slds-section-title--divider slds-m-bottom_small">General Information</h3>
+                    <div class="slds-grid slds-wrap slds-gutters">
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Training_Type__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Links__c"></lightning-input-field></div>
+
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Comment__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Unique_ASNs__c"></lightning-input-field></div>
+
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Month_Training_Occurred__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Source__c"></lightning-input-field></div>
+
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Address_Location__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-bottom_small"><lightning-input-field field-name="ISOC_POC__c"></lightning-input-field></div>
+                    </div>
+                    
+                    <h3 class="slds-section-title--divider slds-m-bottom_small">Enrollment and Progress</h3>
+                    <div class="slds-grid slds-wrap slds-gutters">
+                        <div class="slds-col slds-size_1-of-3 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Number_of_Learners_Started__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-3 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Number_of_learner_enrolled__c"></lightning-input-field></div>
+                        <div class="slds-col slds-size_1-of-3 slds-p-bottom_small"><lightning-input-field field-name="ISOC_Number_of_learners_completed_train__c"></lightning-input-field></div>
+                    </div>
+
+                    <div class="slds-m-top_medium slds-text-align_right">
+                        <lightning-button label="Cancel" onclick={handleReset}></lightning-button>
+
+                        <lightning-button 
+                            type="submit" 
+                            variant="brand" 
+                            label="Save & New" 
+                            class="slds-m-left_x-small" 
+                            name="saveandnew"
+                            onclick={handleClick}> 
+                        </lightning-button>
+                        
+                        <lightning-button 
+                            type="submit" 
+                            variant="brand" 
+                            label="Save" 
+                            class="slds-m-left_x-small" 
+                            name="save" 
+                            onclick={handleClick}>
+                        </lightning-button>
+                    </div>
+                </lightning-record-edit-form>
+            </template>
+
+            <template if:true={isAttachMode}>
+                <div class="slds-p-around_medium">
+                    <lightning-record-picker
+                        label="Search Trainings"
+                        placeholder="Search Trainings..."
+                        object-api-name="ISOC_Training__c"
+                        filter={trainingFilter}
+                        matching-info={matchingInfo}
+                        onchange={handleTrainingSelection}
+                        required>
+                    </lightning-record-picker>
+
+                    <div class="slds-m-top_medium slds-text-align_right slds-m-right_small">
+                        <lightning-button label="Cancel" onclick={handleReset} variant="neutral"></lightning-button>
+                        <lightning-button 
+                            label="Attach Training" 
+                            variant="brand" 
+                            onclick={handleAttachSave}
+                            disabled={attachButtonDisabled}>
+                        </lightning-button>
+                    </div>
+
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

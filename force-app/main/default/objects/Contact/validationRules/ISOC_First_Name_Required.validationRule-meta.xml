@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_First_Name_Required</fullName>
+    <active>true</active>
+    <description>Validate that the First Name field is not blank</description>
+    <errorConditionFormula>ISBLANK( FirstName )</errorConditionFormula>
+    <errorDisplayField>FirstName</errorDisplayField>
+    <errorMessage>First Name is required</errorMessage>
+</ValidationRule>

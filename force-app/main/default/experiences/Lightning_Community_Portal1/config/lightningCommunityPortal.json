@@ -1,0 +1,138 @@
+{
+  "forgotPasswordRouteId" : "4fd10d76-d52f-493c-8ee1-a6545eaf8495",
+  "isAvailableToGuests" : false,
+  "isFilteredComponentsView" : true,
+  "isProgressiveRenderingEnabled" : false,
+  "loginAppPageId" : "625fc273-035e-4e8f-b78d-7752c7aa831c",
+  "mainAppPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "preferredDomain" : "internetsociety--dvlp.sandbox.my.site.com",
+  "selfRegistrationRouteId" : "503bb24b-0332-4639-9382-335e927d9adf",
+  "trustedSitesForScript" : [ {
+    "id" : "a7f7bc5a-f43b-4df1-96cd-d85c455a09f2",
+    "isActive" : true,
+    "trustedSiteName" : "awsAll",
+    "trustedSiteUrl" : "https://*.amazonaws.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "95587b5c-02ec-4730-95c5-43996b958ec7",
+    "isActive" : true,
+    "trustedSiteName" : "Pendo",
+    "trustedSiteUrl" : "https://*.pendo.io",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "bc272697-884b-4aa5-bd85-e64ac673d6d5",
+    "isActive" : true,
+    "trustedSiteName" : "github",
+    "trustedSiteUrl" : "http://fonteva.github.io",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "e3986034-c072-4ce1-a253-f79f742911b6",
+    "isActive" : true,
+    "trustedSiteName" : "Spreedly",
+    "trustedSiteUrl" : "https://*.spreedly.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "cef469fa-19c2-455e-9fcf-1eaf7fde99ab",
+    "isActive" : true,
+    "trustedSiteName" : "Maps",
+    "trustedSiteUrl" : "https://maps.gstatic.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "20e4a060-a4f8-4758-932c-150ddb917936",
+    "isActive" : true,
+    "trustedSiteName" : "SF",
+    "trustedSiteUrl" : "https://fontevatraining.my.salesforce.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "b2e07607-f23f-419d-abaa-59e0fafa309b",
+    "isActive" : true,
+    "trustedSiteName" : "reCAPTCHA",
+    "trustedSiteUrl" : "https://www.google.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "f3610641-7cfd-4847-8aa7-368fb2892924",
+    "isActive" : true,
+    "trustedSiteName" : "sfAll",
+    "trustedSiteUrl" : "https://*.salesforce.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "1c61fb91-a8d3-49dc-a95f-9548126839ee",
+    "isActive" : true,
+    "trustedSiteName" : "vfAll",
+    "trustedSiteUrl" : "https://*.visualforce.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "53a5385d-7ef9-4296-bc3f-29358060a114",
+    "isActive" : true,
+    "trustedSiteName" : "sfDocs",
+    "trustedSiteUrl" : "https://*.documentforce.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "a78a438f-b07e-4498-849d-6e241e0a390a",
+    "isActive" : true,
+    "trustedSiteName" : "sfForce",
+    "trustedSiteUrl" : "https://*.force.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "c862badf-f836-4f6f-a5b3-b65350f7fa2e",
+    "isActive" : true,
+    "trustedSiteName" : "CAPTCHA",
+    "trustedSiteUrl" : "https://www.gstatic.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "fe662531-af42-4fa3-a3c5-e9f23dc782c7",
+    "isActive" : true,
+    "trustedSiteName" : "https://placehold.it",
+    "trustedSiteUrl" : "https://placehold.it",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "a6acc6a2-22ba-413c-a2ee-8660e2973056",
+    "isActive" : true,
+    "trustedSiteName" : "d.bablic.com",
+    "trustedSiteUrl" : "https://d.bablic.com/snippet/64671fecfbddb900014c1ced.js",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "708069de-4911-415c-94ae-66785c2d98a7",
+    "isActive" : true,
+    "trustedSiteName" : "d.bablic.com1",
+    "trustedSiteUrl" : "https://d.bablic.com/snippet/638dbca73c5902000160fdbc.js",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "5b78a395-9c7a-4af3-9659-ebb0300fcaf4",
+    "isActive" : true,
+    "trustedSiteName" : "bablic",
+    "trustedSiteUrl" : "https://www.bablic.com/",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "5efbff0b-27d6-4203-8afa-28e02b91d803",
+    "isActive" : true,
+    "trustedSiteName" : "ISOC Images",
+    "trustedSiteUrl" : "https://amsimages.internetsociety.org/",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "cb4c94b0-83bd-47d8-9000-6ec8fb740f5d",
+    "isActive" : true,
+    "trustedSiteName" : "www.google-analytics.com",
+    "trustedSiteUrl" : "https://www.google-analytics.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "724255a1-2388-4f87-8e51-2dbdb3db3444",
+    "isActive" : true,
+    "trustedSiteName" : "stats.g.doubleclick.net",
+    "trustedSiteUrl" : "https://stats.g.doubleclick.net",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "bfc13e5a-578b-4075-8e26-d6728187c8a5",
+    "isActive" : true,
+    "trustedSiteName" : "www.googletagmanager.com",
+    "trustedSiteUrl" : "https://www.googletagmanager.com/gtag/js",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "531ade29-f819-4204-b0bf-835e867974dc",
+    "isActive" : true,
+    "trustedSiteName" : "internet Society org",
+    "trustedSiteUrl" : "https://www.internetsociety.org",
+    "type" : "trustedSitesForScripts"
+  } ],
+  "type" : "site"
+}

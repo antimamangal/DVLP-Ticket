@@ -1,0 +1,125 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "f8c1394e-6e4c-4219-9af4-91082717c031",
+  "label" : "test",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "5206a60d-7512-49e7-a847-89e0b018f26d",
+          "columns" : [ {
+            "UUID" : "34751421-157e-4cd7-9a97-40e8b56732cc",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "5206a60d-7512-49e7-a847-89e0b018f26d",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "mcdm_15:BulkSendAudience",
+          "id" : "a1961943-917e-474b-a9c6-5e975c576184",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "designBodyForContent" : "description",
+            "designImageFlagForContent" : "",
+            "designListViewForContent" : "00BDn00000EVUhFMAX",
+            "designTitleForContent" : "name"
+          },
+          "componentName" : "mcdm_15:CampaignMarketplace",
+          "id" : "427b5e9b-9eae-48a7-88fa-eecf24b70487",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "designBodyForContent" : "mcdm_15__description__c",
+            "designImageFlagForContent" : true,
+            "designListViewForContent" : "",
+            "designTitleForContent" : "name"
+          },
+          "componentName" : "mcdm_15:QuickSendMarketplace",
+          "id" : "81dd6a40-051d-4dbe-b9b7-5d5ac1c30d49",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : { },
+          "componentName" : "mcdm_15:ImageUpload",
+          "id" : "f222d19e-00fe-4e60-8614-d9aa6b2c40bc",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "designContactMobileCustomField" : "Phone",
+            "designLeadMobileCustomField" : "Phone"
+          },
+          "componentName" : "mcdm_15:QuickSendAudience",
+          "id" : "5de4bf90-52b2-4d5a-8770-3364c649f811",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "designMobileCustomField" : "Phone"
+          },
+          "componentName" : "mcdm_15:QuickSend",
+          "id" : "8f53b92b-b8c4-43cf-a94b-2ec138f2edc2",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : { },
+          "componentName" : "mcdm_15:BulkSendAudience",
+          "id" : "45faa0be-433d-46fa-84d8-486a0edcbe30",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "34751421-157e-4cd7-9a97-40e8b56732cc",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "26f888bc-4c91-480b-be94-e67077ab76ef",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "test"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "c8f84f1a-d5a8-4056-9275-80107c6f2573",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "80497f76-413c-4634-b916-d381008a91d0",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-test"
+}

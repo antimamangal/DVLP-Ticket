@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Account_Contact_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+  AND(
+    NOT(ISBLANK(ISOC_Account__c)),
+    NOT(ISBLANK(ISOC_Contact__c))
+  ),
+  
+  AND(
+    ISBLANK(ISOC_Account__c),
+    ISBLANK(ISOC_Contact__c)
+  )
+)</errorConditionFormula>
+    <errorMessage>You can either select Account or Contact, Not both</errorMessage>
+</ValidationRule>

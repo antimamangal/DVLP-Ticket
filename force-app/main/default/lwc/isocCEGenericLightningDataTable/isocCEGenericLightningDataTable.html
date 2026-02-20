@@ -1,0 +1,40 @@
+<template>
+    <div class="slds-m-around_medium">
+        <template if:true={showSearch}>
+            <div class="slds-m-bottom_medium">
+                <lightning-input
+                    type="search"
+                    label="Search"
+                    placeholder="Search records..."
+                    onchange={handleSearch}
+                    class="slds-m-bottom_small"
+                ></lightning-input>
+            </div>
+        </template>
+
+        <lightning-datatable
+            key-field="Id"
+            data={tableData}
+            columns={columns}
+            onrowselection={handleRowSelection}
+            selected-rows={selectedRows}
+            hide-checkbox-column={enableRowSelection}
+        ></lightning-datatable>
+
+        <div class="slds-m-top_medium slds-align_absolute-center">
+            <lightning-button
+                label="Previous"
+                onclick={handlePrevious}
+                disabled={isPrevDisabled}
+            ></lightning-button>
+            <span class="slds-m-horizontal_medium">
+                Page {currentPage} of {totalPages}
+            </span>
+            <lightning-button
+                label="Next"
+                onclick={handleNext}
+                disabled={isNextDisabled}
+            ></lightning-button>
+        </div>
+    </div>
+</template>

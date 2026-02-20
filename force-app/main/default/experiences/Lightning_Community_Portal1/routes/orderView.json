@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "53ce4345-1829-4a2f-b5e4-911f4e4929a9",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Order_View",
+  "id" : "42fbfcc0-632c-408c-99ea-f496ff4e4de1",
+  "label" : "Order View",
+  "pageAccess" : "Public",
+  "routeType" : "custom-Order View",
+  "type" : "route",
+  "urlPrefix" : "order-view"
+}

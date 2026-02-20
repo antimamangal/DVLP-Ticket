@@ -1,0 +1,57 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "10528d22-1d18-4462-810e-96c5f0753a09",
+  "label" : "LT Event",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:ISOC_Event_Header",
+      "id" : "7aaa30ad-932f-4fd0-8c79-240d2453d8d6",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5c965d8d-b8b8-4e5a-8634-460a0fc1a440",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "disableRouting" : false,
+        "disableTheme" : true
+      },
+      "componentName" : "PagesApi:FontevaController",
+      "id" : "c4c5ea19-7800-4048-b48c-f4c56e60edeb",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "bf7be2bd-6cdd-4cf3-95fa-fc5491ad57cd",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "2aede1de-016c-41c5-8764-f489594e16a2",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "LT Event"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "1d4093cb-992f-4d43-97c9-0ea7fe9f8e41",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "89e706fe-addc-4653-8c3f-410f700c46c4",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-LT Event"
+}

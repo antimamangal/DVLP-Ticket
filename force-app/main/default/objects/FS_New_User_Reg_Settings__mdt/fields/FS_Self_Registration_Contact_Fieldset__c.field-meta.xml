@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Self_Registration_Contact_Fieldset__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Additional form to be displayed when the email entered falls into the Self Registration Bucket Account category.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Additional form to be displayed when the email entered falls into the Self Registration Bucket Account category.</inlineHelpText>
+    <label>Self Registration Contact Fieldset</label>
+    <length>100</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

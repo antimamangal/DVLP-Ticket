@@ -1,0 +1,17 @@
+<template>
+    <template if:true={actions}>
+        <div style="display: flex; gap: 8px;">
+            <template for:each={actions} for:item="action">
+                <lightning-button
+                    key={action.name}
+                    label={action.label}
+                    variant={action.variant}
+                    icon-name={action.iconName}
+                    onclick={handleButtonClick}
+                    data-action-name={action.name}
+                    style="flex: 1; min-width: 100px; white-space: nowrap;">
+                </lightning-button>
+            </template>
+        </div>
+    </template>
+</template>

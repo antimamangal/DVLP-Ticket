@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inactive_Calculated_Standing_Status__c</fullName>
+    <inlineHelpText>Calculated Standing Status is either &apos;In Good Standing&apos; or &apos;Pre-rejuvenation&apos;, and is based on the following:
+
+A) Chapters have to meet ALL 7 criteria (Mission-related Activities, Activity Plan shared, Pending member applications, Elections, Chapter web presence, Minimum number of members, and Up-to-date Documents) in order to be considered as a Chapter &quot;In Good Standing&quot;.
+
+B) If a chapter receives a value of False for one of the 7 criteria, the Calculated Standing Status will be “Pre-rejuvenation&quot;</inlineHelpText>
+    <label>Inactive: Calculated Standing Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>In Good Standing</fullName>
+                <default>false</default>
+                <label>In Good Standing</label>
+            </value>
+            <value>
+                <fullName>Pre-Rejuvenation</fullName>
+                <default>false</default>
+                <label>Pre-Rejuvenation</label>
+            </value>
+            <value>
+                <fullName>Rejuvenation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Rejuvenation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

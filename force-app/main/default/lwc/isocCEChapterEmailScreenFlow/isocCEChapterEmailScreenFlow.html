@@ -1,0 +1,586 @@
+<template>
+    <template if:true={isFirstScreen}>
+        <lightning-card title="Email" icon-name="utility:email">
+            <div class="slds-p-around_medium">
+                <div class="slds-grid slds-gutters">
+                    <div class="slds-col slds-size_1-of-2">
+                        <lightning-input name="FromEmail" disabled="true" type="email" label="From Email"
+                            value={fromEmail} onchange={handleInputChange}>
+                        </lightning-input>
+                    </div>
+                    <div class="slds-col slds-size_1-of-2">
+                        <lightning-input name="FromName" type="text" label="From Name" value={fromName}
+                            onchange={handleInputChange}>
+                        </lightning-input>
+                    </div>
+                </div>
+                <div class="slds-grid slds-gutters slds-m-top_medium">
+                    <div class="slds-col slds-size_1-of-2">
+                        <lightning-input name='Subject' type="text" label="Subject" value={subject}
+                            onchange={handleInputChange}>
+                        </lightning-input>
+                    </div>
+                    <div class="slds-col slds-size_1-of-2">
+                        <lightning-combobox name='EmailType' label="Email Type" value={emailType}
+                            options={emailTypeOptions} onchange={handleInputChange}>
+                        </lightning-combobox>
+                    </div>
+                </div>
+
+                <lightning-input type="email" name="ReplyTo" label="Reply To" value={replyTo}
+                    onchange={handleInputChange}>
+                </lightning-input>
+
+
+                <div class="instuctions-container">
+                    <!-- added by tom 10.10.25-->
+                    <!-- UAT: Converted to accordion, collapsed by default -->
+                    <lightning-accordion allow-multiple-sections-open active-section-name={activeSections}>
+                        <lightning-accordion-section name="mergeFields" label="Custom Variables">
+                            <div class="email-merge-container">
+                                <p>The following custom variables are available for use:</p>
+                                <ul>
+                                    <li><code>&#123;&#123;firstName&#125;&#125;</code> – First Name of the recipient
+                                    </li>
+                                    <li><code>&#123;&#123;lastName&#125;&#125;</code> – Surname / Last Name of the
+                                        recipient</li>
+                                    <li><code>&#123;&#123;recipientName&#125;&#125;</code> – Full Name of the recipient
+                                    </li>
+                                </ul>
+                                <p><strong>Example usage: </strong> <span class="example">Hello
+                                        <code>&#123;&#123;FirstName&#125;&#125;</code></span></p>
+                            </div>
+                        </lightning-accordion-section>
+                    </lightning-accordion>
+
+                    <!-- UAT: Commented out General / Attachments Instructions box
+                    <div class="attachment-instructions">
+                        <p class="title"><strong>General Instructions</strong></p>
+                        <p>Hyperlinks: when creating a hyperlink, please be sure to include the full path. Hyperlinks (embdded or otherwise) must begin with http:// or https://</p>
+                        <p>To add an image in the body of your email, simply select the Image icon in the editor / email composer. Please note the following: </p>
+                            <ul>
+                                <li>Images must be in the following formats: <b>jpg, jpeg, png, gif</b></li>
+                                <li>Resize your image to the ideal dimensions before adding it to the message</li>
+                                <li>Each image added to the body of the message must be <b>1 MB</b> or less in size</li>
+                                <li>All images added to the body of the message must be less than <b>4 MB</b> in total</li>
+                            </ul>
+                        <p class="title"><strong>Instructions for Attachments</strong></p>
+                        <p>To attach a file, simply select the Upload Files button. Please note that there is a <b>15 MB</b> limit for all files included in this email.</p>
+                        <p><b>Note:</b> If you need to include attachments larger than 15 MB, we recommend hosting the file using a cloud storage service, 
+                        <br>for example Google Drive or Drop Box. You can then include a hyperlink to the file your email.</p>
+                    </div>
+                    -->
+                </div>
+
+                <br>
+
+                <!-- Email Size Warning Banner -->
+
+                <template if:true={isOverSizeLimit}>
+                    <div class={sizeWarningClass}>
+                        <lightning-icon icon-name="utility:info" size="x-small" class="size-icon"></lightning-icon>
+                        <div class="size-content">
+                            <strong>⚠️ Email size limit exceeded!</strong>
+                            <template if:true={isInlineImagesOverLimit}>
+                                <p>Inline images: <strong>{inlineImagesSizeMBFormatted} MB</strong> (Maximum: 4 MB)</p>
+                                <p>Attachments: <strong>{attachmentsSizeMBFormatted} MB</strong> (Maximum: 15 MB)</p>
+                            </template>
+                            <template if:true={isTotalEmailOverLimit}>
+                                <p>Total email size: <strong>{totalEmailSizeMB} MB</strong> (Maximum: 19 MB)</p>
+                            </template>
+                            <p>Please reduce images or remove attachments before sending.</p>
+                        </div>
+                    </div>
+                </template>
+                <template if:true={isNearSizeLimit}>
+                    <div class={sizeWarningClass}>
+                        <lightning-icon icon-name="utility:info" size="x-small" class="size-icon"></lightning-icon>
+                        <div class="size-content">
+                            <template if:false={isOverSizeLimit}>
+                                <strong>⚠️ Approaching size limit</strong>
+                                <p>Total Email Size: <strong>{totalEmailSizeMB} MB</strong> of 19 MB maximum</p>
+                                <p>Inline images: <strong>{inlineImagesSizeMBFormatted} MB</strong> of 4 MB maximum</p>
+                                <p>Attachments: <strong>{attachmentsSizeMBFormatted} MB</strong> of 15 MB maximum</p>
+                            </template>
+                        </div>
+                    </div>
+                </template>
+
+
+                <br>
+
+
+                <!-- <lightning-input-rich-text value={htmlBody} label="HTML Body" onchange={handleRichTextInputBox} onblur={handleRichTextBlur} formats="font, bold, italic, underline, strike,
+                list, indent, align, link, clean,table, image, color, background, header" 
+                style="--slds-c-textarea-sizing-min-height:100px">                    
+                </lightning-input-rich-text> -->
+                <lightning-input-rich-text value={htmlBody} label="HTML Body" onchange={handleRichTextInputBox}
+                    onblur={handleRichTextBlur}
+                    formats="font, bold, italic, underline, strike, list, indent, align, link, clean, table, image, color, background, header, direction"
+                    direction={messageDirection} class={editorClass} style="--slds-c-textarea-sizing-min-height:300px">
+                </lightning-input-rich-text>
+
+                <!-- RTL Toggle - positioned bottom right -->
+                <div class="slds-grid slds-grid_align-end slds-m-top_small">
+                    <lightning-input type="toggle" label="RTL" name="rtlToggle" checked={isRTL}
+                        onchange={handleDirectionChange}>
+                    </lightning-input>
+                </div>
+                <br>
+
+
+
+                <!-- Display Uploaded Files -->
+                <!-- 
+            <ul class="slds-list_dotted">
+                <template for:each={uploadedFiles} for:item="file">
+                    <li key={file.name} class="slds-item">{file.name}</li>
+                </template>
+            </ul>
+
+            <lightning-file-upload 
+                label="Upload Files" 
+                multiple 
+                accept=".pdf,.docx,.jpg,.png,.txt,.ppt,.pptx,.xls,.xlsx,.csv,.gif"
+                onuploadfinished={handleUploadFinished} >
+            </lightning-file-upload>   -->
+
+                <c-isoc-c-e-cloud-storage-related-list object-api-name="ISOC_Chapter_Email__c" record-id={emailBatchId}
+                    oncancel={closeFileUploadModal} onuploadcomplete={handleCloudStorageUpload}
+                    onfiledeleted={handleCloudStorageDelete} onfilesloaded={handleFilesLoaded}>
+                </c-isoc-c-e-cloud-storage-related-list>
+
+
+                <br>
+                <!--<div class="slds-grid slds-justify_end" style="width: 100%;"> -->
+                <div class="slds-p-horizontal_medium slds-p-bottom_medium slds-grid slds-grid_align-end mobile-buttons">
+                    <button class="slds-button slds-button_neutral slds-m-right_small mobile-btn btn-save"
+                        onclick={handleSaveDraftEmail}>Save & Exit</button>
+                    <button class="slds-button slds-button_neutral slds-m-right_small mobile-btn btn-test"
+                        onclick={handleSendEmailToSelf}>Send Test To Self</button>
+                    <button class="slds-button slds-button_brand mobile-btn btn-next" onclick={handleNext}>Next</button>
+                </div>
+
+
+            </div>
+        </lightning-card>
+    </template>
+
+    <template if:true={isSecondScreen}>
+        <lightning-card title="Recipient & Delivery" icon-name="utility:groups">
+            <div>
+                <!-- commented out by tm 10.10.25 here
+.                <template if:true={isAudienceMember}>
+                    <!-tm here- <div class="slds-box slds-theme_alert-texture slds-m-around_medium">
+                        <p class="note-message">
+                            <span class="slds-text-title_bold">Note:</span> Promotional emails can only be sent to members who have opted-in to receive promotional emails from your chapter. 
+                            <span class="slds-text-title_bold"> (On by default) </span> 
+                            Of your <span class="number">{totalRecords}</span> number of members, 
+                            <span class="number">{totalOptOutMembers}</span> have opted-out and will not be included in this email.
+                        </p>
+                        
+                    </div> -tm 10.10 here->
+                    <p class="note-message">
+                            <span class="slds-text-title_bold">Note:</span> Promotional emails can only be sent to members who have opted-in to receive promotional emails from your chapter 
+                            <span class="slds-text-title_bold"> (On by default). </span> 
+                            Of your <span class="number">{totalRecords}</span> number of members, 
+                            <span class="number"> {totalOptOutMembers}</span> have opted-out and will not be included in this email.
+                        </p>
+                </template>
+                here-->
+
+                <!-- section added by tm 10.10.25 -->
+                <template lwc:if={isAudienceMember}>
+                    <p class="note-message">
+                        <span class="slds-text-title_bold">Note:</span> Promotional emails can only be sent to members
+                        who have opted-in to receive promotional emails from your chapter
+                        <span class="slds-text-title_bold"> (On by default). </span>
+                        Your Chapter has a total of <span class="number">{totalActiveMemberCount}</span> active members.
+                        Of this total,&nbsp;
+                        <a href="/leader/s/report/00OU8000002AwxdMAC/promotional-email-optout-list?queryScope=everything"
+                            target="_blank">
+                            <span class="number">{totalOptOutMembers}</span> have opted-out</a> and will not be included
+                        in this email. You can send promotional emails to a maximum of&nbsp;
+                        <span class="number">{totalRecordsForPromotional}</span> members.
+                    </p>
+                </template>
+                <template lwc:elseif={isAudienceMemberTransactional}>
+                    <p class="note-message">
+                        <span class="slds-text-title_bold">Note:</span> Your Chapter has a total of&nbsp;
+                        <span class="number">{totalActiveMemberCount}</span> active members. You can send transactional
+                        emails to a maximum of&nbsp;
+                        <span class="number">{totalRecords}</span> members.
+                    </p>
+                </template>
+                <template lwc:else>
+                    <p class="note-message">
+                        <span class="slds-text-title_bold">Note:</span> Your Chapter has a total of&nbsp;
+                        <span class="number">{totalApplicantRecords}</span> applicants with pending group applications.
+                        You can send transactional emails to a maximum of&nbsp;
+                        <span class="number">{totalApplicantRecords}</span> applicants.
+                    </p>
+                </template>
+
+                <div class="c-container">
+                    <lightning-layout multiple-rows>
+                        <lightning-layout-item padding="around-small" size="12">
+                            <!--<div style="display: flex; align-items: center;">
+                                    <label for="status" style="margin-right: 50px;margin-top: 18px;font-weight:bold;">Audience</label>
+                                    <lightning-combobox style="width: 200px;"
+                                        name="recipientSelection"
+                                        value={audienceSelected}
+                                        options={audience}
+                                        onchange={handleAudienceSelectionChange}
+                                        placeholder="Select">
+                                    </lightning-combobox>
+                                </div> -->
+                            <div style="display: flex; flex-direction: column;">
+                                <label for="status" style="font-weight: bold;">
+                                    Audience
+                                </label>
+                                <lightning-combobox style="width: 250px; margin-top: -18px;" name="recipientSelection"
+                                    value={audienceSelected} options={audience} onchange={handleAudienceSelectionChange}
+                                    placeholder="Select">
+                                </lightning-combobox>
+                            </div>
+
+                        </lightning-layout-item>
+                        <lightning-layout-item padding="around-small" size="2">
+                            <div style="display: flex; flex-direction: column;">
+                                <label for="status" style="margin-right: 25px;font-weight:bold;">Select Recipients
+                                </label>
+                                <lightning-combobox style="width: 250px; margin-top: -18px;" name="recipientSelection"
+                                    value={recipientSelection} options={recipientOptions}
+                                    onchange={handleRecipientSelectionChange} placeholder="Select">
+                                </lightning-combobox>
+                            </div>
+                        </lightning-layout-item>
+                        <!-- // Search Recipients // -->
+                        <lightning-layout-item padding="around-small" size="4">
+                            <div style="display: flex; flex-direction: column;">
+                                <label for="searchRecipients" style="font-weight:bold;">Search
+                                    Recipients
+                                </label>
+                                <lightning-input class="no-custom-height" style="margin-top: -18px;" type="search"
+                                    placeholder="Search name" onchange={handleSearch}></lightning-input>
+                            </div>
+                        </lightning-layout-item>
+
+                        <lightning-layout-item padding="around-small" size="6">
+                            <div class="slds-grid slds-grid_vertical-align-end slds-gutters">
+                                <div class="slds-col slds-size_1-of-2">
+                                    <div style="display: flex; flex-direction: column;">
+                                        <label class="slds-form-element__label" style="visibility: hidden;">Load Saved
+                                            List</label>
+                                        <lightning-button label="Load Saved List" onclick={openLoadListModal}
+                                            disabled={isLoadListDisabled} variant="neutral"
+                                            icon-name="utility:download"></lightning-button>
+                                    </div>
+                                </div>
+                                <div class="slds-col slds-size_1-of-2">
+                                    <div style="display: flex; flex-direction: column;">
+                                        <label class="slds-form-element__label" style="visibility: hidden;">Save
+                                            Selection as List</label>
+                                        <lightning-button label="Save Selection as List" onclick={openSaveListModal}
+                                            disabled={disableSaveListButton}
+                                            icon-name="utility:save"></lightning-button>
+                                    </div>
+                                </div>
+                            </div>
+                        </lightning-layout-item>
+                    </lightning-layout>
+                    <!-- Save/Load List Section -->
+
+                </div>
+
+                <!-- Save List Modal -->
+                <template if:true={isSaveListModalOpen}>
+                    <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+                        <div class="slds-modal__container">
+                            <header class="slds-modal__header">
+                                <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse"
+                                    title="Close" onclick={closeSaveListModal}>
+                                    <lightning-icon icon-name="utility:close" alternative-text="close" variant="inverse"
+                                        size="small"></lightning-icon>
+                                    <span class="slds-assistive-text">Close</span>
+                                </button>
+                                <h2 class="slds-text-heading_medium slds-hyphenate">Save Recipient List</h2>
+                            </header>
+                            <div class="slds-modal__content slds-p-around_medium">
+                                <lightning-input label="List Name" value={newListName}
+                                    onchange={handleNewListNameChange} required></lightning-input>
+                                <lightning-textarea label="Description" value={newListDescription}
+                                    onchange={handleNewListDescriptionChange}></lightning-textarea>
+                            </div>
+                            <footer class="slds-modal__footer">
+                                <lightning-button label="Cancel" onclick={closeSaveListModal}></lightning-button>
+                                <lightning-button variant="brand" label="Save" onclick={handleSaveList}
+                                    class="slds-m-left_small"></lightning-button>
+                            </footer>
+                        </div>
+                    </section>
+                    <div class="slds-backdrop slds-backdrop_open"></div>
+                </template>
+
+                <!-- Load List Modal -->
+                <template if:true={isLoadListModalOpen}>
+                    <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open slds-modal_large">
+                        <div class="slds-modal__container">
+                            <header class="slds-modal__header">
+                                <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse"
+                                    title="Close" onclick={closeLoadListModal}>
+                                    <lightning-icon icon-name="utility:close" alternative-text="close" variant="inverse"
+                                        size="small"></lightning-icon>
+                                    <span class="slds-assistive-text">Close</span>
+                                </button>
+                                <h2 class="slds-text-heading_medium slds-hyphenate">Load Saved Recipient List</h2>
+                            </header>
+                            <div class="slds-modal__content slds-p-around_medium">
+                                <div class="slds-grid slds-gutters slds-var-m-bottom_medium">
+                                    <div class="slds-col">
+                                        <lightning-combobox name="savedList" label="Select Saved List"
+                                            value={selectedListId} options={savedListOptions}
+                                            onchange={handleLoadListSelectionChange}
+                                            placeholder="Select a list to load..."></lightning-combobox>
+                                    </div>
+                                </div>
+
+                                <!-- Member Preview Table -->
+                                <template if:true={isLoadingPreview}>
+                                    <div style="height: 100px; position:relative;">
+                                        <lightning-spinner alternative-text="Loading preview..." size="medium">
+                                        </lightning-spinner>
+                                    </div>
+                                </template>
+                                <template if:false={isLoadingPreview}>
+                                    <div if:true={previewContacts} style="height: 300px;">
+                                        <lightning-datatable key-field="id" data={previewContacts}
+                                            columns={previewColumns} hide-checkbox-column="true">
+                                        </lightning-datatable>
+                                    </div>
+                                    <div if:false={previewContacts}
+                                        class="slds-text-align_center slds-text-color_weak slds-var-p-around_medium">
+                                        <p>Select a list to preview its members.</p>
+                                    </div>
+                                </template>
+                            </div>
+                            <footer class="slds-modal__footer">
+                                <lightning-button label="Cancel" onclick={closeLoadListModal}></lightning-button>
+                                <lightning-button label="Load List" variant="brand" onclick={handleApplyLoadList}
+                                    disabled={isLoadButtonDisabled} class="slds-var-m-left_small"></lightning-button>
+                            </footer>
+                        </div>
+                    </section>
+                    <div class="slds-backdrop slds-backdrop_open"></div>
+                </template>
+
+                <template if:true={contacts}>
+                    <div>
+                        <template if:true={showSearch}>
+                            <div class="slds-m-bottom_medium">
+                                <lightning-input type="search" label="Search" placeholder="Search members..."
+                                    onchange={handleSearch} class="slds-m-bottom_small"></lightning-input>
+                            </div>
+                        </template>
+                        <template if:true={isLoadingContacts}>
+                            <lightning-spinner alternative-text="Loading recipients..."
+                                size="medium"></lightning-spinner>
+                        </template>
+                        <lightning-datatable class="my-custom-datatable" data-id="table" key-field="Id" data={contacts}
+                            columns={columns} onsort={handleSort} sorted-by={sortedBy} sorted-direction={sortDirection}
+                            onrowselection={handleRowSelection} selected-rows={selectedRows}>
+                        </lightning-datatable>
+                        <br>
+                        <div class="pagination slds-m-top_medium slds-align_absolute-center">
+                            <lightning-button label="Previous" onclick={handlePreviousPage}></lightning-button>
+                            <span class="slds-m-horizontal_medium">Page {currentPage} of {totalPages}</span>
+                            <lightning-button label="Next" onclick={handleNextPage}></lightning-button>
+                        </div>
+                    </div>
+                </template>
+
+                <br>
+
+                <template if:true={isScheduled}>
+                    <div class="slds-grid slds-gutters slds-m-top_medium">
+                        <!-- Scheduled Date -->
+                        <div class="slds-col slds-size_1-of-2">
+                            <lightning-input name="ScheduledDate" type="date" label="Scheduled Date"
+                                value={scheduledDate} onchange={handleInputChange}>
+                            </lightning-input>
+                        </div>
+
+                        <!-- Scheduled Time -->
+                        <div class="slds-col slds-size_1-of-2">
+                            <lightning-input name="ScheduledTime" type="time" label="Scheduled Time"
+                                value={scheduledTime} onchange={handleInputChange}>
+                            </lightning-input>
+                        </div>
+                    </div>
+                </template>
+
+                <!-- <div class="slds-p-horizontal_medium slds-p-bottom_medium slds-grid slds-grid_align-end">
+                    <lightning-button 
+                        variant="brand" 
+                        label="Back" 
+                        onclick={handlePrevious} class="slds-m-right_small">
+                    </lightning-button>
+                    <lightning-button 
+                        variant="brand" 
+                        label="Next" 
+                        onclick={handleNext} class="slds-m-right_small">
+                    </lightning-button>
+                </div> -->
+
+                <div class="slds-p-horizontal_medium slds-p-bottom_medium slds-grid slds-grid_align-end mobile-buttons">
+                    <button class="slds-button slds-button_neutral slds-m-right_small mobile-btn btn-back"
+                        onclick={handlePrevious}>Back</button>
+                    <button class="slds-button slds-button_brand slds-m-right_small mobile-btn btn-next"
+                        onclick={handleNext}>Next</button>
+                </div>
+
+            </div>
+        </lightning-card>
+    </template>
+
+    <template if:true={isThirdScreen}>
+        <!-- Screen 3: Summary -->
+        <div class="slds-p-around_medium" style="top:-10px">
+            <lightning-card title="Summary">
+                <!-- commented out by tm 10.10.25
+                <div class="slds-grid slds-gutters">
+                    <div class="slds-col slds-size_1-of-2">
+                        <lightning-input name="FromName" 
+                            type="text" 
+                            label="From Name" 
+                            value={fromName} disabled="true">
+                        </lightning-input>
+                    </div>
+                    <div class="slds-col slds-size_1-of-2">
+                        <lightning-input type="email" name="ReplyTo" label="Reply To" value={replyTo} disabled="true">                    
+                        </lightning-input>   
+                    </div>
+                </div> 
+                
+                <lightning-input name='Subject' disabled="true" 
+                            type="text" 
+                            label="Subject" 
+                            value={subject} 
+                            onchange={handleInputChange}>
+                </lightning-input>
+                <br>
+                <lightning-input-rich-text disabled="true" name="HTMLBody" label="HTML Body" value={htmlBody} onchange={handleInputChange} >
+                    <lightning-rich-text-toolbar-button-group
+                        slot="toolbar"
+                        aria-label="Sample Button Group">                        
+                    </lightning-rich-text-toolbar-button-group>
+                </lightning-input-rich-text>
+                <br>
+                -->
+
+                <!-- modifications made by tm 10.10.25 -->
+                <br>
+                <p><b>From Name:</b> {fromName}</p>
+                <p><b>Reply To:</b> {replyTo}</p>
+                <p><b>Subject:</b> {subject}</p>
+                <p><b>Email Type:</b> {emailType}</p>
+                <p><b>Email Message Body:</b><br></p>
+                <lightning-input-rich-text disabled="true" value={htmlBody} label="HTML Body"
+                    direction={messageDirection} class={editorClass} style="--slds-c-textarea-sizing-min-height:100px">
+                </lightning-input-rich-text>
+
+                <p><b>Attachments:</b> {attachmentCount}</p>
+                <p><b>Final Recipient Count:</b> {calculateTotalRecipientCount} </p>
+                <!--<template if:true={isAllRecepientSelected}>
+                    <p>Will be sent to {totalRecepientRecords} members</p>
+                </template>
+                <template if:false={isAllRecepientSelected}>
+                    <p>Will be sent to {calculateTotalRecipientCount} members</p>
+                </template>
+
+                <template if:false={isOptOutExist}>
+                    <p>{totalOptOutMembers} members are excluded as they have opted out of promotional emails</p>
+                </template>   -->
+
+                <!--<p><strong>Scheduled:</strong> 
+                    <template if:true={isScheduled}>
+                        Yes (Date: {scheduledDate}, Time: {scheduledTime})
+                    </template>
+                    <template if:false={isScheduled}>
+                        No (Send Now)
+                    </template>
+                </p> -->
+
+            </lightning-card>
+            <!-- Buttons -->
+            <!-- <div class="slds-p-horizontal_medium slds-p-bottom_medium slds-grid slds-grid_align-end">
+                <lightning-button 
+                    variant="brand" 
+                    label="Back" 
+                    onclick={handlePrevious} 
+                    class="slds-m-right_small">
+                </lightning-button>
+                <lightning-button 
+                    variant="neutral" 
+                    label="Preview Email" 
+                    icon-name="utility:preview"
+                    onclick={handleShowPreview} 
+                    class="slds-m-right_small">
+                </lightning-button>
+                <lightning-button 
+                    variant="brand" 
+                    label="Send" 
+                    onclick={handleFinish} 
+                    class="slds-m-right_small">
+                </lightning-button>
+            </div> -->
+
+            <div class="slds-p-horizontal_medium slds-p-bottom_medium slds-grid slds-grid_align-end mobile-buttons">
+                <button class="slds-button slds-button_neutral slds-m-right_small mobile-btn btn-back"
+                    onclick={handlePrevious}>Back</button>
+                <button class="slds-button slds-button_neutral slds-m-right_small mobile-btn btn-preview"
+                    onclick={handleShowPreview}>Preview Email</button>
+                <button class="slds-button slds-button_brand slds-m-right_small mobile-btn btn-send"
+                    onclick={handleFinalSend}>Send</button>
+            </div>
+
+        </div>
+    </template>
+
+    <!-- Spinner Overlay -->
+    <template if:true={showSpinner}>
+        <div class="spinner-overlay">
+            <div class="spinner-container">
+                <lightning-spinner alternative-text="Processing..." size="large"></lightning-spinner>
+            </div>
+        </div>
+    </template>
+
+    <!-- UAT: Email Preview Modal -->
+    <template if:true={showPreviewModal}>
+        <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="preview-modal-heading"
+            class="slds-modal slds-fade-in-open slds-modal_large"
+            style="display: flex; align-items: center; justify-content: center;">
+            <div class="slds-modal__container preview-modal-container">
+                <header class="slds-modal__header slds-p-around_x-small">
+                    <h2 id="preview-modal-heading" class="slds-text-heading_small slds-text-title_bold">Email Preview
+                    </h2>
+                    <button class="slds-button slds-button_icon slds-modal__close preview-close-btn"
+                        onclick={handleClosePreview} aria-label="Close Email Preview">
+                        <lightning-icon icon-name="utility:close" alternative-text="Close"
+                            size="small"></lightning-icon>
+                    </button>
+                </header>
+                <div class="slds-modal__content slds-p-around_x-small" style="max-height: 80vh; overflow: auto;">
+                    <div class="email-preview-container" style="background: white;">
+                        <lightning-formatted-rich-text value={renderedPreview}></lightning-formatted-rich-text>
+                    </div>
+                </div>
+                <footer class="slds-modal__footer slds-p-around_x-small">
+                    <lightning-button label="Close" onclick={handleClosePreview}></lightning-button>
+                </footer>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open" style="background-color: rgba(0, 0, 0, 0.5);"></div>
+    </template>
+</template>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Change_Names_of_Members</fullName>
+    <active>false</active>
+    <description>This ensures that Community leaders cannot edit the names and email addresses of member records they have access to, but they can change theirs.</description>
+    <errorConditionFormula>AND (
+$Profile.Name &lt;&gt; &apos;System Administrator&apos;,
+AND (
+$Profile.Name &lt;&gt; &apos;Backup Administrator&apos;,
+AND (
+$Profile.Name &lt;&gt; &apos;ISOC Staff Profile&apos;,
+OR (
+ISCHANGED(FirstName),
+ISCHANGED(LastName),
+ISCHANGED(MiddleName),
+ISCHANGED(Salutation),
+ISCHANGED(CurrencyIsoCode),
+ISCHANGED(Email)
+),
+Id &lt;&gt; $User.ContactId
+)))</errorConditionFormula>
+    <errorMessage>You do not have permission to change the record, please contact your system administrator for assistance</errorMessage>
+</ValidationRule>

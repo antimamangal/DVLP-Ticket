@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "11ffa394-b2bc-4f97-97d3-373f9d6f3807",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Submit__c",
+  "id" : "292769bd-6d19-4fe6-ba0b-0a413d3528db",
+  "label" : "Submit",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-submit",
+  "type" : "route",
+  "urlPrefix" : "submit"
+}

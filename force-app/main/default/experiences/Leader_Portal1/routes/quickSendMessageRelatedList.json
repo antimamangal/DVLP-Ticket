@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "aec2a3da-4905-456b-8348-177c9ea5bafc",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Quick_Send_Message_Related_List__c",
+  "id" : "d1eaa787-83ec-4c44-8bae-0711f7f39598",
+  "label" : "Quick Send Message Related List",
+  "objectApiName" : "mcdm_15__QuickSendJourney__c",
+  "routeType" : "relatedlist-a3k",
+  "type" : "route",
+  "urlPrefix" : "quicksendjourney"
+}

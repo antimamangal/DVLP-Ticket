@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Grace_End_Date_Less_Than_End_Date</fullName>
+    <active>true</active>
+    <description>To prevent the CGM Term Grace Period End Date from being less than the CGM Term End Date</description>
+    <errorConditionFormula>FS_CGM_Term_Grace_Period_End_Date__c &lt; FS_CGM_Term_End_Date__c</errorConditionFormula>
+    <errorMessage>CGM Term Grace Period End Date cannot be before CGM Term End Date</errorMessage>
+</ValidationRule>

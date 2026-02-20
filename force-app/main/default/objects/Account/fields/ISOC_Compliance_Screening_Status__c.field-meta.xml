@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Compliance_Screening_Status__c</fullName>
+    <description>Tracks the account’s compliance screening status. Controlled by the Compliance Service (DaaS).</description>
+    <inlineHelpText>Tracks the account&apos;s compliance screening status. 
+[None] - Unknown status - Account can be engaged with. 
+[Pending] - Screening in progress - Account can be engaged with. 
+[Blocked] - Account should not be interacted with. 
+[Cleared] - Screening completed - Account can be engaged with.</inlineHelpText>
+    <label>Compliance Screening Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Pending</fullName>
+                <default>false</default>
+                <label>Pending</label>
+            </value>
+            <value>
+                <fullName>Blocked</fullName>
+                <default>false</default>
+                <label>Blocked</label>
+            </value>
+            <value>
+                <fullName>Cleared</fullName>
+                <default>false</default>
+                <label>Cleared</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

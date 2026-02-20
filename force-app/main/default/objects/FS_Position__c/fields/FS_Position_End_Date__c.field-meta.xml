@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Position_End_Date__c</fullName>
+    <deprecated>false</deprecated>
+    <description>End Date of this Position Record. Once this date has passed the active flag is unchecked on the Position record. Staff can manually update Is Active Flag if Position End Date = TODAY.</description>
+    <inlineHelpText>End Date of this Position Record. Once this date has passed the active flag is unchecked on the Position record. Staff can manually update Is Active Flag if Position End Date = TODAY.</inlineHelpText>
+    <label>Position End Date</label>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

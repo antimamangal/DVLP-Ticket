@@ -1,0 +1,11 @@
+{
+  "cmsSettings" : { },
+  "currentThemeId" : "d7b01c75-1916-4f9a-b5e9-d03c2c17e2de",
+  "headMarkup" : "<!-- Bablic -->    \n<script async src=\"//d.bablic.com/snippet/638dbca73c5902000160fdbc.js?version=3.9\"></script>\n<!--<script async src=\"//d.bablic.com/snippet/649200496049d0000122f187.js?version=3.9\"></script> -->\n\n<script>\n    \n    const downloadButtonRemover = setInterval( _ => {\n        const frame = document.querySelector('iframe');\n        if (frame) {\n        \tconst buttonList = frame.contentWindow.document.querySelectorAll('.slds-button');\n        \tif (buttonList) {\n            \tbuttonList.forEach (button => {\n                    if (button.innerText === 'Refresh') {\n                        button.style.borderRadius = 'var(--lwc-buttonBorderRadius,.25rem)';\n                        \n                        const parentElement = button.parentNode;\n                        parentElement.children[0].style.display = 'none';\n                    }\n            \t});\n        \t}\n        }\n\n    }, 500 );\n    \n</script>\n\n<style>\n        .communityManageConsole.uiMenuItem{\n        display: none;\n    }\n        .communityBuilder.uiMenuItem{\n        display: none;\n    }\n            .communitySetup.uiMenuItem{\n        display: none;\n    }\n\n\t/* Added by Tolu M. 10/03/24 to remove link to My Account page */\n    .myAccount.uiMenuItem{\n        display: none;\n    }\n</style>\n\n<!-- Added by Tolu M. 04/23/24 to prevent visualforce page on CG record from being clickable and taking users to an error page -->\n<style>\n.oneAlohaPage .mask {\n    display: none; }\n</style>",
+  "id" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "isLockerServiceEnabled" : true,
+  "isRelaxedCSPLevel" : true,
+  "label" : "main",
+  "templateName" : "PRM Community Template",
+  "type" : "appPage"
+}

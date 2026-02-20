@@ -1,0 +1,10 @@
+<template>
+    <template lwc:if={userInfo}>
+        <div class="homepage--width homepage--background slds-p-left_small slds-p-bottom_small slds-grid slds-grid_align-center">
+            <div class="homepage-content" lwc:dom="manual"></div>
+        </div>
+    </template>
+    <template lwc:else>
+        <lightning-spinner size="medium" alternative-text="Loading"></lightning-spinner>
+    </template>
+</template>

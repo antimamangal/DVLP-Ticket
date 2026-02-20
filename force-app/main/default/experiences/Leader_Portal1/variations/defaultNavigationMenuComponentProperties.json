@@ -1,0 +1,15 @@
+{
+  "componentVariants" : [ {
+    "id" : "35dcc415-8cac-4bb4-afcf-f3c04a1ccaa6",
+    "propertyOverrides" : {
+      "componentAttributes" : {
+        "NavigationMenuEditorRefresh" : "Comms_Officer"
+      }
+    },
+    "targetId" : "10d47cb2-0e47-4eb1-827e-2d49047feb98",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Default_Navigation_Menu_Component_Properties",
+  "id" : "f6c245c9-96be-4bfc-93ae-788f6da8938c",
+  "type" : "experienceVariation"
+}

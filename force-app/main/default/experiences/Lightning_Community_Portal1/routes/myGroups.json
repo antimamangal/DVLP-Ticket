@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "4296d0b6-e665-4891-a725-2701795f0d6f",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "My_Groups__c",
+  "id" : "7126ff57-9502-4e18-a3f5-bba6464fcc2f",
+  "label" : "My Groups",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-my-groups",
+  "type" : "route",
+  "urlPrefix" : "my-groups"
+}

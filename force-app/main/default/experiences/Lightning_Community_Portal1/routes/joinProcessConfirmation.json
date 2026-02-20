@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "fef7e2c0-b129-4fa3-b234-7b4a39d81491",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Join_Process_Confirmation__c",
+  "id" : "91bb71b4-08d4-4b29-8743-b4605723f396",
+  "label" : "Join Process Confirmation",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-join-process-confirmation",
+  "type" : "route",
+  "urlPrefix" : "join-process-confirmation"
+}

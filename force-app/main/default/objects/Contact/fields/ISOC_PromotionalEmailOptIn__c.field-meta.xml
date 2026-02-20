@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_PromotionalEmailOptIn__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Identifies if a contact has opted to receive promotional emails.</description>
+    <inlineHelpText>Check to consent to receive promotional emails from the Internet Society.</inlineHelpText>
+    <label>I consent to receive promotional emails</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DonorApi__Auto_Calculate_Current_Ask_Amount__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Default value for new contacts is true. When set to true the system will auto update the contact&apos;s current ask amount with the amount of the contact&apos;s last gift if the last gift amount is greater than 0.</description>
+    <inlineHelpText>Default value for new contacts is true. When set to true the system will auto update the contact&apos;s current ask amount with the amount of the contact&apos;s last gift if the last gift amount is greater than 0.</inlineHelpText>
+    <label>Auto Calculate Current Ask Amount</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "8840fcf8-d958-459d-992f-cf1828b60525",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Campaign_Member_Configuration_Detail__c",
+  "id" : "755ed1fc-9789-4f09-b719-f83551c48a84",
+  "label" : "Campaign Member Configuration Detail",
+  "objectApiName" : "et4ae5__Campaign_Member_Configuration__c",
+  "routeType" : "detail-a2q",
+  "type" : "route",
+  "urlPrefix" : "campaign-member-configuration"
+}

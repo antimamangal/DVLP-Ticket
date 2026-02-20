@@ -1,0 +1,46 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "7fb82db7-853a-472a-8f49-ec7e498d42f3",
+  "label" : "paymentstatus",
+  "regions" : [ {
+    "id" : "c679aa04-c869-42c8-9f4a-9c8366ca9202",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "FontevaPay:stripeOnlinePayment",
+      "id" : "802b17fc-0b7e-4c88-8182-fa153a99ac93",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9b69fef3-1b75-43b8-a9db-09d538a993af",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "46ff6f80-00b0-4b2f-91fa-ac542379dd72",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "paymentstatus"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "ee8839af-d042-4dfe-8ecd-1ea0ad40ff57",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5f53f519-f61e-481b-8238-c200a97ab727",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-paymentstatus"
+}

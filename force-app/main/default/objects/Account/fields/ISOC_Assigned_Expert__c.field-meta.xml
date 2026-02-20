@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Assigned_Expert__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Used to track the ISOC Insider assigned to each account, as part of the ISOC Insider Program managed by the OM team.</description>
+    <inlineHelpText>The ISOC Insider is an ISOC Expert on staff.</inlineHelpText>
+    <label>Assigned ISOC Expert</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>User.Email</field>
+            <operation>contains</operation>
+            <value>@isoc</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Accounts1</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

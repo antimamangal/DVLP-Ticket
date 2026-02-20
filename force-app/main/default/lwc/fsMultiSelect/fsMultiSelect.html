@@ -1,0 +1,53 @@
+<template>
+
+    <div class="slds-form-element">
+        <label lwc:if={showLabel} class={labelStyle} for="combobox-input-1">{label}</label>
+        <div class="slds-form-element__control">
+            <div class="slds-combobox_container">
+                <div  class={mainDivClass} aria-expanded="false" aria-haspopup="listbox" role="combobox">
+                    <div class="slds-combobox__form-element" role="none">
+                        <div onclick={handleClick} class="slds-input slds-combobox__input"
+                             id="combobox-div-1" aria-controls="listbox-id-1">
+                            <ul class="slds-listbox slds-listbox-my" role="listbox">
+                                <template if:false={isOpen}><div class="fs-input_faux">{hintText}</div></template>
+                                <template for:each={selectedPills} for:item="pill">
+                                    <li class="slds-listbox-item slds-m-right_small" role="presentation" key={pill.value}>
+                                        <span class="slds-pill" role="option" tabindex="0" >
+                                            <span class="slds-pill__label labelBorder" title={pill.label}>{pill.label}</span>
+                                            <lightning-icon size="xx-small" data-id={pill.value} class="slds-icon_container slds-pill__remove"
+                                                            title="Remove" icon-name="utility:close" onclick={deletePill}></lightning-icon>
+                                        </span>
+                                    </li>
+                                </template>
+                                <div>
+                                    <input value={inputValue} size={inputSize} onkeyup={handleSearch} type="text" id="combobox-input-1" autocomplete="off" role="textbox">
+                                </div>
+                            </ul>
+                        </div>
+
+                        <!-- slds-hide -->
+
+                    </div>
+                    <template if:true={optionValuesState.length}>
+                        <div class={dropdownOuterStyle}  role="listbox">
+
+                            <ul class="slds-listbox slds-listbox_vertical slds-dropdown slds-dropdown_fluid slds-dropdown_length-7">
+
+                                <template for:each={optionValuesState} for:item="option">
+                                    <li class="slds-listbox__item" key={option} onmousedown={selectHandler} data-id={option.value}>
+                                        <div class="slds-media slds-listbox__option slds-listbox__option_plain slds-media_small" role="option">
+                                            <span class="slds-media__body">
+                                                <span class="slds-truncate-my slds-p-left_small no-selection" title={option.label}>{option.label}</span>
+                                            </span>
+                                        </div>
+                                    </li>
+                                </template>
+                            </ul>
+                        </div>
+                    </template>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</template>

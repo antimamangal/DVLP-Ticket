@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>United Nations (UN)</fullName>
+        <default>false</default>
+        <label>United Nations (UN)</label>
+    </customValue>
+    <customValue>
+        <fullName>International Telecommunications Union (ITU)</fullName>
+        <default>false</default>
+        <label>International Telecommunications Union (ITU)</label>
+    </customValue>
+    <customValue>
+        <fullName>Organisation for Economic Co-operation and Development (OECD)</fullName>
+        <default>false</default>
+        <label>Organisation for Economic Co-operation and Development (OECD)</label>
+    </customValue>
+    <customValue>
+        <fullName>European Union (EU)</fullName>
+        <default>false</default>
+        <label>European Union (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>ICANN</fullName>
+        <default>false</default>
+        <label>ICANN</label>
+    </customValue>
+    <customValue>
+        <fullName>Not applicable</fullName>
+        <default>false</default>
+        <label>Not applicable</label>
+    </customValue>
+    <masterLabel>International Fora List</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

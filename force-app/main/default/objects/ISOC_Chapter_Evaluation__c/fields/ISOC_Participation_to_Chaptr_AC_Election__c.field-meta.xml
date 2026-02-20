@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Participation_to_Chaptr_AC_Election__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>This box is checked if the Chapter participated in the annual Chapters Advisory Council (ChAC) Steering Committee elections, as verified by the final voter report provided by ISOC’s IT Team. [Note: Voting ballots are sent to each Chapter’s ChAC Representative. If a Chapter has not appointed a ChAC Rep, it cannot vote. A ChAC Rep can be appointed at any time.]</inlineHelpText>
+    <label>Participation to Chapter ChAC Election</label>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,98 @@
+<template>
+    <template lwc:if={isLoading}>
+        <lightning-spinner size="medium"></lightning-spinner>
+    </template>
+
+    <template lwc:if={joinProcessResult}>
+        <div class="slds-grid slds-grid_align-center slds-m-top_large">
+            <div class="slds-box slds-p-around_medium slds-size_1-of-3">
+                <div class="slds-size_1-of-1 slds-grid slds-grid_align-center">
+                    <img class="slds-size_1-of-2"
+                         src={joinProcessResult.CommunityGroup.ImageUrl}
+                         alt={joinProcessResult.CommunityGroup.Name}/>
+                </div>
+
+                <div class="slds-m-top_medium">
+                    <template lwc:if={joinProcessResult.CommunityGroup.IsMember}>
+                        <p class="slds-text-heading_small"> {label_ISOC_Join_Process_Already_Member} </p>
+
+                        <template lwc:if={joinProcessResult.CommunityGroup.HasChatterGroup}>
+                            <a class="fs-href slds-text-heading_small" href={groupUrl}> {label.ISOC_Join_Process_Click_to_Access_Group}  </a>
+                        </template>
+                        <template lwc:else>
+                            <a class="fs-href slds-text-heading_small" href="/s/#/profile/roster/a3XDn000000RJwAMAW"> {label.ISOC_Join_Process_See_List_of_Being_Member}  </a>
+                        </template>
+                    </template>
+                    <template lwc:elseif={doesNotMatchCountry}>
+                        <p class="slds-text-heading_small">
+                            {label_ISOC_Join_Process_Not_Eligible}
+                        </p>
+                    </template>
+                    <template lwc:elseif={isNotGlobalMember}>
+                        <div class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center slds-m-top_medium">
+                            <lightning-input class="slds-p-right_small"
+                                             onchange={onGlobalMemberChanged}
+                                             checked="true"
+                                             type="checkbox"></lightning-input>
+                            <p class="slds-text-heading_small">
+                                {label_ISOC_Join_Process_Not_Global_Member}
+                            </p>
+                        </div>
+                    </template>
+                    <template lwc:elseif={joinProcessResult.CommunityGroup.HasPendingApplication}>
+                        <p class="slds-text-heading_small">
+                            {label_ISOC_Join_Process_Pending_Application}
+                        </p>
+                        <a href="/s/#/profile/roster/a3XDn000000RK96MAG" class="fs-href slds-text-heading_small">
+                            {label.ISOC_Join_Process_See_Application_Status}
+                        </a>
+                    </template>
+                    <template lwc:elseif={isTooManyGroupsMember}>
+                        <p class="slds-text-heading_small">
+                            {label_ISOC_Join_Process_Group_Limit_Exceeded}
+                        </p>
+                    </template>
+
+                    <template lwc:if={canBecomeMember}>
+                        <p class="slds-text-heading_small slds-m-top_medium"> {label.ISOC_Join_Process_Confirm_Join} {joinProcessResult.CommunityGroup.Name} </p>
+                    </template>
+                </div>
+
+                <div class="slds-m-top_medium">
+
+                    <template lwc:if={isRichTextMode}>
+                        <lightning-formatted-rich-text value={joinProcessResult.CommunityGroup.GroupInformation}>
+                        </lightning-formatted-rich-text>
+                    </template>
+                    <template lwc:elseif={isFieldSetMode}>
+                        <template for:each={fieldSetList} for:item="field">
+                            <p key={field.label}>
+                                <span class="fs-bold"> {field.label}: </span>
+                                {field.value}
+                            </p>
+                        </template>
+                    </template>
+
+                </div>
+
+                <div class="slds-grid slds-grid_align-end">
+                    <a href="/" role="button" class="fs-button--cursor slds-m-right_medium slds-p-top_xx-small slds-p-bottom_xx-small"> Cancel </a>
+
+                    <p role="button" class="fs-button--cursor fs-button fs-button--confirm slds-p-left_small slds-p-right_small slds-p-top_xx-small slds-p-bottom_xx-small"
+                       lwc:if={canBecomeMember} data-disabled={preventSubmit} onclick={onSubmit}> {label.ISOC_Join_Process_Submit} </p>
+                    <p role="button" class="fs-button--cursor fs-button fs-button--grayed-out slds-p-left_small slds-p-right_small slds-p-top_xx-small slds-p-bottom_xx-small"
+                       lwc:if={doesNotMatchCountry}> {label.ISOC_Join_Process_Not_Eligible_Button} </p>
+
+                    <p role="button" class="fs-button--cursor fs-button fs-button--grayed-out slds-p-left_small slds-p-right_small slds-p-top_xx-small slds-p-bottom_xx-small"
+                       lwc:if={isTooManyGroupsMember}> {label.ISOC_Join_Process_Group_Limit_Exceeded_Button} </p>
+
+                    <p role="button" class="fs-button--cursor fs-button fs-button--grayed-out slds-p-left_small slds-p-right_small slds-p-top_xx-small slds-p-bottom_xx-small"
+                       lwc:if={joinProcessResult.CommunityGroup.HasPendingApplication}> {label.ISOC_Join_Process_Pending_Application_Button} </p>
+                    <p role="button"
+                       class="fs-button--cursor fs-button fs-button--grayed-out slds-p-left_small slds-p-right_small slds-p-top_xx-small slds-p-bottom_xx-small"
+                       lwc:if={joinProcessResult.CommunityGroup.IsMember}> {label.ISOC_Join_Process_Already_Member_Button} </p>
+                </div>
+            </div>
+        </div>
+    </template>
+</template>

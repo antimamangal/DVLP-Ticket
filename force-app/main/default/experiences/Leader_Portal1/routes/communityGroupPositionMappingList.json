@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "77c0b267-3c81-4cae-961b-5a45a2f7254d",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Community_Group_Position_Mapping_List__c",
+  "id" : "c9d6faf1-5667-4989-a36c-f8f2adad5e8e",
+  "label" : "Community Group Position Mapping List",
+  "objectApiName" : "FS_Community_Group_Position_Mapping__mdt",
+  "routeType" : "list-m0K",
+  "type" : "route",
+  "urlPrefix" : "fs-community-group-position-mapping"
+}

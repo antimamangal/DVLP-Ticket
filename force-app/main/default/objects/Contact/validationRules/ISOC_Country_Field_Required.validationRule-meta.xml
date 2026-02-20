@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Country_Field_Required</fullName>
+    <active>true</active>
+    <description>Validate that the contacts Country field is not blank</description>
+    <errorConditionFormula>ISBLANK(MailingCountry)</errorConditionFormula>
+    <errorDisplayField>MailingCountry</errorDisplayField>
+    <errorMessage>Country is Required</errorMessage>
+</ValidationRule>

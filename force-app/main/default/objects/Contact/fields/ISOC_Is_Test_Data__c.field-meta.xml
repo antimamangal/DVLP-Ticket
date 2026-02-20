@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Is_Test_Data__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>This is to identify test data. All test data will be deleted before Go-live</inlineHelpText>
+    <label>Is Test Data</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

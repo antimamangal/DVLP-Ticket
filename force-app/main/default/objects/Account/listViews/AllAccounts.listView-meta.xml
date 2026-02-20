@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AllAccounts</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.TYPE</columns>
+    <columns>ISOC_Engagement_Manager__c</columns>
+    <columns>OrderApi__Primary_Contact__c</columns>
+    <columns>ISOC_Region__c</columns>
+    <columns>ACCOUNT.ADDRESS1_CITY</columns>
+    <columns>ACCOUNT.ADDRESS1_STATE</columns>
+    <columns>ACCOUNT.ADDRESS1_COUNTRY</columns>
+    <columns>ACCOUNT.PHONE1</columns>
+    <columns>ISOC_Is_Test_Data__c</columns>
+    <columns>ISOC_Account_Type__c</columns>
+    <columns>ISOC_Legal_Name__c</columns>
+    <columns>ISOC_Billing_Notes__c</columns>
+    <columns>ISOC_PD_Team_Notes__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ISOC_Account_Type__c</field>
+        <operation>equals</operation>
+        <value>Chapter</value>
+    </filters>
+    <label>All Accounts</label>
+</ListView>

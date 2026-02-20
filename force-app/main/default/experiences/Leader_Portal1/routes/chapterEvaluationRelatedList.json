@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "6005b620-55f9-46ed-a655-44d8034eb987",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Chapter_Evaluation_Related_List__c",
+  "id" : "513ec6e4-0717-4e5e-baa9-d052a29b4da4",
+  "label" : "Chapter Evaluation Related List",
+  "objectApiName" : "ISOC_Chapter_Evaluation__c",
+  "routeType" : "relatedlist-a2b",
+  "type" : "route",
+  "urlPrefix" : "isoc-chapter-evaluation"
+}

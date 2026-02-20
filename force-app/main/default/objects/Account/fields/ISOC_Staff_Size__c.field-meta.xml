@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Staff_Size__c</fullName>
+    <description>Staff Size of Company</description>
+    <inlineHelpText>Staff Size of Company</inlineHelpText>
+    <label>Staff Size</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1 to 10</fullName>
+                <default>false</default>
+                <label>1 to 10</label>
+            </value>
+            <value>
+                <fullName>11 to 50</fullName>
+                <default>false</default>
+                <label>11 to 50</label>
+            </value>
+            <value>
+                <fullName>51 to 100</fullName>
+                <default>false</default>
+                <label>51 to 100</label>
+            </value>
+            <value>
+                <fullName>101 to 250</fullName>
+                <default>false</default>
+                <label>101 to 250</label>
+            </value>
+            <value>
+                <fullName>251 to 500</fullName>
+                <default>false</default>
+                <label>251 to 500</label>
+            </value>
+            <value>
+                <fullName>501 to 1000</fullName>
+                <default>false</default>
+                <label>501 to 1000</label>
+            </value>
+            <value>
+                <fullName>1001 to 2500</fullName>
+                <default>false</default>
+                <label>1001 to 2500</label>
+            </value>
+            <value>
+                <fullName>2501 to 5000</fullName>
+                <default>false</default>
+                <label>2501 to 5000</label>
+            </value>
+            <value>
+                <fullName>5000+</fullName>
+                <default>false</default>
+                <label>5000+</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

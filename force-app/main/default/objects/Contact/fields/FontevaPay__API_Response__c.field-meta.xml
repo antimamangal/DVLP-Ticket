@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FontevaPay__API_Response__c</fullName>
+    <deprecated>false</deprecated>
+    <description>This field can be used to store a wide range of data, such as JSON, error messages, log entries, or any other relevant textual content returned by API calls.</description>
+    <label>API Response</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>TextArea</type>
+</CustomField>

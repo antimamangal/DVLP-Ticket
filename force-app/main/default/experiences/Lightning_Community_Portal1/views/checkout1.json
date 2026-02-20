@@ -1,0 +1,56 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "347ebb8e-f217-4f6c-8007-defe43e61fd6",
+  "label" : "Checkout1",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "d356b4e8-cd52-4210-be7d-ad620faa9978",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "02217e5f-f0a5-4c8d-8009-2b4b558df5ea",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "defaultRoute" : "/store/checkout"
+      },
+      "componentName" : "LTE:PageContainer",
+      "id" : "dc10a6a2-064a-40ae-9ef2-3260c9efbef3",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ff6c921b-0ec6-404b-8930-961952cbf39e",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "1b1e4666-f200-412c-af56-e80a3548fc51",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Checkout1"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "97cabdbd-80fe-4633-85e8-889cd202c987",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "07c56e4d-c369-4967-a38a-cdad32fdbf9a",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-checkout"
+}

@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "90125d9d-b00a-44a3-a975-5a088741535b",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Dashboard_Related_List",
+  "id" : "5d1c5458-793b-4c47-b9d2-4b526e989d19",
+  "label" : "Dashboard Related List",
+  "routeType" : "relatedlist-01Z",
+  "type" : "route",
+  "urlPrefix" : "dashboard"
+}

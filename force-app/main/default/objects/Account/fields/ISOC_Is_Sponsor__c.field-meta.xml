@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Is_Sponsor__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Account is flagged as Sponsor</description>
+    <inlineHelpText>Account is flagged as Sponsor</inlineHelpText>
+    <label>Is Sponsor</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

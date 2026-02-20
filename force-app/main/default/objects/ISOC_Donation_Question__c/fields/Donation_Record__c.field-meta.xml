@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Donation_Record__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Donation Record</label>
+    <referenceTo>ISOC_Donation_Record__c</referenceTo>
+    <relationshipLabel>ISOC Donation Questions</relationshipLabel>
+    <relationshipName>ISOC_Donation_Questions</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,64 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "5b554d92-d7a5-42ab-9f67-05e73c89f21f",
+  "label" : "Error",
+  "regions" : [ {
+    "id" : "90da26fa-f191-4bc4-9e16-21fee2b2efd9",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><span style=\"color: rgb(0, 0, 0);\">Invalid Page</span></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "5e1345e9-d2f9-4fa8-9291-e007f53a1917",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f85f2cb8-3f6d-4d92-a51e-1192be1829d4",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "08d838b7-8cfc-406e-b33e-47debdceaa4a",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Error"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "2cf0cb93-5bd3-45a0-b5ca-051f8edbd11e",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "30fc2b0b-6719-4840-a9f7-c007eafa8f3f",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "32872eca-42f9-4ef5-919b-0e502b989440",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "89cd2e05-7ee6-40fe-bb1a-e246fe15cc15",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "id" : "b36fbbbc-89dd-466d-98e4-23d9055d11ab",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "error"
+}

@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "570cfe10-f91f-4037-83a0-1279e7f0557a",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Linked_Journey_List__c",
+  "id" : "4d29b084-bbda-477d-bdd3-8893cd23af5d",
+  "label" : "Linked Journey List",
+  "objectApiName" : "mcdm_15__MarketingCloudLinkedJourney__c",
+  "routeType" : "list-a3h",
+  "type" : "route",
+  "urlPrefix" : "marketingcloudlinkedjourney"
+}

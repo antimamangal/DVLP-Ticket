@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Amicus Program</fullName>
+        <default>false</default>
+        <label>Amicus Program</label>
+    </customValue>
+    <customValue>
+        <fullName>Awards</fullName>
+        <default>false</default>
+        <label>Awards</label>
+    </customValue>
+    <customValue>
+        <fullName>Chapters</fullName>
+        <default>false</default>
+        <label>Chapters</label>
+    </customValue>
+    <customValue>
+        <fullName>Community Networks</fullName>
+        <default>false</default>
+        <label>Community Networks</label>
+    </customValue>
+    <customValue>
+        <fullName>Encryption</fullName>
+        <default>false</default>
+        <label>Encryption</label>
+    </customValue>
+    <customValue>
+        <fullName>Fellowship</fullName>
+        <default>false</default>
+        <label>Fellowship</label>
+    </customValue>
+    <customValue>
+        <fullName>Fragmentation</fullName>
+        <default>false</default>
+        <label>Fragmentation</label>
+    </customValue>
+    <customValue>
+        <fullName>Infrastructure and Community Development</fullName>
+        <default>false</default>
+        <label>Infrastructure and Community Development</label>
+    </customValue>
+    <customValue>
+        <fullName>Internet Way of Networking</fullName>
+        <default>false</default>
+        <label>Internet Way of Networking</label>
+    </customValue>
+    <customValue>
+        <fullName>Leadership</fullName>
+        <default>false</default>
+        <label>Leadership</label>
+    </customValue>
+    <customValue>
+        <fullName>MANRS</fullName>
+        <default>false</default>
+        <label>MANRS</label>
+    </customValue>
+    <customValue>
+        <fullName>Measuring the Internet</fullName>
+        <default>false</default>
+        <label>Measuring the Internet</label>
+    </customValue>
+    <customValue>
+        <fullName>NDSS</fullName>
+        <default>false</default>
+        <label>NDSS</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <customValue>
+        <fullName>Peering Infrastructure</fullName>
+        <default>false</default>
+        <label>Peering Infrastructure</label>
+    </customValue>
+    <customValue>
+        <fullName>Technical Communities</fullName>
+        <default>false</default>
+        <label>Technical Communities</label>
+    </customValue>
+    <customValue>
+        <fullName>TeL</fullName>
+        <default>false</default>
+        <label>TeL</label>
+    </customValue>
+    <description>Current list of areas of interest</description>
+    <masterLabel>Areas of Interest</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

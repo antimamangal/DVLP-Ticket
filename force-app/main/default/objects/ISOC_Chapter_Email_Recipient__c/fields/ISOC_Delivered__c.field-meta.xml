@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Delivered__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates if the email outreach to the recipient was delivered.</description>
+    <inlineHelpText>Indicates if the email outreach to the recipient was delivered.</inlineHelpText>
+    <label>Delivered</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

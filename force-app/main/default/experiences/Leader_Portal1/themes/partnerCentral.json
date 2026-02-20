@@ -1,0 +1,153 @@
+{
+  "activeBrandingSetId" : "9d23c5b1-7a64-4e93-9bd9-438b20435744",
+  "customCSS" : ".menuList > ul > li:nth-child(2) {\n    display: none;\n}\n\n#pfmPortalContent {\n    z-index: 50;\n}\n\n.LTEFontevaPortalGroupListingLayout .pfm-group-listing-content {\n    position: static !important;\n}\n\n.cRosterManageComponent {\n    position: static !important;\n}\n\ndiv[part=\"input-container\"] > lightning-primitive-icon {\n    display: none;\n}\n\n.dataTable > tbody > tr > td > a {\n    display: block;\n    padding: 5px 10px;\n    background-color: var(--lwc-colorBackgroundButtonBrand,rgb(8, 88, 86));\n    color: white;\n    border-radius: 6px;\n    text-align: center;\n    -webkit-box-shadow: 0px 0px 5px 0px rgba(66, 68, 90, 0.45);\n    -moz-box-shadow: 0px 0px 5px 0px rgba(66, 68, 90, 0.45);\n    box-shadow: 0px 0px 5px 0px rgba(66, 68, 90, 0.45);\n}\n\n.salesforceIdentityLoginBody2 {\n    flex-direction: column;\n}\n\n.salesforceIdentityLoginBody2 .cFooterPanel {\n    position: static !important;\n}\n\n.salesforceIdentityLoginBody2 .cHeaderPanel {\n    position: static !important;\n}\n\n.LTEPortalAssets .no-custom-height .slds-input{\n    height:0px !important;\n}",
+  "developerName" : "prm",
+  "id" : "d7b01c75-1916-4f9a-b5e9-d03c2c17e2de",
+  "label" : "Partner Central",
+  "layouts" : {
+    "Inner" : "4fa888a8-0c3b-4fa4-8f5a-02c948ce8580",
+    "Login" : "3778132f-a6b3-468b-b3d2-d2fa5ed2b905",
+    "ServiceNotAvailable" : "b7edf4f2-9f74-45ca-939a-9a1859ad31bb"
+  },
+  "type" : "theme",
+  "views" : [ {
+    "componentAttributes" : { },
+    "componentName" : "salesforceIdentity:loginBody2",
+    "id" : "3778132f-a6b3-468b-b3d2-d2fa5ed2b905",
+    "label" : "Login",
+    "regions" : [ {
+      "components" : [ {
+        "componentAttributes" : { },
+        "componentName" : "c:FS_Header",
+        "id" : "9fd29377-09cd-4458-84f6-52a81749f07c",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "823d46b3-d22b-4adf-b666-6a5f6e3e28b2",
+      "regionName" : "header",
+      "type" : "region"
+    }, {
+      "id" : "8ef4b32a-1917-4b38-adc5-b86a148af3cb",
+      "regionName" : "content",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : { },
+        "componentName" : "c:FS_Footer",
+        "id" : "df22634a-d06c-4824-b1b1-c2bccef570d7",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "394521e3-cda1-4015-b18d-fe01f7af0485",
+      "regionName" : "footer",
+      "type" : "region"
+    } ],
+    "type" : "view"
+  }, {
+    "componentAttributes" : {
+      "IsDefaultHeaderHidden" : false,
+      "IsDefaultHeaderPositionFixed" : true,
+      "IsDefaultNotificationsHidden" : false,
+      "IsSearchBarHidden" : false,
+      "fixedPageWidth" : 1440,
+      "isPageWidthFixed" : true
+    },
+    "componentName" : "siteforce:prmBody",
+    "id" : "4fa888a8-0c3b-4fa4-8f5a-02c948ce8580",
+    "label" : "Default",
+    "regions" : [ {
+      "id" : "e43a110f-74ec-4efb-99c6-2bbc78b5ca02",
+      "regionName" : "customHeader",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "maxAutoCompleteResults" : 5,
+          "searchLabel" : "Search...",
+          "searchObjects" : ""
+        },
+        "componentName" : "forceCommunity:globalSearchInput",
+        "id" : "07a0ce06-0b90-4a67-9b55-df398ca50e65",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "2ce9e9ea-d7c9-4eca-aafd-db4115818954",
+      "regionName" : "search",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "accountManagementLabel" : "Account Management",
+          "communityBuilderLabel" : "Experience Builder",
+          "communitySetupLabel" : "Salesforce Setup",
+          "contactSupportLabel" : "Contact Support",
+          "filterName" : "MyCases",
+          "homeLabel" : "Home",
+          "includeContactSupport" : false,
+          "includeMessages" : false,
+          "loginLabel" : "Login",
+          "logoutLabel" : "Logout",
+          "myAccountLabel" : "My Account",
+          "showAccountManagement" : true,
+          "showUserSettings" : false,
+          "userSettingsLabel" : "My Settings",
+          "viewProfileLabel" : "My Profile"
+        },
+        "componentName" : "selfService:userProfileMenu",
+        "id" : "2a7fac89-407c-43b5-aa89-10e4242396cf",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "c50c4754-b2c6-4336-95ad-325d057a2ce8",
+      "regionName" : "profileMenu",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "NavigationMenuEditorRefresh" : "Default_Navigation1",
+          "hideAppLauncher" : true,
+          "hideHomeText" : true
+        },
+        "componentName" : "forceCommunity:globalNavigation",
+        "id" : "10d47cb2-0e47-4eb1-827e-2d49047feb98",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "66faadc1-1eb1-42e1-96bf-566effa32a40",
+      "regionName" : "navBar",
+      "type" : "region"
+    }, {
+      "id" : "1c2259fb-900a-40fd-861d-02b83cb7aece",
+      "regionName" : "customRegion",
+      "type" : "region"
+    }, {
+      "id" : "56d40550-0c63-475a-a371-03b6deac2ab2",
+      "regionName" : "footer",
+      "type" : "region"
+    } ],
+    "type" : "view"
+  }, {
+    "componentAttributes" : {
+      "fixedPageWidth" : 1170,
+      "headerBgColor" : "rgba(0, 0, 0, 0)",
+      "isHeaderPinned" : false,
+      "isHeroUnderHeader" : false,
+      "isPageWidthFixed" : true,
+      "showHeader" : true,
+      "showHero" : true
+    },
+    "componentName" : "siteforce:themeLayoutStarter",
+    "id" : "b7edf4f2-9f74-45ca-939a-9a1859ad31bb",
+    "label" : "ServiceNotAvailable",
+    "regions" : [ {
+      "id" : "fdce1f51-e431-44d9-a3c2-8955395df182",
+      "regionName" : "themeHeader",
+      "type" : "region"
+    }, {
+      "id" : "21310c37-c161-4e43-adb6-4c01b11f3f14",
+      "regionName" : "themeFooter",
+      "type" : "region"
+    } ],
+    "type" : "view"
+  } ]
+}

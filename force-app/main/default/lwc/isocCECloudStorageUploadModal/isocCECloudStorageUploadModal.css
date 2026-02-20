@@ -1,0 +1,297 @@
+/* OneDrive Upload Modal Component Styles */
+
+:host {
+    display: block;
+}
+
+/* Modal customizations */
+.slds-modal__container {
+    max-width: 50rem;
+    width: 90vw;
+}
+
+/* Upload dropzone styling */
+.upload-dropzone {
+    border: 2px dashed var(--slds-g-color-border-base-4);
+    border-radius: var(--slds-border-radius-medium);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.upload-dropzone:hover {
+    border-color: var(--slds-g-color-brand-base-60);
+    background-color: var(--slds-g-color-brand-base-95);
+}
+
+.upload-dropzone.drag-over {
+    border-color: var(--slds-g-color-brand-base-60);
+    background-color: var(--slds-g-color-brand-base-95);
+    transform: scale(1.02);
+}
+
+/* File list styling */
+.file-item {
+    transition: background-color 0.15s ease;
+}
+
+.file-item:hover {
+    background-color: var(--slds-g-color-neutral-base-95);
+}
+
+/* Progress bar customizations */
+.slds-progress-bar {
+    height: 0.25rem;
+}
+
+/* Upload status indicators */
+.upload-status {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.status-uploading {
+    color: var(--slds-g-color-brand-base-60);
+}
+
+.status-complete {
+    color: var(--slds-g-color-success-base-50);
+}
+
+.status-error {
+    color: var(--slds-g-color-error-base-50);
+}
+
+/* File icon styling */
+.file-icon {
+    flex-shrink: 0;
+}
+
+/* File extension badge styling */
+.file-icon-container {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ff9500;
+    border-radius: 0.25rem;
+    margin-right: 0.75rem;
+}
+
+.file-extension-badge {
+    color: white;
+    font-size: 0.625rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Upload progress container */
+.upload-progress-container {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* Validation error styling */
+.validation-errors {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* Scrollable file list */
+.file-list-container {
+    border: 1px solid var(--slds-g-color-border-base-4);
+    border-radius: var(--slds-border-radius-medium);
+    background-color: var(--slds-g-color-neutral-base-100);
+}
+
+/* File input hidden */
+.slds-hide {
+    display: none !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .slds-modal__container {
+        width: 95vw;
+        margin: 0.5rem;
+    }
+    
+    .upload-dropzone {
+        padding: 1rem;
+    }
+    
+    .slds-grid.slds-grid_align-spread {
+        display: block;
+    }
+    
+    .slds-col.slds-no-flex {
+        margin-top: 0.5rem;
+        text-align: right;
+    }
+}
+
+/* Animation for file additions */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-1rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.file-item {
+    animation: slideIn 0.3s ease-out;
+}
+
+/* Loading states */
+.uploading-overlay {
+    position: relative;
+}
+
+.uploading-overlay::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: var(--slds-border-radius-medium);
+    pointer-events: none;
+}
+
+/* Progress indicator styling */
+.progress-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-text {
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* Button states */
+.upload-button {
+    min-width: 8rem;
+}
+
+/* Drag and drop visual feedback */
+.drag-active .upload-dropzone {
+    border-color: var(--slds-g-color-brand-base-60);
+    background-color: var(--slds-g-color-brand-base-95);
+}
+
+/* File type constraints display */
+.constraints-info {
+    background-color: var(--slds-g-color-neutral-base-95);
+    border-radius: var(--slds-border-radius-medium);
+    padding: 0.75rem;
+    margin-top: 1rem;
+}
+
+/* Error message styling */
+.error-message {
+    word-break: break-word;
+}
+
+/* Success state */
+.upload-complete {
+    border-left: 3px solid var(--slds-g-color-success-base-50);
+    background-color: var(--slds-g-color-success-base-95);
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .upload-dropzone {
+        border-width: 3px;
+    }
+    
+    .file-item {
+        border: 1px solid var(--slds-g-color-border-base-1);
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .upload-dropzone,
+    .file-item {
+        transition: none;
+    }
+    
+    .upload-dropzone.drag-over {
+        transform: none;
+    }
+    
+    .file-item {
+        animation: none;
+    }
+}
+
+/* Focus management */
+.upload-dropzone:focus {
+    outline: 2px solid var(--slds-g-color-brand-base-60);
+    outline-offset: 2px;
+}
+
+/* Custom scrollbar */
+.slds-scrollable_y::-webkit-scrollbar {
+    width: 0.5rem;
+}
+
+.slds-scrollable_y::-webkit-scrollbar-track {
+    background: var(--slds-g-color-neutral-base-95);
+}
+
+.slds-scrollable_y::-webkit-scrollbar-thumb {
+    background: var(--slds-g-color-neutral-base-80);
+    border-radius: 0.25rem;
+}
+
+.slds-scrollable_y::-webkit-scrollbar-thumb:hover {
+    background: var(--slds-g-color-neutral-base-70);
+}
+
+/* Print styles */
+@media print {
+    .slds-modal,
+    .slds-backdrop {
+        display: none !important;
+    }
+}
+
+/* File Icon Badge Styling */
+.file-icon-container {
+    width: 2.5rem;      /* Increased size for better visibility */
+    height: 3rem;       /* Taller, more rectangular shape */
+    display: flex;
+    align-items: flex-end; /* Align text to the bottom */
+    justify-content: center;
+    background-color: #5496de; /* A standard blue for docs */
+    border-radius: 0.25rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Creates the "folded corner" effect */
+.file-icon-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-width: 0 0.75rem 0.75rem 0; /* Creates the triangle */
+    border-style: solid;
+    border-color: transparent transparent #a5c3e9; /* Lighter blue for the fold */
+}
+
+.file-extension-badge {
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding-bottom: 0.25rem; /* Lift text from the bottom edge */
+}

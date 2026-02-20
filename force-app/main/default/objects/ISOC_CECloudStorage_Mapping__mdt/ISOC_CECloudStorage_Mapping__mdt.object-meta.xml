@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Configuration for Cloud Storage integration per Salesforce object</description>
+    <label>ISOC Chapter Email CloudStorage Mapping</label>
+    <pluralLabel>ISOC Chapter Email CloudStorage Mappings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

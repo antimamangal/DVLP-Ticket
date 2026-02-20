@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Role__c</fullName>
+    <label>What action did they take?</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Attended</fullName>
+                <default>false</default>
+                <label>Attended</label>
+            </value>
+            <value>
+                <fullName>Endorsed/ Signed</fullName>
+                <default>false</default>
+                <label>Endorsed/ Signed</label>
+            </value>
+            <value>
+                <fullName>Directly contributed</fullName>
+                <default>false</default>
+                <label>Directly contributed</label>
+            </value>
+            <value>
+                <fullName>Lead/Hosted/Facilitated</fullName>
+                <default>false</default>
+                <label>Lead/Hosted/Facilitated</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

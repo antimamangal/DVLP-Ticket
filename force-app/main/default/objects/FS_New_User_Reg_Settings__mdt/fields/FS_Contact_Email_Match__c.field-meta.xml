@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Contact_Email_Match__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>If the field is checked you create the missing user for already existed contact. Otherwise, you continue through the join page</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>If the field is checked you create the missing user for already existed contact. Otherwise, you continue through the join page</inlineHelpText>
+    <label>Contact Email Match</label>
+    <type>Checkbox</type>
+</CustomField>

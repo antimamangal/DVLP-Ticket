@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>User_and_Department</fullName>
+    <columns>FULL_NAME</columns>
+    <columns>CORE.USERS.EMAIL</columns>
+    <columns>CORE.USERS.DEPARTMENT</columns>
+    <columns>Department__c</columns>
+    <columns>CORE.PROFILE.NAME</columns>
+    <columns>CORE.USERS.ACTIVE</columns>
+    <columns>IS_FROZEN</columns>
+    <columns>CORE.USERS.USERNAME</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>CORE.USERS.ACTIVE</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <filters>
+        <field>CORE.USERS.DEPARTMENT</field>
+        <operation>greaterThan</operation>
+        <value>A</value>
+    </filters>
+    <label>Active Users and Department</label>
+    <language>en_US</language>
+</ListView>

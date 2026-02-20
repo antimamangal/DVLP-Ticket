@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>livemode__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Test mode indicator.  true  for live mode donations,  false  for test mode donations.</description>
+    <inlineHelpText>Test mode indicator.  true  for live mode donations,  false  for test mode donations.</inlineHelpText>
+    <label>Live Mode</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

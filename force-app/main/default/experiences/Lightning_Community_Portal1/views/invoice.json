@@ -1,0 +1,112 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:InvoiceLayout1",
+  "dataProviders" : [ ],
+  "id" : "63dec448-ba6a-4d1a-bdfd-1c1603a719d5",
+  "label" : "Invoice",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementHeader",
+      "id" : "b7614d14-cce6-4636-8305-9e0e9034594f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "97ea5ffb-4811-4161-aa49-63788edf10de",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCompanyInfo",
+      "id" : "689e979a-0500-436d-a23a-a8bed16ffce7",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "2209e2ec-8338-4b28-aef9-2f011b9b4c83",
+    "regionName" : "companyInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCustomerInfo",
+      "id" : "15653a55-f02e-44a5-8506-7014a40cc18e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f34d1d22-ebe4-4843-a1f9-a72fc759d02e",
+    "regionName" : "customerInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementDataTable",
+      "id" : "3dafffcf-2e5b-46be-9490-855a81780c17",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a2ccc9fa-5623-40be-9eee-f71a5352d087",
+    "regionName" : "detail",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementMemo",
+      "id" : "7f99579c-f71c-4759-9749-08e2898e53f7",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0d977655-4899-44c0-a0ee-e5a1c57cb4cd",
+    "regionName" : "additionalInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementSummary",
+      "id" : "9b03fc29-d978-43c2-a261-e6a1805eaafc",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "412f7bdb-aea7-431f-a7b6-aee1ec157f82",
+    "regionName" : "summaryInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p><strong>Bank Information</strong></p><p>INTERNET SOCIETY</p><p>Account #: 240-328204.01F</p><p>IBAN: CH12 0024 0240 3282 0401 F</p><p>BIC: UBSWCHZHB0A</p><p>UBS SA</p><p>CasePostale</p><p>CH-1211 Geneva 2</p><p>Switzerland</p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "c04358e3-c92d-4776-b5ed-3b216d98851a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "05000e9c-67e2-4e16-8b7d-084cd4941e94",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Invoice"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "4029c2ea-a665-4038-8d7e-992c8d8a9e6b",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "befb426b-ef60-4e29-a927-f12d17410ef0",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Invoice"
+}

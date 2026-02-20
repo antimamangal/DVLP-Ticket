@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Email_Address_Change</fullName>
+    <active>true</active>
+    <description>Restrict the change of the Email Address field by Staff for Portal Users.</description>
+    <errorConditionFormula>AND (
+$Profile.Name &lt;&gt; &apos;System Administrator&apos;,
+$Profile.Name &lt;&gt; &apos;Backup Administrator&apos;,
+ISOC_Is_Portal_User__c = TRUE,
+OR (
+ISCHANGED( Email )
+))</errorConditionFormula>
+    <errorDisplayField>Email</errorDisplayField>
+    <errorMessage>You do not have permission to change the Email Address for a Community Portal User. Please see the note above and contact amshelp@isoc.org for system administrator assistance.</errorMessage>
+</ValidationRule>

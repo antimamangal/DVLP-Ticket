@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>ISOC_Evaluation_Period_Start_Date__c</columns>
+    <columns>ISOC_Evaluation_Period_End_Date__c</columns>
+    <columns>ISOC_Awards_Round__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Evaluation Rounds</label>
+</ListView>

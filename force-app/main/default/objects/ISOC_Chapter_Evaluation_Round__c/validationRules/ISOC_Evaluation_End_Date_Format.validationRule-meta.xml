@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Evaluation_End_Date_Format</fullName>
+    <active>true</active>
+    <description>Validates whether Evaluation End Date is in 12/31/YYYY format.</description>
+    <errorConditionFormula>OR(
+				DAY(ISOC_Evaluation_Period_End_Date__c)	&lt;&gt; 31,
+				MONTH(ISOC_Evaluation_Period_End_Date__c) &lt;&gt; 12
+)</errorConditionFormula>
+    <errorDisplayField>ISOC_Evaluation_Period_End_Date__c</errorDisplayField>
+    <errorMessage>Evaluation End Date should be in 12/31/YYYY format.</errorMessage>
+</ValidationRule>

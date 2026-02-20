@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Count_Mission_Related_Activities__c</fullName>
+    <description>Count of Chapter Activities where Date is in the Evaluation Start/End Date timeframe AND is Mission Related = TRUE. The Chapter Evaluation record is stamped on all the Chapter Activities that meet the criteria, and there are no data updates made to those Chapter Activities that make them no longer fit the criteria.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Count of Chapter Activities where Date is within the Evaluation Start/End Date timeframe AND is Mission Related = TRUE.</inlineHelpText>
+    <label>Count Mission Related Activities</label>
+    <precision>10</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

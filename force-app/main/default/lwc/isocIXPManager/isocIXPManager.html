@@ -1,0 +1,93 @@
+<template>
+    <lightning-card title="IXP Manager" icon-name="standard:education">
+        <div class="slds-p-around_medium">
+            
+            <div class="slds-m-bottom_large slds-text-align_center">
+                <lightning-button-group>
+                    <lightning-button label="Attach Existing IXP" name="attach" onclick={handleModeChange} variant={attachButtonVariant}></lightning-button>
+                    <lightning-button label="Create New IXP" name="create" onclick={handleModeChange} variant={createButtonVariant}></lightning-button>
+                </lightning-button-group>
+            </div>
+
+            <template if:true={isCreateMode}>
+                <lightning-record-edit-form
+                    object-api-name={objectApiName}
+                    onsuccess={handleSuccess}
+                    onsubmit={handleSubmit}
+                    onerror={handleError}>
+                    
+                    <lightning-messages></lightning-messages>
+
+                    <div class="slds-section slds-is-open">
+                        <h3 class="slds-section__title slds-theme_shade">
+                            <span class="slds-truncate slds-p-horizontal_small" title="Core Information">Core Information</span>
+                        </h3>
+                        <div class="slds-section__content slds-p-horizontal_small">
+                            <div class="slds-grid slds-wrap slds-gutters">
+                                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                    <lightning-input-field field-name="Name" required></lightning-input-field>
+                                    <lightning-input-field field-name="ISOC_Work_Engagement__c" value={parentRecordId}></lightning-input-field>
+                                    <lightning-input-field field-name="ISOC_Target_Audience__c"></lightning-input-field>
+                                    <lightning-input-field field-name="ISOC_Country__c"></lightning-input-field>
+                                </div>
+                                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                    <lightning-input-field field-name="OwnerId"></lightning-input-field>
+                                    <lightning-input-field field-name="ISOC_Organization__c"></lightning-input-field>
+                                    <lightning-input-field field-name="ISOC_Total_Grant_Amount__c"></lightning-input-field>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                  <div class="slds-m-top_medium slds-text-align_right">
+                        <lightning-button label="Cancel" onclick={handleReset}></lightning-button>
+
+                        <lightning-button 
+                            type="submit" 
+                            variant="brand" 
+                            label="Save & New" 
+                            class="slds-m-left_x-small" 
+                            name="saveandnew"
+                            onclick={handleClick}> 
+                        </lightning-button>
+                        
+                        <lightning-button 
+                            type="submit" 
+                            variant="brand" 
+                            label="Save" 
+                            class="slds-m-left_x-small" 
+                            name="save" 
+                            onclick={handleClick}>
+                        </lightning-button>
+                    </div>
+                </lightning-record-edit-form>
+            </template>
+
+            <template if:true={isAttachMode}>
+                <div class="slds-box slds-theme_default">
+                    <div class="slds-media slds-m-bottom_medium">
+                        <div class="slds-media__figure">
+                            <lightning-icon icon-name="utility:search" size="small"></lightning-icon>
+                        </div>
+                        <div class="slds-media__body">
+                            <p class="slds-text-heading_small">Link an existing record to this Engagement</p>
+                        </div>
+                    </div>
+                    
+                    <lightning-record-picker
+                        label="Select Internet Exchange Point"
+                        placeholder="Type to search..."
+                        object-api-name="ISOC_IXP__c"
+                        onchange={handleIXPSelection}
+                        required>
+                    </lightning-record-picker>
+
+                    <div class="slds-m-top_large slds-text-align_right">
+                        <lightning-button label="Cancel" onclick={handleReset} variant="neutral" class="slds-m-right_small"></lightning-button>
+                        <lightning-button label="Confirm Attachment" variant="brand" onclick={handleAttachSave} disabled={attachButtonDisabled}></lightning-button>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

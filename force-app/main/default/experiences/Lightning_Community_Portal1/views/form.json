@@ -1,0 +1,54 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:FontevaPortalPageLayout",
+  "dataProviders" : [ ],
+  "id" : "bf4ece29-e0cd-474a-9c6f-19ad8e4487dc",
+  "label" : "Form",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "f6c03973-ca4c-43f6-a0fb-a01b06370c6c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "de4543cc-fc75-4f4f-aaaa-60a35ed1bec9",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Form",
+      "id" : "4d2bdaa9-8247-4d69-aa13-a78bc9361e64",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "02da60fa-6a13-4d2e-9341-b96bd0a9aca7",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "cd4c27ed-00ee-4591-872a-4138f9a626d8",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Form"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "9bbd1099-7ec3-47cc-b69e-c5f0a8fa4cfd",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "96a854f2-f741-46d6-98e4-ecc9fde7da42",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Form"
+}

@@ -1,0 +1,290 @@
+/* OneDrive Preview Modal Component Styles */
+
+:host {
+    display: block;
+}
+
+/* Modal customizations */
+.slds-modal__container {
+    max-width: 95vw;    /* Set max-width to 95% of viewport width */
+    max-height: 95vh;   /* Set max-height to 95% of viewport height */
+    width: 95vw;        /* Set width to 95% of viewport width */
+    height: 98vh;       /* Set height to 95% of viewport height */
+}
+
+.slds-modal__content {
+    height: calc(98vh - 8rem); /* Subtract header and footer height */
+    overflow: hidden;
+}
+
+/* Preview container styling */
+.preview-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--slds-g-color-neutral-base-95);
+}
+
+/* Image preview styling */
+.image-preview {
+    padding: 1rem;
+}
+
+.preview-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: var(--slds-border-radius-medium);
+    box-shadow: var(--slds-shadow-drop-down);
+}
+
+/* PDF and document preview styling */
+.pdf-preview,
+.document-preview {
+    width: 100%;
+    height: 100%;
+}
+
+.preview-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: var(--slds-border-radius-medium);
+}
+
+/* Text preview styling */
+.text-preview {
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: var(--slds-g-color-neutral-base-100);
+}
+
+.text-content {
+    height: 100%;
+    overflow: auto;
+}
+
+.text-preview-content {
+    font-family: 'Courier New', monospace;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    margin: 0;
+    padding: 0;
+    color: var(--slds-g-color-neutral-base-10);
+}
+
+/* File info styling */
+.file-info {
+    display: flex;
+    align-items: center;
+}
+
+/* Loading and error states */
+.slds-illustration {
+    text-align: center;
+}
+
+.slds-illustration lightning-icon {
+    margin-bottom: 1rem;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+    .slds-modal__container {
+        width: 95vw;
+        height: 80vh;
+        max-width: none;
+        margin: 1rem;
+    }
+    
+    .slds-modal__content {
+        height: calc(80vh - 8rem);
+    }
+}
+
+@media (max-width: 768px) {
+    .slds-modal__container {
+        width: 98vw;
+        height: 85vh;
+        margin: 0.5rem;
+    }
+    
+    .slds-modal__content {
+        height: calc(85vh - 8rem);
+    }
+    
+    .slds-modal__footer .slds-grid {
+        display: block;
+    }
+    
+    .file-info {
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+    
+    .slds-modal__footer .slds-col.slds-no-flex {
+        text-align: center;
+    }
+    
+    .text-preview-content {
+        font-size: 0.75rem;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .preview-image {
+        border: 2px solid var(--slds-g-color-border-base-1);
+    }
+    
+    .preview-iframe {
+        border: 2px solid var(--slds-g-color-border-base-1);
+    }
+    
+    .text-preview {
+        border: 2px solid var(--slds-g-color-border-base-1);
+    }
+}
+
+/* Focus management */
+.preview-container:focus {
+    outline: 2px solid var(--slds-g-color-brand-base-60);
+    outline-offset: 2px;
+}
+
+/* Custom scrollbar for text preview */
+.text-content::-webkit-scrollbar {
+    width: 0.5rem;
+}
+
+.text-content::-webkit-scrollbar-track {
+    background: var(--slds-g-color-neutral-base-95);
+}
+
+.text-content::-webkit-scrollbar-thumb {
+    background: var(--slds-g-color-neutral-base-80);
+    border-radius: 0.25rem;
+}
+
+.text-content::-webkit-scrollbar-thumb:hover {
+    background: var(--slds-g-color-neutral-base-70);
+}
+
+/* Loading animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.preview-container {
+    animation: fadeIn 0.3s ease-in;
+}
+
+/* Error state styling */
+.error-state {
+    color: var(--slds-g-color-error-base-50);
+}
+
+/* Image zoom on hover (optional enhancement) */
+.preview-image:hover {
+    cursor: zoom-in;
+}
+
+/* Prevent text selection in UI elements */
+.slds-modal__header,
+.slds-modal__footer {
+    user-select: none;
+}
+
+/* Allow text selection in preview content */
+.text-preview-content {
+    user-select: text;
+}
+
+/* Print styles */
+@media print {
+    .slds-modal,
+    .slds-backdrop {
+        display: none !important;
+    }
+}
+
+/* Accessibility improvements */
+.preview-container[role="img"] {
+    outline: none;
+}
+
+.preview-container[role="img"]:focus {
+    outline: 2px solid var(--slds-g-color-brand-base-60);
+    outline-offset: 2px;
+}
+
+/* Dark mode support (if enabled) */
+@media (prefers-color-scheme: dark) {
+    .text-preview {
+        background-color: var(--slds-g-color-neutral-base-10);
+    }
+    
+    .text-preview-content {
+        color: var(--slds-g-color-neutral-base-95);
+    }
+    
+    .preview-container {
+        background-color: var(--slds-g-color-neutral-base-20);
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .preview-container {
+        animation: none;
+    }
+}
+
+/* File type specific styling */
+.pdf-preview .preview-iframe {
+    background-color: white;
+}
+
+.document-preview .preview-iframe {
+    background-color: white;
+}
+
+/* Button group spacing in footer */
+.slds-modal__footer .slds-button {
+    min-width: 6rem;
+}
+
+.text-preview {
+    background-color: #f3f3f3;
+    padding: 1rem;
+    height: 100%;
+    overflow: auto;
+}
+.text-content {
+    white-space: pre-wrap; /* Allows text to wrap */
+    word-break: break-all; /* Breaks long strings */
+    background-color: white;
+    height: 100%;
+    overflow: auto;
+}
+
+.exampleHolder {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    
+    /* Add these three lines */
+    display: flex;
+    justify-content: center; /* Horizontally centers the spinner */
+    align-items: center;    /* Vertically centers the spinner */
+}

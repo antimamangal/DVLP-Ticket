@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "c299e5a1-d682-4286-bc57-18aaea8fabf3",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Community_Group_Detail__c",
+  "id" : "178979f6-f187-4c00-b895-fdaa58cffbf5",
+  "label" : "Community Group Detail",
+  "objectApiName" : "PagesApi__Community_Group__c",
+  "routeType" : "detail-a0O",
+  "type" : "route",
+  "urlPrefix" : "community-group"
+}

@@ -1,0 +1,121 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "LTE:InvoiceLayout1",
+  "dataProviders" : [ ],
+  "id" : "08e8c2ba-ceae-4696-86da-513afe76c4b8",
+  "label" : "Receipt",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<h2 style=\"text-align: center;\">Thank you for your support</h2>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "dbb10867-5b08-4153-8a9d-ede68e177f23",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementHeader",
+      "id" : "6d00e4b8-1fea-4117-a719-3a200cd7b24b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "eb33e8c0-8e02-4e09-96ac-47854f8514ab",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCompanyInfo",
+      "id" : "a7f6dae4-647a-4464-90d6-15e5f1f390ce",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b7d0c308-e338-46dc-a718-ad8250bd3d92",
+    "regionName" : "companyInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementCustomerInfo",
+      "id" : "4393086f-0147-49c8-b237-55a91cff16fa",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d979b8ab-50b9-49f7-92d5-1194d4a2acee",
+    "regionName" : "customerInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementDataTable",
+      "id" : "8a9c23f7-530e-4afe-bf28-cf180926adeb",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "835ea397-1aa1-4929-9295-b62283b23998",
+    "regionName" : "detail",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementMemo",
+      "id" : "51a7e6ab-3cb1-4617-a873-9c25e39a9461",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a69a6ef4-9dad-487d-a55a-32084c14eed4",
+    "regionName" : "additionalInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "LTE:statementSummary",
+      "id" : "27c747f4-0680-409a-b1ea-124d5a319c6f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3e78238a-09b4-4176-a323-c5e6b27ec435",
+    "regionName" : "summaryInfo",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p><strong>Bank Information</strong></p><p>INTERNET SOCIETY</p><p>Account #: 240-328204.01F</p><p>IBAN: CH12 0024 0240 3282 0401 F</p><p>BIC: UBSWCHZHB0A</p><p>UBS SA</p><p>CasePostale</p><p>CH-1211 Geneva 2</p><p>Switzerland</p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "21895ad5-685f-45c5-add4-06560960f6c9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f04b4ee6-4766-42b7-a475-966379522c3b",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Receipt"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "40422291-dadd-4af3-bd97-20b402c7b6cc",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b417ab18-71f8-485a-8196-8c1a8e83fb64",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-Receipt"
+}

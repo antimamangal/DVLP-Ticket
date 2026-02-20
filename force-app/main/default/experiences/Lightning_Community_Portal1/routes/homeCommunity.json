@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "0d657f04-97d7-48a6-964d-cbcfb4dd47f7",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "Home_Community__c",
+  "id" : "e0cea407-99d8-447e-bae5-509c0b7fa653",
+  "label" : "Home-Community",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-home-community",
+  "type" : "route",
+  "urlPrefix" : "home-community"
+}

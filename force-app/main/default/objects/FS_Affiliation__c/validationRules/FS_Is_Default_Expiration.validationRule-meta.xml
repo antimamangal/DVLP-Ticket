@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Is_Default_Expiration</fullName>
+    <active>true</active>
+    <description>Validation rule for not expiring default affiliation</description>
+    <errorConditionFormula>FS_Is_Default__c  = TRUE  &amp;&amp;   ISPICKVAL(FS_Status__c ,&quot;PAST&quot;)</errorConditionFormula>
+    <errorMessage>Cannot Deactivate the Default Affiliation</errorMessage>
+</ValidationRule>

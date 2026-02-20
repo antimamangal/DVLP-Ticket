@@ -1,0 +1,42 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "14133fc0-b278-458e-b9e1-367aceb5f1bc",
+  "label" : "File List",
+  "regions" : [ {
+    "id" : "6808ec60-923a-4fc2-acf0-50d39a61e0b9",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p><center>To share documents with your Chapter Officers and ISOC Community Engagement Manager, they must be uploaded to your Chapter Folder within the <b>Libraries</b> section.</center></p>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "ca08649d-d006-4868-8ebc-8f8cfdf31d4e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "pageSize" : 25
+      },
+      "componentName" : "forceCommunity:filesList",
+      "id" : "21b8c300-c4c9-440d-81b2-8cae544f2fc4",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c47339ad-68f1-4ada-ab2a-fd592a388963",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "bf0e51a9-0ed6-40e1-aec1-4668ba231b7f",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-069"
+}

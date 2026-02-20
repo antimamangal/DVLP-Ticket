@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Version__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Version number. It&apos;s used by our renderer code to determine which version of the frontend
+            renderer to use.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Version number. It&apos;s used by our renderer code to determine which version of the frontend
+            renderer to use.</inlineHelpText>
+    <label>Version</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Classification__c</fullName>
+    <label>Classification</label>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Age Verification</fullName>
+                <default>false</default>
+                <label>Age Verification</label>
+            </value>
+            <value>
+                <fullName>Community Networks</fullName>
+                <default>false</default>
+                <label>Community Networks</label>
+            </value>
+            <value>
+                <fullName>Cybersecurity</fullName>
+                <default>false</default>
+                <label>Cybersecurity</label>
+            </value>
+            <value>
+                <fullName>Data Localization</fullName>
+                <default>false</default>
+                <label>Data Localization</label>
+            </value>
+            <value>
+                <fullName>Encryption</fullName>
+                <default>false</default>
+                <label>Encryption</label>
+            </value>
+            <value>
+                <fullName>Intermediary Liability</fullName>
+                <default>false</default>
+                <label>Intermediary Liability</label>
+            </value>
+            <value>
+                <fullName>Internet Shutdowns</fullName>
+                <default>false</default>
+                <label>Internet Shutdowns</label>
+            </value>
+            <value>
+                <fullName>IXP Development</fullName>
+                <default>false</default>
+                <label>IXP Development</label>
+            </value>
+            <value>
+                <fullName>Multilateral Internet policy</fullName>
+                <default>false</default>
+                <label>Multilateral Internet policy</label>
+            </value>
+            <value>
+                <fullName>Multistakeholder approach</fullName>
+                <default>false</default>
+                <label>Multistakeholder approach</label>
+            </value>
+            <value>
+                <fullName>OFDS</fullName>
+                <default>false</default>
+                <label>OFDS</label>
+            </value>
+            <value>
+                <fullName>Piracy</fullName>
+                <default>false</default>
+                <label>Piracy</label>
+            </value>
+            <value>
+                <fullName>Routing Security</fullName>
+                <default>false</default>
+                <label>Routing Security</label>
+            </value>
+            <value>
+                <fullName>Site Blocking</fullName>
+                <default>false</default>
+                <label>Site Blocking</label>
+            </value>
+            <value>
+                <fullName>Spectrum</fullName>
+                <default>false</default>
+                <label>Spectrum</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

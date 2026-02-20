@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "ab4c31b9-f59c-46b4-9809-40ff844eeeef",
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "configurationTags" : [ ],
+  "devName" : "Chapter_Email_Recipient_Detail__c",
+  "id" : "aba7c0f3-b49e-46f0-8620-0c482373b84e",
+  "label" : "Chapter Email Recipient Detail",
+  "objectApiName" : "ISOC_Chapter_Email_Recipient__c",
+  "routeType" : "detail-a4Z",
+  "type" : "route",
+  "urlPrefix" : "isoc-chapter-email-recipient"
+}

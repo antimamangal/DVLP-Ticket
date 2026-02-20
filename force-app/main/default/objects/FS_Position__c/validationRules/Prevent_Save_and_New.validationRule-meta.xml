@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Save_and_New</fullName>
+    <active>true</active>
+    <description>Prevent the Save and New button from creating an action</description>
+    <errorConditionFormula>ISBLANK(FS_Contact__c)</errorConditionFormula>
+    <errorMessage>A new Contact must be specified to create a new position. Click cancel and navigate back to the members&apos; Community Group Member record to create a new position. Contact amshelp@isoc.org for assistance.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LTE__Order_Summary_Builder</fullName>
+    <availability>online</availability>
+    <description>This button will display the Order Summary Builder.</description>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>Order Summary Builder</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <url>/apex/LTE__OrderSummaryBuilder?id={!Contact.Id}</url>
+</WebLink>

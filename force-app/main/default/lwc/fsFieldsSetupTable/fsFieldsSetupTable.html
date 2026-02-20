@@ -1,0 +1,295 @@
+<!--
+ /**
+ * /*************************************************************************
+ *
+ * fusionSpan CONFIDENTIAL
+ * __________________
+ *
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of fusionSpan LLC,
+ * The intellectual and technical concepts contained
+ * herein are proprietary to fusionSpan
+ * and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from fusionSpan.
+ */
+ -->
+
+<!-- Fields Setup Table -->
+<template>
+    <div if:true={isLoaded} class="slds-m-around_large">
+        <h1 class="slds-text-align_center slds-text-heading_large slds-m-top_medium slds-m-bottom_large">Configure
+            Fields (Drag to Reorder)</h1>
+
+        <div class="slds-box slds-m-left_medium slds-m-right_medium slds-m-bottom_medium">
+            <ul id="sortable" class="fs-sortable">
+                <template for:each={fieldsList} for:item="currField">
+                    <li key={currField.index} id={currField.api} data-id={currField.api}>
+                        <div>
+                            <div class="container forceRelatedListSingleContainer slds-m-around_medium">
+                                <article class="slds-card slds-card_boundary forceRelatedListCardDesktop">
+                                    <div class="slds-card__header slds-grid">
+                                        <header class="slds-media slds-media_center slds-has-flexi-truncate">
+
+                                            <div class="slds-media__body">
+                                                <h2 id="header">
+                                                    <a class="slds-card__header-link baseCard__header-title-container">
+                                                        <span class="slds-text-heading_small slds-truncate slds-m-right_xx-small">{currField.header}</span>
+                                                    </a>
+                                                </h2>
+                                            </div>
+                                        </header>
+
+
+                                        <div class="slds-col slds-no-flex slds-grid slds-align-top">
+                                            <!--                                    TODO add support for value="{currField.api}" in onclick functions -->
+                                            <lightning-button variant="neutral" value={currField.api}
+                                                              onclick={editRecord}
+                                                              label="Edit"
+                                                              class="slds-m-right_small"></lightning-button>
+                                            <lightning-button variant="neutral" value={currField.api}
+                                                              onclick={deleteRecord}
+                                                              label="Delete"
+                                                              class="slds-m-right_small"></lightning-button>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="slds-card__body">
+                                        <div class="slds-grid full forcePageBlockSectionRow slds-m-left_medium">
+                                            <div class="slds-has-flexi-truncate slds-p-horizontal_x-small full forcePageBlockItem forcePageBlockItemView">
+                                                <div class="slds-form-element slds-m-bottom_xx-small slds-form-element_edit slds-grow slds-hint-parent override--slds-form-element">
+                                                    <div class="test-id__field-label-container">
+                                                        <span class="test-id__field-label slds-form-element__label">
+                                                            Header
+                                                        </span>
+                                                    </div>
+                                                    <div class="slds-form-element__control slds-grid itemBody">
+                                                        <span class="test-id__field-value slds-form-element__static slds-grow slds-form-element_separator is-read-only">
+                                                            {currField.header}
+                                                        </span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="slds-has-flexi-truncate slds-p-horizontal_x-small full forcePageBlockItem forcePageBlockItemView">
+                                                <div class="slds-form-element slds-m-bottom_xx-small slds-form-element_edit slds-grow slds-hint-parent override--slds-form-element">
+                                                    <div class="test-id__field-label-container">
+                                                        <span class="test-id__field-label slds-form-element__label">
+                                                            API Name
+                                                        </span>
+                                                    </div>
+                                                    <div class="slds-form-element__control slds-grid itemBody">
+                                                        <span class="test-id__field-value slds-form-element__static slds-grow slds-form-element_separator is-read-only">
+                                                            {currField.api}
+                                                        </span>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="slds-has-flexi-truncate slds-p-horizontal_x-small full forcePageBlockItem forcePageBlockItemView">
+                                                <div class="slds-form-element slds-m-bottom_xx-small slds-form-element_edit slds-grow slds-hint-parent override--slds-form-element">
+                                                    <div class="test-id__field-label-container">
+                                                        <span class="test-id__field-label slds-form-element__label">
+                                                            Editable
+                                                        </span>
+                                                    </div>
+                                                    <div class="slds-form-element__control slds-grid itemBody">
+                                                        <span class="test-id__field-value slds-form-element__static slds-grow slds-form-element_separator is-read-only">
+                                                            <lightning-input type="checkbox" label=" " name="editableCheckbox"
+                                                                         checked={currField.editable}
+                                                                         disabled="true"></lightning-input>
+                                                        </span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                            <div class="slds-grid full forcePageBlockSectionRow slds-m-left_medium">
+
+                                                <div class="slds-has-flexi-truncate slds-p-horizontal_x-small full forcePageBlockItem forcePageBlockItemView">
+                                                    <div class="slds-form-element slds-m-bottom_xx-small slds-form-element_edit slds-grow slds-hint-parent override--slds-form-element">
+                                                        <div class="test-id__field-label-container">
+                                                <span class="test-id__field-label slds-form-element__label">
+                                                    Required
+                                                </span>
+                                                        </div>
+                                                        <div class="slds-form-element__control slds-grid itemBody">
+                                                <span class="test-id__field-value slds-form-element__static slds-grow slds-form-element_separator is-read-only">
+                                                    <lightning-input type="checkbox" label=" " name="requiredCheckbox" checked={currField.required} disabled="true"></lightning-input>
+                                                </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+
+
+                                                <div class="slds-has-flexi-truncate slds-p-horizontal_x-small full forcePageBlockItem forcePageBlockItemView">
+                                                    <div class="slds-form-element slds-m-bottom_xx-small slds-form-element_edit slds-grow slds-hint-parent override--slds-form-element">
+                                                        <div class="test-id__field-label-container">
+                                                <span class="test-id__field-label slds-form-element__label">
+                                                    Use Type
+                                                </span>
+                                                        </div>
+                                                        <div class="slds-form-element__control slds-grid itemBody">
+                                                <span class="test-id__field-value slds-form-element__static slds-grow slds-form-element_separator is-read-only">
+                                                    {currField.useType}
+                                                </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <div class="slds-has-flexi-truncate slds-p-horizontal_x-small full forcePageBlockItem forcePageBlockItemView">
+                                                    <div class="slds-form-element slds-m-bottom_xx-small slds-form-element_edit slds-grow slds-hint-parent override--slds-form-element">
+                                                        <div class="test-id__field-label-container">
+                                                <span class="test-id__field-label slds-form-element__label">
+
+                                                </span>
+                                                        </div>
+                                                        <div class="slds-form-element__control slds-grid itemBody">
+                                                <span class="test-id__field-value slds-form-element__static slds-grow slds-form-element_separator is-read-only">
+
+                                                </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </article>
+                            </div>
+                        </div>
+                    </li>
+                </template>
+            </ul>
+        </div>
+        <div class="slds-box slds-m-left_medium slds-m-right_medium slds-m-bottom_medium">
+            <h2 class="slds-text-align_center slds-text-heading_large slds-m-top_medium slds-m-bottom_large">Sort Options</h2>
+            <lightning-combobox label="Initial Sort Field"
+                                options={sortOptions}
+                                value={sortFieldSelected}
+                                onchange={updateSortOption}></lightning-combobox>
+            <lightning-combobox label="Initial Sort Direction"
+                                options={sortDirections}
+                                value={sortDirectionSelected}
+                                onchange={updateSortDirection}></lightning-combobox>
+        </div>
+        <div class="slds-align_absolute-center slds-m-bottom_medium">
+            <lightning-button label="New Field" variant="neutral" onclick={newRecord}></lightning-button>
+        </div>
+        <div class="slds-align_absolute-center">
+            <lightning-button label={nextPageLabel} variant="neutral" onclick={nextPage}></lightning-button>
+        </div>
+
+        <div if:true={isOpen} class="fs-rosterform fs-roster-modal">
+            <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true"
+                     aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+                <div class="slds-modal__container">
+                    <header class="slds-modal__header">
+                        <!-- TODO use a label here-->
+                        <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">
+                            Field
+                        </h2>
+                    </header>
+                    <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+
+                        <form id="recordForm">
+                            <lightning-input type="text" onchange={handleTextInput} name="header" label="Header" required="true" value={fieldsObject.header}></lightning-input>
+                            <lightning-combobox
+                                    name="api"
+                                    label="API Name"
+                                    required="true"
+                                    value={fieldsObject.api}
+                                    onchange= {handleApiNameSelected}
+                                    placeholder="Select API Name"
+                                    options={fieldNameToAPIOptions}></lightning-combobox>
+
+                            <lightning-input type="checkbox" label="Editable" name="editable" checked={fieldsObject.editable} onchange={updateEditable}></lightning-input>
+                            <lightning-input type="checkbox" label="Required" name="required" checked={fieldsObject.required} onchange={updateRequired}></lightning-input>
+                            <lightning-input type="text" onchange={handleTextInput} name="helpText" label="Help Text" value={fieldsObject.helpText}></lightning-input>
+                                <lightning-combobox
+                                    name="useType"
+                                    label="Display or Add"
+                                    required="true"
+                                    value={fieldsObject.useType}
+                                    onchange={handleUseTypeChange}
+                                    placeholder="Select Option"
+                                    options={displayOrAddOptions}></lightning-combobox>
+
+                            <div if:true={picklistFieldType}>
+                                <lightning-input type="checkbox" name="searchable" label="Searchable" checked={fieldsObject.searchable} onchange={updateSearchable}></lightning-input>
+                                <lightning-input type="checkbox" name="notChooseOne" label="Don't Show Choose One" checked={fieldsObject.notChooseOne} onchange={updateNotChooseOne}></lightning-input>
+                                <lightning-input type="text" onchange={handleTextInput} name="specialValues" label="Special Values" value={fieldsObject.specialValues}></lightning-input>
+                                <lightning-input type="number"
+                                                 step="1"
+                                                 name="numberOfOtherFields"
+                                                 label="Number of Other Fields"
+                                                 value={fieldsObject.numberOfOtherFields}
+                                                 onkeyup={handleNumberOfOtherFields}
+                                ></lightning-input>
+                                <template for:each={otherFieldsList} for:item="currItem" for:index="index">
+                                    <div key={currItem.id}>
+                                        <lightning-input data-oindex={index} name="otherFieldAPI" type="text" onchange={handleOtherFieldsTextInput} label={currItem.otherFieldApiLabel} value={currItem.otherFieldAPI}></lightning-input>
+                                        <lightning-input data-oindex={index} name="otherLabel" type="text" onchange={handleOtherFieldsTextInput} label={currItem.otherLabelLabel} value={currItem.otherLabel}></lightning-input>
+                                        <lightning-input type="checkbox"
+                                                         id={currItem.id}
+                                                         class="otherOptionsReplace"
+                                                         label={currItem.otherReplaceLabel}
+                                                         value={currItem.otherLabel}
+                                                         data-index={currItem.id}
+                                                         checked={currItem.otherReplace}
+                                                         onchange={handleOtherReplaceChange}
+                                        ></lightning-input>
+                                        <lightning-input data-oindex={index} name="otherHelpText" type="text" onchange={handleOtherFieldsTextInput} label={currItem.otherHelpTextLabel} value={currItem.otherHelpText}></lightning-input>
+                                    </div>
+                                </template>
+                            </div>
+
+                            <div if:true={lookupFieldType}>
+                                <lightning-input type="text" onchange={handleTextInput} name="lookupFieldAPIs" label="Search Field APIs" value={fieldsObject.lookupFieldAPIs}></lightning-input>
+                                <lightning-input type="text" onchange={handleTextInput} name="lookupDisplayField" label="Display Field for Search Results" value={fieldsObject.lookupDisplayField}></lightning-input>
+                                <lightning-input type="text" onchange={handleTextInput} name="lookupDisplayFieldTable" label="Display Field for Roster" value={fieldsObject.lookupDisplayFieldTable}></lightning-input>
+                                <lightning-input type="text" onchange={handleTextInput} name="lookupDelimiter" label="Delimiter" value={fieldsObject.lookupDelimiter}></lightning-input>
+                                <lightning-input type="text" onchange={handleTextInput} name="lookupWhereClauseAnd" label="Where Clause (AND)" value={fieldsObject.lookupWhereClauseAnd}></lightning-input>
+                                <lightning-input type="text" onchange={handleTextInput} name="lookupWhereClauseOr" label="Where Clause (OR)" value={fieldsObject.lookupWhereClauseOr}></lightning-input>
+                                <lightning-input type="text" onchange={handleTextInput} name="lookupWhereFields" label="Where Clause Field APIs" value={fieldsObject.lookupWhereFields}></lightning-input>
+                                <lightning-input type="text" onchange={handleTextInput} name="specialValues" label="Special Values" value={fieldsObject.specialValues}></lightning-input>
+                                <lightning-input type="number"
+                                                 step="1"
+                                                 name="numberOfOtherFields"
+                                                 label="Number of Other Fields"
+                                                 value={fieldsObject.numberOfOtherFields}
+                                                 onkeyup={handleNumberOfOtherFields}
+                                ></lightning-input>
+                                <template for:each={otherFieldsList} for:item="currItem" for:index="index">
+                                    <div key={currItem.id}>
+                                        <lightning-input data-oindex={index} name="otherFieldAPI" type="text" onchange={handleOtherFieldsTextInput} label={currItem.otherFieldApiLabel} value={currItem.otherFieldAPI}></lightning-input>
+                                        <lightning-input data-oindex={index} name="otherLabel" type="text" onchange={handleOtherFieldsTextInput} label={currItem.otherLabelLabel} value={currItem.otherLabel}></lightning-input>
+                                        <lightning-input type="checkbox"
+                                                         id={currItem.id}
+                                                         class="otherOptionsReplace"
+                                                         label={currItem.otherReplaceLabel}
+                                                         value={currItem.otherLabel}
+                                                         data-index={currItem.id}
+                                                         checked={currItem.otherReplace}
+                                                         onchange={handleOtherReplaceChange}
+                                        ></lightning-input>
+                                        <lightning-input data-oindex={index} name="otherHelpText" type="text" onchange={handleOtherFieldsTextInput} label={currItem.otherHelpTextLabel} value={currItem.otherHelpText}></lightning-input>
+                                    </div>
+                                </template>
+                            </div>
+                        </form>
+                    </div>
+
+                    <footer class="slds-modal__footer fs-footer">
+                        <lightning-button label="Cancel" variant="neutral" onclick={closeModal}></lightning-button>
+                        <lightning-button label="Save" variant="brand" onclick={saveModal}></lightning-button>
+                    </footer>
+                </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+        </div>
+    </div>
+</template>

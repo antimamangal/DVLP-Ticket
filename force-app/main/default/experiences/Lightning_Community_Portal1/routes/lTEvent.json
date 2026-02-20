@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "10528d22-1d18-4462-810e-96c5f0753a09",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "LT_Event",
+  "id" : "7b3d7459-08f5-4359-a97c-d32cacb65f26",
+  "label" : "LT Event",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-LT Event",
+  "type" : "route",
+  "urlPrefix" : "lt-event"
+}

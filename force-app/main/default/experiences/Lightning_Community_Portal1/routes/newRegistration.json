@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "99c1268b-2728-489c-9af1-5063e994afc2",
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "configurationTags" : [ ],
+  "devName" : "New_Registration__c",
+  "id" : "503bb24b-0332-4639-9382-335e927d9adf",
+  "label" : "New Registration",
+  "pageAccess" : "Public",
+  "routeType" : "custom-new-registration",
+  "type" : "route",
+  "urlPrefix" : "new-registration"
+}

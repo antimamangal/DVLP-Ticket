@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Child_Contact_Validation_Rule</fullName>
+    <active>true</active>
+    <description>Validation rule on modifying the child contact</description>
+    <errorConditionFormula>AND(NOT(ISNEW()),   FS_Parent_Account__c != NULL,  FS_Child_Contact__c != NULL, ISCHANGED( FS_Child_Contact__c ))</errorConditionFormula>
+    <errorDisplayField>FS_Child_Contact__c</errorDisplayField>
+    <errorMessage>Child Contact cannot be changed</errorMessage>
+</ValidationRule>

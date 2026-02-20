@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>52.0</apiVersion>
+    <description>A renderer for tile view</description>
+    <isExposed>true</isExposed>
+    <targets>
+        <target>lightningCommunity__Default</target>
+        <target>lightningCommunity__Page</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="groupId" type="String" required="true" label="Group Id" description="Unique string for a tile view group. Useful if you have multiple tile views on the same page. The controls, body and footer should all be in the same group."/>
+        </targetConfig>
+    </targetConfigs>
+    <masterLabel>Tile View Renderer</masterLabel>
+</LightningComponentBundle>

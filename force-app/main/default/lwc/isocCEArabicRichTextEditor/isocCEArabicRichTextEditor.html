@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Arabic Rich Text Editor" icon-name="utility:edit">
+        <div class="editor-container">
+            <lightning-input-rich-text 
+                label="اكتب هنا" 
+                value={richTextValue} 
+                onchange={handleTextChange} 
+                class="rtl-text">
+            </lightning-input-rich-text>
+        </div>
+    </lightning-card>
+</template>

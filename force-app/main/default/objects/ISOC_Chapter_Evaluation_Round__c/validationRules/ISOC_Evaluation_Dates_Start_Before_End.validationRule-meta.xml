@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Evaluation_Dates_Start_Before_End</fullName>
+    <active>true</active>
+    <description>Validates whether Evaluation Start Date is before Evaluation End Date.</description>
+    <errorConditionFormula>ISOC_Evaluation_Period_Start_Date__c &gt;  ISOC_Evaluation_Period_End_Date__c</errorConditionFormula>
+    <errorMessage>Evaluation Period Start Date should be before Evaluation Period End Date.</errorMessage>
+</ValidationRule>

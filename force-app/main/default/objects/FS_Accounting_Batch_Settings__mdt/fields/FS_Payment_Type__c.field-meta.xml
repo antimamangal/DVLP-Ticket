@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Payment_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Comma-separated values for the various payment types on receipts. This checks the receipts&apos; Payment Type (OrderApi_Payment_Type_c) field. Leave blank if you don’t want to compare against this field. Example: Credit Card, CC, Check</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Comma-separated values for the various payment types on receipts. This checks the receipts&apos; Payment Type (OrderApi_Payment_Type_c) field. Leave blank if you don’t want to compare against this field. Example: Credit Card, CC, Check</inlineHelpText>
+    <label>Payment Type</label>
+    <length>100</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,11 @@
+<template>
+    <c-fs_-member-datatable record-id={recordId}
+                            object-api-name={objectApiName}
+                            title="Terminate"
+                            continue-button-name="Terminate"
+                            column-variant="WithStartDate"
+                            message="The selected members subscriptions will be terminated."
+                            onclose={doClose}
+                            oncontinue={doTerminate}>
+    </c-fs_-member-datatable>
+</template>

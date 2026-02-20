@@ -1,0 +1,23 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "fb607b76-bc3d-4016-918a-848a163f8d01",
+  "label" : "Community Group Position Mapping Related List",
+  "regions" : [ {
+    "id" : "d4b82780-5fe1-4fa0-a9f2-cd866d64c23a",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "e282a337-baec-42be-86c5-9fa96289a03e",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "1272ebcd-6b51-40aa-9d36-6a12deb8f17f",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-m0K"
+}

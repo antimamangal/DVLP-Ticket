@@ -1,0 +1,49 @@
+{
+  "appPageId" : "9fccbaa1-355e-4eef-9ca7-5204862c6922",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "2cce8fe4-07b7-4650-a6b4-17888bca92f7",
+  "label" : "Dashboard Detail",
+  "regions" : [ {
+    "id" : "aaa1c2de-1c0e-47ca-9f27-7f39e8f762b9",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "height" : "1065",
+        "recordId" : "iFudxhlGUvrMhDrhTYJaBDQBVeVTjs11"
+      },
+      "componentName" : "forceCommunity:dashboard",
+      "id" : "bfab8bfc-a898-4e2a-acb0-e4419024b0ba",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "072f8de0-e730-4da0-b458-a21835e6347f",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "4952a36c-4bf6-48a1-988d-7839cf339b92",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "cae71578-f3bb-424c-b419-a1948a074ad9",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "90eba176-93e8-4bb1-93e5-6d7f092bbb60",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-01Z"
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Cutoff_Time__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The time that after which the next day&apos;s batch will be used. Use 24 hour format. e.g. 21:30</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>The time that after which the next day&apos;s batch will be used. Use 24 hour format. e.g. 21:30</inlineHelpText>
+    <label>Cutoff Time</label>
+    <length>50</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

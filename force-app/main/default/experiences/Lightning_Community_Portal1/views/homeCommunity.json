@@ -1,0 +1,175 @@
+{
+  "appPageId" : "1d52d75d-2cdc-4125-87dc-8248f102b523",
+  "componentName" : "c:ISOC_Homepage",
+  "dataProviders" : [ ],
+  "id" : "042a5026-9e2d-4a5e-9226-c6ec66753658",
+  "label" : "Home-Community",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "0b929bf0-29ff-4efe-bb11-7a0c666ee8f8",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "56fb91f6-8953-4f43-bc42-5abb7e09e830",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3b8ac9bc-4a21-415e-9607-75f57999dea1",
+    "regionName" : "contentHeader",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p style=\"background-color:#3a82e4;padding: 30px 0px 20px 0px; color: white; font-size: 30px\" align=\"center\" >Welcome to the Internet Society.</p>\n<p style=\"background-color:#3a82e4;padding: 5px 0px 40px 0px; color: white; font-size: 15px\" align=\"center\">You can help preserve the foundations on which the Internet was built and join us in keeping it open, global and available to all.</p>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "25f39002-3a6c-4dde-be25-c60f2d0ae39d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "richTextValue" : "<p></p>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "616c63ec-2b33-4a93-a232-798868a0108c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "richTextValue" : "<div class=\"container\">\n\t<div class=\"one\">four</div>\n\t<div class=\"two\">\n\t\t<h3 style=\"background-color:white;\" align=\"center\">Donate</h3>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\">Together we’re building a bigger and stronger Internet.</p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\"></br></p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\">As an Internet Society member, your gift puts you at the very heart of our on-the-ground effort to create an Internet for everyone.</p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\"></br></p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\">We’re thrilled to have you join thousands of champions world over who are working to bring the Internet to those who don’t have it, make it stronger for those that do, and to shape <br>\n  the Internet’s future and all the opportunities it creates.</p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\">Thank you.</p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\"></br></p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\"> Questions? We would love to help. Just email giving@isoc.org</p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\">Internet Society is a registered 501(c)(3) organization federal tax identification number 54-1650477. Donations are tax-deductible to the extent allowed by U.S. law.</p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\"></br></p>\n\t\t<p style=\"background-color:white;\" align=\"center\"><button type=\"button\" class=\"button button1\">Donate Now</button></p>\n\t</div>\n\t<div class=\"three\">\n\t\t<h3 style=\"background-color:white;\" align=\"center\">Join your local Chapter</h3>\n  \t\t<p style=\"background-color:white;\" align=\"center\"><img src=\"https://amsimages.internetsociety.org/00000622619/Images/Open_internet_Blue_Yellow_200px.png\" width=\"100\" height=\"100\" alt=\"\"/></p>\n  \t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\">Chapters and Special Interest Groups (SIGs) are central to our work.&nbsp;They bring together our members in local and regional groups that run programmes and activities dedicated to achieving Internet Society’s mission.</p>\n\t\t<p style=\"background-color:white;\"></br></p>\n\t\t<p style=\"background-color:white;\" align=\"center\"><button type=\"button\" class=\"button button1\">Join a Chapter</button></p>\n\t</div>\n\t<div class=\"four\">\n        <h3 style=\"background-color:white;\" align=\"center\">Learning @ Internet Society</h3>\n\t\t<p style=\"background-color:white;\" align=\"center\"><img src=\"https://amsimages.internetsociety.org/00000622619/Images/Brand%20Assets/Icons/Education_Blue_Yellow_200px.png\" width=\"100\" height=\"100\" alt=\"\"/></p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\">We offer moderated online courses, face-to-face courses, and self-paced tutorials for the Internet Society community.</p>\n\t\t<p style=\"background-color:white;\"></br></p>\n\t\t<p style=\"background-color:white;\" align=\"center\"><button type=\"button\" class=\"button button1\" href=\"https://learning.internetsociety.org\">Start Learning</button></p>\n\t</div>    \n</div>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "172b5745-dfb3-44fb-bec3-559375083b54",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "22d13377-e2ed-422a-a0ec-bc906863bea2",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "a68a8146-886d-4028-bb5f-74f4fb896ee9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9b69da27-af03-43cc-8d4c-6e1213332c83",
+    "regionName" : "contentFooter",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Home-Community"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "e187aea7-6095-4809-bd24-07d872b6680e",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "7dace985-376e-4bb6-b3a2-009d2eb82b30",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "backgroundColor" : "rgba(255, 255, 255, 0)",
+        "width" : "auto"
+      },
+      "componentName" : "c:fs_homepage",
+      "id" : "82e89155-ca65-40ef-8645-c3652e1c21aa",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b30ed388-8886-4b98-86c2-5a5e4ea8430d",
+    "regionName" : "container1",
+    "type" : "region"
+  }, {
+    "id" : "7a76cb69-1887-46c3-b6d3-406484768406",
+    "regionName" : "container2",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Header",
+      "id" : "ffecaaa2-2597-4faa-b179-ecae82ac53ba",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "LTE:Navbar",
+      "id" : "922a9ebe-92bb-49ab-8b30-69d7902ed9af",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "richTextValue" : "<p style=\"background-color:#24366e;padding: 30px 0px 20px 0px; color: white; font-size: 30px\" align=\"center\" >Welcome to the Internet Society.</p>\n<p style=\"background-color:#24366e;padding: 5px 0px 40px 0px; color: white; font-size: 15px\" align=\"center\">You can help preserve the foundations on which the Internet was built and join us in keeping it open, global and available to all.</p>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "713d3319-ec1f-4c8e-8786-dd4bbdd66758",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "richTextValue" : "<br>\n<h2 style=\"background-color: #7e245c; color:white;\">Heads up!</h2>\n<p style=\"background-color: #7e245c; color:white;\">We’ll be taking the Community Portal offline for some scheduled maintenance on <strong>September 23rd</strong>. <br>\nThe portal will be unavailable from <strong>8:30 am UTC</strong> to <strong>5:00 pm UTC</strong>, so please plan ahead. We appreciate your patience as we work to improve your experience!</p>\n<br>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "8345df7e-81e0-4127-9c7e-fd81a0a4f5e6",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "64b60697-b81d-4574-852c-d961d9b8f735",
+    "regionName" : "Header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:FS_Footer",
+      "id" : "28247a89-3ccd-45ba-834e-9a7e0947b822",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "90fd82e1-7db0-4c22-a173-5b35c9fe0cba",
+    "regionName" : "Footer",
+    "type" : "region"
+  }, {
+    "id" : "2dc4fb5f-012c-4f27-b1d1-336e72460788",
+    "regionName" : "container3",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<div class=\"three\" style=\"border: 1px solid #cccccc; border-radius: 5px; padding: 10px 20px; margin: 5px;\">\n        <h3 style=\"background-color:white;\" align=\"center\">Learning @ Internet Society</h3>\n\t\t<p style=\"background-color:white;\" align=\"center\"><img src=\"https://s3.us-east-1.amazonaws.com/fonteva-customer-media/00DDn0000071ceiMAA/xfSKEeeT_Education_Blue_Yellow_200px_png\" width=\"100\" height=\"100\" alt=\"This is a logo image for learning at internet society.\"/></p>\n\t\t<p style=\"background-color:white;padding: 0px 15px 0px 15px\" align=\"left\">We offer moderated online courses, face-to-face courses, and self-paced tutorials for the Internet Society community.</p>\n\t\t<p style=\"background-color:white;\"></br></p>\n\t\t<p style=\"background-color:white;\" align=\"center\"><a href=\"https://learning.internetsociety.org\" target=\"new\"><button type=\"button\" class=\"button button1\">Start Learning</button></a></p>\n\t</div>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "a46a6ac4-74b2-4219-8cf1-d124c2de74ab",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "58ab603d-dfda-4061-900d-b02e224f1d10",
+    "regionName" : "container4",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-home-community"
+}

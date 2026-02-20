@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISOC_Total_Open_Count__c</fullName>
+    <description>Total count of emails opened by recipients of the email outreach.</description>
+    <inlineHelpText>Total count of emails opened by recipients of the email outreach.</inlineHelpText>
+    <label>Total Open Count</label>
+    <summaryFilterItems>
+        <field>ISOC_Chapter_Email_Recipient__c.ISOC_Opened__c</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </summaryFilterItems>
+    <summaryForeignKey>ISOC_Chapter_Email_Recipient__c.ISOC_Chapter_Email__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

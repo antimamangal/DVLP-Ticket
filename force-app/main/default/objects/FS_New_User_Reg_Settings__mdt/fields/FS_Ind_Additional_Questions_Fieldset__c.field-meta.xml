@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Ind_Additional_Questions_Fieldset__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Additional fields that should be displayed to the contact if they are creating and individual account.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Additional fields that should be displayed to the contact if they are creating and individual account.</inlineHelpText>
+    <label>Create Ind Additional Questions Fieldset</label>
+    <length>100</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

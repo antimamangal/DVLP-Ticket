@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FS_Support_Affiliation_Creation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Enabling this settings will create affiliation records when a contact is set on an Account&apos;s primary contact field and when an Account is set on a Contact.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Enabling this settings will create affiliation records when a contact is set on an Account&apos;s primary contact field and when an Account is set on a Contact.</inlineHelpText>
+    <label>Support Affiliation Creation</label>
+    <type>Checkbox</type>
+</CustomField>
