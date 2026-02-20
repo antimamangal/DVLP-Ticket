@@ -27,9 +27,18 @@
                 </lightning-combobox>
             </div> -->
                 <div class="slds-col slds-size_1-of-5">
-                    <lightning-combobox name="Role" label="What action did they take?" options={roleOptions} value={selectedRole}
-                        onchange={handleRoleChange} placeholder="Select Role">
-                    </lightning-combobox>
+                    <template if:true={isAdvocacyCampaign}>
+                        <lightning-combobox name="CampaignRole" label="Role"
+                            options={campaignRoleOptions} value={selectedCampaignRole}
+                            onchange={handleCampaignRoleChange} placeholder="Select Role">
+                        </lightning-combobox>
+                    </template>
+                    <template if:false={isAdvocacyCampaign}>
+                        <lightning-combobox name="Role" label="What action did they take?"
+                            options={roleOptions} value={selectedRole}
+                            onchange={handleRoleChange} placeholder="Select Role">
+                        </lightning-combobox>
+                    </template>
                 </div>
                 <div class="slds-col slds-size_1-of-3 slds-align-bottom">
                     <lightning-button label="Add Actor" icon-name="utility:add" onclick={handleAddRow}
