@@ -368,3 +368,13 @@ code {
 .slds-input {
     height: 30px !important;
 }
+
+@media screen and (max-width: 480px) {
+    /* Override fixed width on combobox/input inside recipient controls on mobile */
+    .c-container lightning-combobox,
+    .c-container lightning-input {
+        width: 100% !important;
+        margin-top: 4px !important;
+    }
+}
+

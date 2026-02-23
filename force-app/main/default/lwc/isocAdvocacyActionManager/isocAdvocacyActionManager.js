@@ -19,6 +19,7 @@ import ROLE_FIELD from '@salesforce/schema/ISOC_Actors__c.ISOC_Role__c';
 
 import createTask from '@salesforce/apex/ISOC_MultiRecordCreatorController.createTask';
 import createEvent from '@salesforce/apex/ISOC_MultiRecordCreatorController.createEvent';
+import updateActivityWhatId from '@salesforce/apex/ISOC_MultiRecordCreatorController.updateActivityWhatId';
 
 import TASK_OBJECT from '@salesforce/schema/Task';
 import TASK_STATUS_FIELD from '@salesforce/schema/Task.Status';
@@ -80,6 +81,7 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
 
     @track taskStatusOptions = [];
     @track taskPriorityOptions = [];
+    selectedActivityType = null; // 'Task' or 'Event'
     parentObjectApiName = 'ISOC_Advocacy_Action__c';
     parentFieldMapping = {
         'ISOC_Advocacy_Action__c': { fieldApiName: 'ISOC_Advocacy_Action__c', label: 'Advocacy Action' }
@@ -96,7 +98,7 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
                     campaignLookup.setDefaultValue(this.recordId, data);
                 }
             }, 0);
-        } else if (error) {
+        } else if (error && this.recordId) {
             this.showToast('Error', 'Could not load campaign details.', 'error');
             console.error(error);
         }
@@ -172,8 +174,9 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
     }
 
     handleActivitySelected(event) {
-        const { recordId } = event.detail;
+        const { recordId, objectApiName } = event.detail;
         this.commonData.ISOC_Task_Call__c = recordId;
+        this.selectedActivityType = objectApiName; // 'Task' or 'Event'
     }
 
     handleCommonFieldChange(event) {
@@ -345,6 +348,7 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
         this.data = [];
         this.selectedRole = null;
         this.selectedType = null;
+        this.selectedActivityType = null;
         this.clearSelection();
     }
 
@@ -388,6 +392,20 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
                     return;
                 }
             }
+            // Link Task/Event back to the new Advocacy Action
+            console.log('this.commonData.ISOC_Task_Call__c'+this.commonData.ISOC_Task_Call__c);
+            console.log('this.selectedActivityType'+this.selectedActivityType);
+            if (this.commonData.ISOC_Task_Call__c && this.selectedActivityType) {
+                try {
+                    await updateActivityWhatId({
+                        activityId: this.commonData.ISOC_Task_Call__c,
+                        whatId: newActionId,
+                        activityType: this.selectedActivityType
+                    });
+                } catch (activityError) {
+                    console.warn('Could not link activity to Advocacy Action:', activityError);
+                }
+            }
             this.showToast('Success', 'Records created successfully!', 'success');
             this.resetForm();
             const pageReference = {
@@ -405,15 +423,27 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
 
     handleCancel() {
         this.resetForm();
-        const pageReference = {
-            type: 'standard__recordPage',
-            attributes: {
-                recordId: this.recordId,
-                objectApiName: 'ISOC_Advocacy_Campaign__c',
-                actionName: 'view'
-            }
-        };
-        this[NavigationMixin.Navigate](pageReference);
+        if (this.recordId) {
+            this[NavigationMixin.Navigate]({
+                type: 'standard__recordPage',
+                attributes: {
+                    recordId: this.recordId,
+                    objectApiName: 'ISOC_Advocacy_Campaign__c',
+                    actionName: 'view'
+                }
+            });
+        } else {
+            this[NavigationMixin.Navigate]({
+                type: 'standard__objectPage',
+                attributes: {
+                    objectApiName: 'ISOC_Advocacy_Action__c',
+                    actionName: 'list'
+                },
+                state: {
+                    filterName: 'Recent'
+                }
+            });
+        }
     }
 
     get showDescription() {
@@ -461,22 +491,22 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
     }
 
     get showPublishedDate() {
-        const tactics = ['Court Advocacy'];
+        const tactics = ['Court Advocacy','Open Letters'];
         return tactics.includes(this.selectedTactic);
     }
 
     get isPublishedDateRequired() {
-        const tactics = ['Court Advocacy'];
+        const tactics = ['Court Advocacy','Open Letters'];
         return tactics.includes(this.selectedTactic);
     }
 
     get showPublicationDate() {
-        const tactics = ['Grassroots Advocacy and Petitions', 'Blog', 'Media', 'Internet Impact Briefs', 'Open Letters'];
+        const tactics = ['Grassroots Advocacy and Petitions', 'Blog', 'Media', 'Internet Impact Briefs'];
         return tactics.includes(this.selectedTactic);
     }
 
     get isPublicationDateRequired() {
-        const tactics = ['Open Letters', 'Blog', 'Media', 'Internet Impact Briefs'];
+        const tactics = [ 'Blog', 'Media', 'Internet Impact Briefs'];
         return tactics.includes(this.selectedTactic);
     }
 
@@ -574,10 +604,10 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
             this.showToast('Success', 'Call logged successfully.', 'success');
 
             this.commonData.ISOC_Task_Call__c = newTaskId;
+            this.selectedActivityType = 'Task';
 
             const jointLookup = this.template.querySelector('[data-id="main-activity-lookup"]');
             if (jointLookup) {
-
                 jointLookup.setDefaultValue(newTaskId, this.logCallTask.Subject, 'Task');
             }
 
@@ -645,6 +675,7 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
             const newEventId = await createEvent({ e: eventToSave, contactIds: contactIds });
             this.showToast('Success', 'Event created successfully.', 'success');
             this.commonData.ISOC_Task_Call__c = newEventId;
+            this.selectedActivityType = 'Event';
             const jointLookup = this.template.querySelector('[data-id="main-activity-lookup"]');
             if (jointLookup) {
                 jointLookup.setDefaultValue(newEventId, this.newEvent.Subject, 'Event');
@@ -674,7 +705,13 @@ export default class IsocAdvocacyActionManager extends NavigationMixin(Lightning
         this.commonData.ISOC_Petition_Link__c = '';
         this.commonData.ISOC_Reporting_Media_Organization__c = '';
         this.commonData.ISOC_Publication_Date__c = null;
+        this.selectedActivityType = null;
 
+        // Reset actors
+        this.data = [];
+        this.selectedRole = null;
+        this.selectedType = null;
+        this.clearSelection();
 
         const lookupsToReset = [
             'mainActivity',

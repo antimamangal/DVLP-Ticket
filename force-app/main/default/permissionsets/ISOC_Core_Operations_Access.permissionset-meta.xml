@@ -1277,21 +1277,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>ISOC_Advocacy_Campaign__c.Work_Engagement__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>ISOC_Advocacy_Campaign__c.ISOC_Advocacy_or_tracking__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>ISOC_Advocacy_Campaign__c.ISOC_Classification__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>ISOC_Advocacy_Campaign__c.Narrative_Last_Updated_By__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -1302,57 +1287,12 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>ISOC_Advocacy_Campaign__c.ISOC_Type__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>ISOC_Advocacy_Campaign__c.ISOC_Startdate__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>ISOC_Advocacy_Campaign__c.ISOC_Status__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>ISOC_Advocacy_Campaign__c.ISOC_Goal__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>ISOC_Advocacy_Campaign__c.ISOC_Target_Audience__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>ISOC_Awards__c.ISOC_Work_Engagement__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>ISOC_Partner_Engagement__c.ISOC_Work_Engagement__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>ISOC_Paper_Submission__c.ISOC_Work_Engagement__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>ISOC_Outgoing_Grants__c.ISOC_Work_Engagement__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>ISOC_Work_Engagement_Trainings__c.ISOC_Work_Engagement__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>ISOC_Work_Engagement__c.ISOC_Program__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>

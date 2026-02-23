@@ -1,53 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
 
-    <!-- Apex Classes -->
-    <types>
-        <members>ISOC_CECloudStorageController</members>
-        <members>ISOC_CEOutreachEmailBatchHandler</members>
-        <members>ISOC_CECloudStorageService</members>
-        <name>ApexClass</name>
-    </types>
+   
 
     <!-- Lightning Web Components -->
     <types>
-        <members>isocCECloudStorageRelatedListRP</members>
-        <members>isocCEChapterEmailScreenFlow</members>
         <members>isocActorManager</members>
         <name>LightningComponentBundle</name>
     </types>
 
     <!-- Custom Objects -->
-    <types>
-        <members>ISOC_Chapter_Email_Recipient__c</members>
-        <members>ISOC_Recipient_List__c</members>
-        <members>ISOC_Recipient_List_Member__c</members>
-        <name>CustomObject</name>
-    </types>
+
 
     <!-- Custom Fields -->
     <types>
         <!-- ISOC_Actors__c -->
         <members>ISOC_Actors__c.ISOC_Campaign_Role__c</members>
-        <!-- ISOC_Chapter_Email_Recipient__c -->
-        <members>ISOC_Chapter_Email_Recipient__c.Contact__c</members>
-        <members>ISOC_Chapter_Email_Recipient__c.ISOC_Bounced__c</members>
-        <members>ISOC_Chapter_Email_Recipient__c.ISOC_Chapter_Email__c</members>
-        <members>ISOC_Chapter_Email_Recipient__c.ISOC_Delivered__c</members>
-        <members>ISOC_Chapter_Email_Recipient__c.ISOC_Email__c</members>
-        <members>ISOC_Chapter_Email_Recipient__c.ISOC_First_Name__c</members>
-        <members>ISOC_Chapter_Email_Recipient__c.ISOC_Last_Name__c</members>
-        <members>ISOC_Chapter_Email_Recipient__c.ISOC_Opened__c</members>
-        <members>ISOC_Chapter_Email_Recipient__c.ISOC_Status__c</members>
-        <!-- ISOC_Recipient_List__c -->
-        <members>ISOC_Recipient_List__c.ISOC_Audience__c</members>
-        <members>ISOC_Recipient_List__c.ISOC_Community_Group__c</members>
-        <members>ISOC_Recipient_List__c.ISOC_Description__c</members>
-        <!-- ISOC_Recipient_List_Member__c -->
-        <members>ISOC_Recipient_List_Member__c.ISOC_Community_Group_Member__c</members>
-        <members>ISOC_Recipient_List_Member__c.ISOC_Contact__c</members>
-        <members>ISOC_Recipient_List_Member__c.ISOC_Group_Application__c</members>
-        <members>ISOC_Recipient_List_Member__c.ISOC_Recipient_List__c</members>
+       
         <name>CustomField</name>
     </types>
 

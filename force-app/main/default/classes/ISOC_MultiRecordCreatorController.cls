@@ -44,6 +44,21 @@ public with sharing class ISOC_MultiRecordCreatorController {
     }
     
     @AuraEnabled
+    public static void updateActivityWhatId(Id activityId, Id whatId, String activityType) {
+        try {
+            if (activityType == 'Task') {
+                Task t = new Task(Id = activityId, WhatId = whatId);
+                update t;
+            } else if (activityType == 'Event') {
+                Event e = new Event(Id = activityId, WhatId = whatId);
+                update e;
+            }
+        } catch (Exception ex) {
+            throw new AuraHandledException(ex.getMessage());
+        }
+    }
+
+    @AuraEnabled
 public static String createEvent(Event e, List<String> contactIds) {
     try {
         if (contactIds != null && !contactIds.isEmpty()) {
