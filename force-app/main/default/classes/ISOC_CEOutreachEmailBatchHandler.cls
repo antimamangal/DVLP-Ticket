@@ -93,29 +93,34 @@ public without sharing class ISOC_CEOutreachEmailBatchHandler {
 
     
     @AuraEnabled
-    public static List<ISOC_CEOutreachEmailBatchHandler.PersonWrapper> fetchCommunityGroupMembers(Integer pageSize, Integer pageNumber,String chapterGroupName,String searchTerm, String emailType, String sortBy, String sortDirection) {
+    public static List<ISOC_CEOutreachEmailBatchHandler.PersonWrapper> fetchCommunityGroupMembers(Integer pageSize, Integer pageNumber,String chapterGroupName,String searchTerm, String emailType, String sortBy, String sortDirection, String roleFilter) {
         try {
             System.debug('pageSize: '+pageSize);
             System.debug('emailType: '+emailType);
-            
+
             // Default to Promotional if null
             if (String.isBlank(emailType)) {
                 emailType = 'Promotional';
             }
-            
+
             Integer offset = (pageNumber - 1) * pageSize;
             Id currentUserId = UserInfo.getUserId();
             String baseQuery = 'SELECT Id, PagesApi__Display_Name__c, PagesApi__Email__c,PagesApi__Role__c,FS_Start_Date__c,FS_Grace_Period_End_Date__c,ISOC_Promotional_Email_Opt_Out__c, FS_End_Date__c FROM PagesApi__Community_Group_Member__c WHERE PagesApi__Is_Active__c = true AND PagesApi__Community_Group__r.Name = :chapterGroupName';
-            
+
             // Add opt-out filter only for Promotional emails
             if (emailType == 'Promotional') {
                 baseQuery += ' AND ISOC_Promotional_Email_Opt_Out__c = false';
             }
-            
+
             // Add search condition if provided
             if (String.isNotBlank(searchTerm)) {
                 String searchCondition = '%' + searchTerm + '%';
                 baseQuery += ' AND (PagesApi__Display_Name__c LIKE :searchCondition OR PagesApi__Email__c LIKE :searchCondition)';
+            }
+
+            // Filter to non-Member roles (officers) if requested
+            if (roleFilter == 'officers') {
+                baseQuery += ' AND PagesApi__Role__c != \'Member\'';
             }
             
             String orderField = 'PagesApi__Display_Name__c';
@@ -184,7 +189,7 @@ public without sharing class ISOC_CEOutreachEmailBatchHandler {
     }
 
     @AuraEnabled
-    public static Integer fetchFilteredMembersCount(String chapterGroupName, String searchTerm, String emailType) {
+    public static Integer fetchFilteredMembersCount(String chapterGroupName, String searchTerm, String emailType, String roleFilter) {
         String baseQuery = 'SELECT count() FROM PagesApi__Community_Group_Member__c WHERE PagesApi__Is_Active__c = true AND PagesApi__Community_Group__r.Name = :chapterGroupName';
         if (String.isNotBlank(emailType) && emailType == 'Promotional') {
             baseQuery += ' AND ISOC_Promotional_Email_Opt_Out__c = false';
@@ -192,6 +197,9 @@ public without sharing class ISOC_CEOutreachEmailBatchHandler {
         if (String.isNotBlank(searchTerm)) {
             String searchCondition = '%' + searchTerm + '%';
             baseQuery += ' AND (PagesApi__Display_Name__c LIKE :searchCondition OR PagesApi__Email__c LIKE :searchCondition)';
+        }
+        if (roleFilter == 'officers') {
+            baseQuery += ' AND PagesApi__Role__c != \'Member\'';
         }
         return Database.countQuery(baseQuery);
     }
@@ -548,6 +556,7 @@ public without sharing class ISOC_CEOutreachEmailBatchHandler {
     private static List<PagesApi__Community_Group_Member__c> getMemberRecipients(Map<String,Object> emailData, ISOC_Chapter_Email__c email){
         String recipientOptions = convertToString(emailData.get('recipientOptions'));
         String chapterName = convertToString(emailData.get('chapterName'));
+        String roleFilter = convertToString(emailData.get('roleFilter'));
         List<PagesApi__Community_Group_Member__c> contacts = new List<PagesApi__Community_Group_Member__c>();
 
         Boolean isTestSendAction = Boolean.valueOf(emailData.get('isTestSend'));
@@ -570,23 +579,19 @@ public without sharing class ISOC_CEOutreachEmailBatchHandler {
         }
 
         if(recipientOptions == 'all'){
-            // 2. Add "AND Id NOT IN :unselectedIds" to your queries
-            if( email.ISOC_Email_Type__c == 'Transactional') {
-                contacts = [SELECT Id, PagesApi__Contact__r.FirstName, PagesApi__Contact__r.LastName, PagesApi__Email__c
-                        FROM PagesApi__Community_Group_Member__c
-                        WHERE
-                        PagesApi__Is_Active__c = true and PagesApi__Community_Group__r.Name = :chapterName
-                        AND Id NOT IN :unselectedIds 
-                        ];
-            } else {
-                contacts = [SELECT Id, PagesApi__Contact__r.FirstName, PagesApi__Contact__r.LastName, PagesApi__Email__c
-                        FROM PagesApi__Community_Group_Member__c
-                        WHERE
-                        PagesApi__Is_Active__c = true and PagesApi__Community_Group__r.Name = :chapterName
-                        AND ISOC_Promotional_Email_Opt_Out__c = false
-                        AND Id NOT IN :unselectedIds
-                        ];
+            String memberQuery = 'SELECT Id, PagesApi__Contact__r.FirstName, PagesApi__Contact__r.LastName, PagesApi__Email__c ' +
+                'FROM PagesApi__Community_Group_Member__c ' +
+                'WHERE PagesApi__Is_Active__c = true AND PagesApi__Community_Group__r.Name = :chapterName';
+            if (email.ISOC_Email_Type__c != 'Transactional') {
+                memberQuery += ' AND ISOC_Promotional_Email_Opt_Out__c = false';
             }
+            if (roleFilter == 'officers') {
+                memberQuery += ' AND PagesApi__Role__c != \'Member\'';
+            }
+            if (!unselectedIds.isEmpty()) {
+                memberQuery += ' AND Id NOT IN :unselectedIds';
+            }
+            contacts = Database.query(memberQuery);
 
         } else if(emailData.get('recipients') != null){
             contacts = fetchFilteredRecipients(emailData);
@@ -1575,7 +1580,7 @@ public without sharing class ISOC_CEOutreachEmailBatchHandler {
     }
 
     @AuraEnabled
-    public static void saveCompleteRecipientList(String listName, String description, Id communityGroupId, String chapterGroupName, String emailType, List<Id> unselectedMemberIds, String searchTerm) {
+    public static void saveCompleteRecipientList(String listName, String description, Id communityGroupId, String chapterGroupName, String emailType, List<Id> unselectedMemberIds, String searchTerm, String roleFilter) {
         if (String.isBlank(listName)) {
             AuraHandledException e = new AuraHandledException('List Name is required.');
             e.setMessage('List Name is required.');
@@ -1595,6 +1600,9 @@ public without sharing class ISOC_CEOutreachEmailBatchHandler {
         if (String.isNotBlank(searchTerm)) {
             searchCondition = '%' + searchTerm + '%';
             baseQuery += ' AND PagesApi__Display_Name__c LIKE :searchCondition';
+        }
+        if (roleFilter == 'officers') {
+            baseQuery += ' AND PagesApi__Role__c != \'Member\'';
         }
 
         List<PagesApi__Community_Group_Member__c> allMembers = Database.query(baseQuery);

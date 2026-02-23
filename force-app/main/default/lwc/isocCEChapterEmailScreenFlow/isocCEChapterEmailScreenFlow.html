@@ -222,75 +222,60 @@
                 </template>
 
                 <div class="c-container">
-                    <lightning-layout multiple-rows>
-                        <lightning-layout-item padding="around-small" size="12">
-                            <!--<div style="display: flex; align-items: center;">
-                                    <label for="status" style="margin-right: 50px;margin-top: 18px;font-weight:bold;">Audience</label>
-                                    <lightning-combobox style="width: 200px;"
-                                        name="recipientSelection"
-                                        value={audienceSelected}
-                                        options={audience}
-                                        onchange={handleAudienceSelectionChange}
-                                        placeholder="Select">
-                                    </lightning-combobox>
-                                </div> -->
-                            <div style="display: flex; flex-direction: column;">
-                                <label for="status" style="font-weight: bold;">
-                                    Audience
-                                </label>
-                                <lightning-combobox style="width: 250px; margin-top: -18px;" name="recipientSelection"
-                                    value={audienceSelected} options={audience} onchange={handleAudienceSelectionChange}
+
+                    <!-- Row 1: Audience -->
+                    <div class="recipient-audience-row">
+                        <div class="recipient-audience-item">
+                            <label class="recipient-label">Audience</label>
+                            <lightning-combobox style="width:100%; margin-top:-18px;" name="audience"
+                                value={audienceSelected} options={audience} onchange={handleAudienceSelectionChange}
+                                placeholder="Select">
+                            </lightning-combobox>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: Controls (equal-width flex items) -->
+                    <div class="recipient-controls-row">
+
+                        <div class="recipient-control-item">
+                            <label class="recipient-label">Select Recipients</label>
+                            <lightning-combobox style="width:100%; margin-top:-18px;" name="recipientSelection"
+                                value={recipientSelection} options={recipientOptions}
+                                onchange={handleRecipientSelectionChange} placeholder="Select">
+                            </lightning-combobox>
+                        </div>
+
+                        <template if:true={showRoleFilter}>
+                            <div class="recipient-control-item">
+                                <label class="recipient-label">Filter by Role</label>
+                                <lightning-combobox style="width:100%; margin-top:-18px;"
+                                    name="roleFilter"
+                                    value={roleFilter}
+                                    options={roleFilterOptions}
+                                    onchange={handleRoleFilterChange}
                                     placeholder="Select">
                                 </lightning-combobox>
                             </div>
+                        </template>
 
-                        </lightning-layout-item>
-                        <lightning-layout-item padding="around-small" size="2" small-device-size="12">
-                            <div style="display: flex; flex-direction: column;">
-                                <label for="status" style="margin-right: 25px;font-weight:bold;">Select Recipients
-                                </label>
-                                <lightning-combobox style="width: 250px; margin-top: -18px;" name="recipientSelection"
-                                    value={recipientSelection} options={recipientOptions}
-                                    onchange={handleRecipientSelectionChange} placeholder="Select">
-                                </lightning-combobox>
-                            </div>
-                        </lightning-layout-item>
-                        <!-- // Search Recipients // -->
-                        <lightning-layout-item padding="around-small" size="4" small-device-size="12">
-                            <div style="display: flex; flex-direction: column;">
-                                <label for="searchRecipients" style="font-weight:bold;">Search
-                                    Recipients
-                                </label>
-                                <lightning-input class="no-custom-height" style="margin-top: -18px;" type="search"
-                                    placeholder="Search name" onchange={handleSearch}></lightning-input>
-                            </div>
-                        </lightning-layout-item>
+                        <div class="recipient-control-item">
+                            <label class="recipient-label">Search Recipients</label>
+                            <lightning-input class="no-custom-height" style="width:100%; margin-top:-18px;" type="search"
+                                placeholder="Search name" onchange={handleSearch}></lightning-input>
+                        </div>
 
-                        <lightning-layout-item padding="around-small" size="6" small-device-size="12">
-                            <div class="slds-grid slds-grid_vertical-align-end slds-gutters">
-                                <div class="slds-col slds-size_1-of-2">
-                                    <div style="display: flex; flex-direction: column;">
-                                        <label class="slds-form-element__label" style="visibility: hidden;">Load Saved
-                                            List</label>
-                                        <lightning-button label="Load Saved List" onclick={openLoadListModal}
-                                            disabled={isLoadListDisabled} variant="neutral"
-                                            icon-name="utility:download"></lightning-button>
-                                    </div>
-                                </div>
-                                <div class="slds-col slds-size_1-of-2">
-                                    <div style="display: flex; flex-direction: column;">
-                                        <label class="slds-form-element__label" style="visibility: hidden;">Save
-                                            Selection as List</label>
-                                        <lightning-button label="Save Selection as List" onclick={openSaveListModal}
-                                            disabled={disableSaveListButton}
-                                            icon-name="utility:save"></lightning-button>
-                                    </div>
-                                </div>
-                            </div>
-                        </lightning-layout-item>
-                    </lightning-layout>
-                    <!-- Save/Load List Section -->
+                        <div class="recipient-btn-group">
+                            <lightning-button label="Load Saved List"
+                                onclick={openLoadListModal} disabled={isLoadListDisabled}
+                                variant="neutral" icon-name="utility:download">
+                            </lightning-button>
+                            <lightning-button label="Save Selection as List"
+                                onclick={openSaveListModal} disabled={disableSaveListButton}
+                                icon-name="utility:save">
+                            </lightning-button>
+                        </div>
 
+                    </div>
                 </div>
 
                 <!-- Save List Modal -->

@@ -369,12 +369,65 @@ code {
     height: 30px !important;
 }
 
-@media screen and (max-width: 480px) {
-    /* Override fixed width on combobox/input inside recipient controls on mobile */
-    .c-container lightning-combobox,
-    .c-container lightning-input {
-        width: 100% !important;
-        margin-top: 4px !important;
-    }
+/* ── Audience row ── */
+.recipient-audience-row {
+    padding: 0 0.5rem 0.25rem;
 }
 
+.recipient-audience-item {
+    display: flex;
+    flex-direction: column;
+    width: 220px;
+}
+
+/* ── Controls row (equal-width flex) ── */
+.recipient-controls-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.5rem;
+    padding: 0 0.5rem 0.75rem;
+    flex-wrap: wrap;
+}
+
+.recipient-control-item {
+    flex: 1 1 0;
+    min-width: 130px;
+    display: flex;
+    flex-direction: column;
+}
+
+.recipient-label {
+    font-weight: bold;
+    font-size: 0.8125rem;
+    color: #3e3e3c;
+    margin-bottom: 0.25rem;
+    white-space: nowrap;
+}
+
+/* both buttons grouped side-by-side, natural content width */
+.recipient-btn-group {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.5rem;
+    flex: 0 0 auto;
+}
+
+@media screen and (max-width: 768px) {
+    .recipient-audience-item {
+        width: 100%;
+    }
+
+    .recipient-control-item {
+        flex: 1 1 100%;
+        min-width: unset;
+    }
+
+    .recipient-btn-group {
+        flex: 1 1 100%;
+        flex-wrap: wrap;
+    }
+
+    .recipient-btn-group lightning-button {
+        flex: 1 1 auto;
+    }
+}

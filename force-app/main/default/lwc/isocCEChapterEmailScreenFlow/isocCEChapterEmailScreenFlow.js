@@ -76,6 +76,7 @@ export default class IsocCEChapterEmailScreenFlow extends LightningElement {
     @track formattedTitle;
     @track recipientSelection = 'all';
     @track isCompleteListClicked = false;
+    @track roleFilter = 'all';
     @track activeTab = '';
     @track uploadedFiles = [];
     @track audienceSelected = 'members';
@@ -181,7 +182,8 @@ export default class IsocCEChapterEmailScreenFlow extends LightningElement {
                 chapterGroupName: this.chapterGroupName,
                 emailType: this.emailType,
                 unselectedMemberIds: this.unselectedRows || [],
-                searchTerm: this.searchTerm || ''
+                searchTerm: this.searchTerm || '',
+                roleFilter: this.roleFilter
             })
                 .then(() => {
                     this.showToast('Success', 'Recipient List saved successfully', 'success');
@@ -379,6 +381,32 @@ export default class IsocCEChapterEmailScreenFlow extends LightningElement {
             { label: 'Complete List', value: 'all' },
             { label: 'Manually Selected', value: 'selected' }
         ];
+    }
+
+    get roleFilterOptions() {
+        return [
+            { label: 'All Members', value: 'all' },
+            { label: 'Officers Only', value: 'officers' }
+        ];
+    }
+
+    get showRoleFilter() {
+        return this.audienceSelected === 'members';
+    }
+
+    // Row 2 column math (large desktop):
+    // With filter (Members):    Select(2) + Filter(2) + Search(2) + Load(3) + Save(3) = 12
+    // Without filter (Applicants): Select(3) + Search(3) + Load(3) + Save(3) = 12
+    get selectRecipientsColSize() {
+        return this.showRoleFilter ? 2 : 3;
+    }
+
+    get searchColSize() {
+        return this.showRoleFilter ? 2 : 3;
+    }
+
+    get loadBtnColSize() {
+        return this.showRoleFilter ? 3 : 3;
     }
 
     get audience() {
@@ -1097,7 +1125,7 @@ export default class IsocCEChapterEmailScreenFlow extends LightningElement {
                 'scheduledTime': this.scheduledTime, 'isPreview': this.isPreview, 'emailType': this.emailType, 'files': filesWithBase64,
                 'recipientOptions': (this.isCompleteListClicked === true) ? 'all' : this.recipientSelection, 'chapterName': this.chapterGroupName, 'documentIds': this.documentIds,
                 'emailBatchId': this.emailBatchId, 'unselectedRows': this.unselectedRows, 'audience': this.audienceSelected, 'isTestSend': (this.currentAction === 'TEST'),
-                'attachmentIds': this.attachmentIds, 'isRTL': this.isRTL
+                'attachmentIds': this.attachmentIds, 'isRTL': this.isRTL, 'roleFilter': this.roleFilter
             };
 
             sendEmail({ emailData: emailMap })
@@ -1278,12 +1306,12 @@ export default class IsocCEChapterEmailScreenFlow extends LightningElement {
     loadContacts() {
         this.isLoadingContacts = true;
         if (this.audienceSelected === 'members') {
-            fetchFilteredMembersCount({ chapterGroupName: this.chapterGroupName, searchTerm: this.searchTerm, emailType: this.emailType })
+            fetchFilteredMembersCount({ chapterGroupName: this.chapterGroupName, searchTerm: this.searchTerm, emailType: this.emailType, roleFilter: this.roleFilter })
                 .then((count) => {
                     this.totalPages = Math.ceil(count / PAGE_SIZE);
                     this.totalRecepientRecords = count;
                 });
-            fetchCommunityGroupMembers({ pageSize: PAGE_SIZE, pageNumber: this.currentPage, chapterGroupName: this.chapterGroupName, searchTerm: this.searchTerm, emailType: this.emailType, sortBy: this.sortedBy, sortDirection: this.sortDirection })
+            fetchCommunityGroupMembers({ pageSize: PAGE_SIZE, pageNumber: this.currentPage, chapterGroupName: this.chapterGroupName, searchTerm: this.searchTerm, emailType: this.emailType, sortBy: this.sortedBy, sortDirection: this.sortDirection, roleFilter: this.roleFilter })
                 .then((data) => {
                     // Fix: Use Apex provided Id (uppercase) instead of overwriting with undefined (lowercase id)
                     this.contacts = data.map((contact) => ({ ...contact, isSelected: false }));
@@ -1690,6 +1718,16 @@ export default class IsocCEChapterEmailScreenFlow extends LightningElement {
 
     handleAudienceSelectionChange(event) {
         this.audienceSelected = event.detail.value;
+        this.roleFilter = 'all';
+        this.selectedRows = [];
+        this.unselectedRows = [];
+        this.isCompleteListClicked = false;
+        this.currentPage = 1;
+        this.loadContacts();
+    }
+
+    handleRoleFilterChange(event) {
+        this.roleFilter = event.detail.value;
         this.selectedRows = [];
         this.unselectedRows = [];
         this.isCompleteListClicked = false;
